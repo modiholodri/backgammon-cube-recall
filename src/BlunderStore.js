@@ -2,7 +2,7 @@ if (typeof Dexie === 'undefined') {
     throw new Error('Dexie is required and should be loaded before this script');
 }
 
-const DB_NAME = 'RollRecallDB';
+const DB_NAME = 'CubeRecallDB';
 const DB_VERSION = 2;
 const TABLE_NAME = 'blunders';
 

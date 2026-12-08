@@ -1,5 +1,5 @@
 const repoOwner = 'modiholodri';
-const repoName = 'backgammon-roll-recall';  
+const repoName = 'backgammon-cube-recall';  
 
 // Synchronously fetch the RatingList Markdown file and return its content
 function fetchMarkDownFromRepoSync(fileName, elementName) {
