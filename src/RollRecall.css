@@ -211,7 +211,27 @@ hr.rounded {
 }
 
 #blunderInfo .form-control {
-    font-size: 0.95rem;
+    font-size: 0.875rem;
+}
+
+@media (orientation: portrait) {
+    #blunderInfo .form-control {
+        font-size: clamp(0.75rem, 2.2vw, 0.875rem);
+        line-height: 1.1;
+    }
+
+    #blunderInfo table {
+        margin-block: 0;
+    }
+
+    #blunderInfo th,
+    #blunderInfo td {
+        padding: 1px 2px;
+    }
+
+    #moveDisplay {
+        padding-bottom: 0.25rem !important;
+    }
 }
 
 .landscape-ego-bruising-scale {
@@ -257,7 +277,7 @@ hr.rounded {
     }
 
     #landscapePlayArea {
-        --landscape-choice-font-size: clamp(0.9rem, 2.7vh, 1.1rem);
+        --landscape-choice-font-size: clamp(0.8rem, 2.4vh, 1rem);
         display: grid;
         grid-template-columns: minmax(0, 0.8fr) minmax(0, 3fr) minmax(0, 1.2fr);
         gap: clamp(0.25rem, 1.5vw, 0.75rem);

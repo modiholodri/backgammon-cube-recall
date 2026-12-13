@@ -17,8 +17,13 @@ const blunderContext = vm.createContext({
 });
 const moveSource = fs.readFileSync(path.join(__dirname, '../src/Move.js'), 'utf8');
 const blunderSource = fs.readFileSync(path.join(__dirname, '../src/Blunder.js'), 'utf8');
-vm.runInContext(`${moveSource}\n${blunderSource}\nglobalThis.moveToTable = moveToTable;`, blunderContext);
+vm.runInContext(
+    `${moveSource}\n${blunderSource}\nglobalThis.moveToTable = moveToTable;\nglobalThis.formatCubeNotation = formatCubeNotation;\nglobalThis.splitCubeNotation = splitCubeNotation;`,
+    blunderContext
+);
 const moveToTable = blunderContext.moveToTable;
+const formatCubeNotation = blunderContext.formatCubeNotation;
+const splitCubeNotation = blunderContext.splitCubeNotation;
 
 function cubeLines({ probs, rows, properAction }) {
     return [
@@ -93,6 +98,25 @@ test('preserves redouble action text and recognizes no-redouble and too-good var
     assert.ok(tooGood.moves.some((move) => move.notation === 'Too Good to Redouble, Pass' && move.isCorrect));
 });
 
+test('adds a short line break to long cube action labels', () => {
+    assert.equal(
+        formatCubeNotation('Too Good to Double'),
+        'Too Good<br>to Double'
+    );
+    assert.equal(
+        formatCubeNotation('Too Good to Redouble, Pass'),
+        'Too Good to<br>Redouble,<br>Pass'
+    );
+    assert.deepEqual(
+        Array.from(splitCubeNotation('Too Good to Double')),
+        ['Too Good ', 'to Double']
+    );
+    assert.deepEqual(
+        Array.from(splitCubeNotation('Too Good to Redouble, Pass')),
+        ['Too Good ', 'to Redouble, Pass']
+    );
+});
+
 test('formats cube blunder details with proper action and all probabilities', () => {
     const cubeMove = {
         type: 'cube',
@@ -105,7 +129,7 @@ test('formats cube blunder details with proper action and all probabilities', ()
 
     const table = moveToTable(cubeMove, 'Double, take');
 
-    assert.match(table, /\*\*Double, take\*\*/);
+    assert.match(table, /\*\*Double,<br>take\*\*/);
     assert.doesNotMatch(table, /Proper cube action/);
     assert.match(table, /\| \| \| \|\n\|:-:\|:-:\|:-:\|\n\|/);
     assert.doesNotMatch(table, /\|Equity\|Cube decision\|Lost equity\|/);
