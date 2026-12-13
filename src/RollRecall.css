@@ -307,7 +307,10 @@ hr.rounded {
         order: 1;
     }
 
-    #deleteBlunder,
+    #deleteBlunder {
+        display: none !important;
+    }
+
     #submit {
         display: block !important;
         flex: 0 0 auto !important;
