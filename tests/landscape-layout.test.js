@@ -16,3 +16,15 @@ test('hides the delete button in mobile landscape mode', () => {
         /#deleteBlunder\s*\{[^}]*display:\s*none\s*!important;[^}]*\}/
     );
 });
+
+test('uses compact blunder info text in portrait mode', () => {
+    const portraitRule = css.match(
+        /@media \(orientation: portrait\) \{([\s\S]*?)\n\}/
+    );
+
+    assert.ok(portraitRule, 'portrait media rule should exist');
+    assert.match(
+        portraitRule[1],
+        /#blunderInfo \.form-control\s*\{[^}]*font-size:\s*clamp\(0\.75rem,[^}]*\}/
+    );
+});

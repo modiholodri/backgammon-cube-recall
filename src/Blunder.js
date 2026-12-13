@@ -117,7 +117,18 @@ class Blunder {
             button.style.display = '';
             button.style.removeProperty('color');
             button.classList.remove('best-move-option');
-            button.textContent = move.notation;
+            const cubeNotationLines = splitCubeNotation(move.notation);
+            if (cubeNotationLines) {
+                button.replaceChildren(
+                    document.createTextNode(cubeNotationLines[0]),
+                    document.createElement('br'),
+                    document.createTextNode(cubeNotationLines[1])
+                );
+                button.setAttribute('aria-label', move.notation);
+            } else {
+                button.textContent = move.notation;
+                button.removeAttribute('aria-label');
+            }
         }
         for( ; i < 5; i++ ) {
             const button = document.getElementById(optionIds[i]);
@@ -196,6 +207,7 @@ if (typeof module !== 'undefined' && module.exports) {
     module.exports = Blunder;
     module.exports.getPerformance = getPerformance;
     module.exports.moveToTable = moveToTable;
+    module.exports.formatCubeNotation = formatCubeNotation;
 }
 
 function moveToTableRow(singleMove) {
@@ -205,7 +217,7 @@ function moveToTableRow(singleMove) {
     const equityColor = getColorWithLevels(equity, -1.000, 0.000, 1.000);
     if (singleMove.type === 'cube') {
         const coloredEquity = `<span style="color: ${equityColor}">${singleMove.equity}</span><br><span style="color: ${blunderColor}">${singleMove.lostEquity}</span><br>`;
-        const coloredCubeNotation = `<span style="color: ${blunderColor}">${singleMove.notation.replace(/,\s*/g, ',<br>')}</span>`;
+        const coloredCubeNotation = `<span style="color: ${blunderColor}">${formatCubeNotation(singleMove.notation)}</span>`;
         const chances = formatMoveChances(singleMove.chances);
         return `|${coloredEquity}|${coloredCubeNotation}|${chances}|`;
     }
@@ -304,7 +316,7 @@ function getColorWithLevels(value, awfulLevel, mediumLevel, perfectLevel)
 function moveToTable(move, properCubeAction = null) {
     if (move.type === 'cube') {
         const action = typeof properCubeAction === 'string' && properCubeAction
-            ? `**${properCubeAction}**\n\n`
+            ? `**${formatCubeNotation(properCubeAction)}**\n\n`
             : '';
         const headers = '| | | |';
         const separator = '|:-:|:-:|:-:|';
@@ -315,6 +327,34 @@ function moveToTable(move, properCubeAction = null) {
     const separator = '|:-:|:-:|:-:|';
     const row = moveToTableRow(move) + '\n';
     return `${headers}\n${separator}\n${row}`;
+}
+
+function formatCubeNotation(notation) {
+    if (typeof notation !== 'string') {
+        return '';
+    }
+
+    return notation
+        .replace(/,\s*/g, ',<br>')
+        .replace(/\bToo Good to Double\b/i, 'Too Good<br>to Double')
+        .replace(/\bToo Good to Redouble\b/i, 'Too Good to<br>Redouble');
+}
+
+function splitCubeNotation(notation) {
+    if (typeof notation !== 'string') {
+        return null;
+    }
+
+    const match = /\bToo Good to (?:Double|Redouble)\b/i.exec(notation);
+    if (!match) {
+        return null;
+    }
+
+    const firstLineEnd = match.index + 'Too Good'.length;
+    return [
+        `${notation.slice(0, firstLineEnd)} `,
+        notation.slice(firstLineEnd + 1)
+    ];
 }
 
 function getPerformance(normalizedRate)
