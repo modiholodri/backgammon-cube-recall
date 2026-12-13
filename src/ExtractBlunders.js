@@ -135,25 +135,30 @@ function parseCubeDecision(lines)
 
     while ((rowMatch = rowRegex.exec(html)) !== null) {
         const rank = Number(rowMatch[1]);
-        const action = rowMatch[2].trim().toLowerCase();
+        const actionText = rowMatch[2].replace(/<[^>]*>/g, '').trim();
+        const action = actionText.toLowerCase();
         const equity = rowMatch[3].trim();
         const delta = rowMatch[4].replace(/&nbsp;/g, '').trim();
-        const deltaValue = Number((delta.match(/[+-]?(?:\d+(?:\.\d*)?|\.\d+)/) || [])[0]);
+        const deltaMatch = delta.match(/[+-]?(?:\d+(?:\.\d*)?|\.\d+)/);
+        const deltaValue = Number(deltaMatch ? deltaMatch[0] : '');
 
         if (!Number.isFinite(rank) || !equity || (rank > 1 && !Number.isFinite(deltaValue))) {
             continue;
         }
 
         const lostEquityValue = rank === 1 ? 0 : Math.abs(deltaValue);
+        const lostEquity = rank === 1
+            ? '(0.000)'
+            : `(${deltaValue >= 0 ? '+' : '-'}${lostEquityValue.toFixed(3)})`;
         const notation = action === 'no double'
-            ? 'No Double, Take'
+            ? 'No Double'
             : action === 'double, take'
                 ? 'Double, Take'
                 : action === 'double, pass'
                     ? 'Double, Pass'
                     : null;
         if (notation) {
-            cubeRows.push({ notation, equity, lostEquityValue, rank });
+            cubeRows.push({ notation, equity, lostEquity, lostEquityValue, rank });
         }
     }
 
@@ -162,12 +167,19 @@ function parseCubeDecision(lines)
         return null;
     }
 
-    const properAction = properActionMatch[1].replace(/<[^>]*>/g, '').trim().toLowerCase();
+    const properCubeAction = properActionMatch[1].replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+    const properAction = properCubeAction.toLowerCase();
     let correctNotation = null;
-    if (/too good to double/.test(properAction)) {
+    if (/too good to redouble/.test(properAction) && /pass/.test(properAction)) {
+        correctNotation = 'Too Good to Redouble, Pass';
+    } else if (/too good to redouble/.test(properAction)) {
+        correctNotation = 'Too Good to Redouble';
+    } else if (/no redouble/.test(properAction) && /take/.test(properAction)) {
+        correctNotation = 'No Redouble, Take';
+    } else if (/too good to double/.test(properAction)) {
         correctNotation = 'Too Good to Double';
     } else if (/no double/.test(properAction)) {
-        correctNotation = 'No Double, Take';
+        correctNotation = 'No Double';
     } else if (/double,\s*take/.test(properAction)) {
         correctNotation = 'Double, Take';
     } else if (/double,\s*pass/.test(properAction)) {
@@ -178,8 +190,13 @@ function parseCubeDecision(lines)
         return null;
     }
 
+    const chancesMatch = html.match(/<td[^>]*class="cubeprobs"[^>]*>\s*([^<]+?)\s*<\/td>/i);
+    const chances = chancesMatch
+        ? chancesMatch[1].replace(/\s+/g, ' ').trim()
+        : '';
+
     const cubeRowByNotation = new Map(cubeRows.map((row) => [row.notation, row]));
-    const noDouble = cubeRowByNotation.get('No Double, Take');
+    const noDouble = cubeRowByNotation.get('No Double');
     if (!noDouble || !cubeRowByNotation.has('Double, Take') || !cubeRowByNotation.has('Double, Pass')) {
         return null;
     }
@@ -187,22 +204,29 @@ function parseCubeDecision(lines)
     const choices = [
         noDouble,
         cubeRowByNotation.get('Double, Take'),
-        cubeRowByNotation.get('Double, Pass'),
-        { ...noDouble, notation: 'Too Good to Double' }
+        cubeRowByNotation.get('Double, Pass')
     ];
+
+    if (!choices.some((choice) => choice.notation === correctNotation)) {
+        choices.push({ ...noDouble, notation: correctNotation, isSynthetic: true });
+    } else if (choices.length < 4) {
+        choices.push({ ...noDouble, notation: 'Too Good to Double', isSynthetic: true });
+    }
 
     return {
         correctNotation,
+        properCubeAction,
+        chances,
         actionClass: correctNotation === 'Double, Take' || correctNotation === 'Double, Pass'
             ? 'double'
             : 'no-double',
         moves: choices.map((choice) => ({
             type: 'cube',
             notation: choice.notation,
-            chances: '',
+            chances,
             equity: choice.equity,
-            lostEquity: `(${choice.lostEquityValue.toFixed(3)})`,
-            lostEquityValue: choice.lostEquityValue,
+            lostEquity: choice.isSynthetic ? '(0.000)' : choice.lostEquity,
+            lostEquityValue: choice.isSynthetic ? 0 : choice.lostEquityValue,
             isCorrect: choice.notation === correctNotation
         }))
     };
@@ -350,6 +374,7 @@ async function ReadHTML(file)
             positionID: candidate.positionID,
             matchID: candidate.matchID,
             moves: candidate.cubeDecision.moves,
+            properCubeAction: candidate.cubeDecision.properCubeAction,
             type: 'cube'
         });
         pendingWrites.push(blunderStore.addBlunder(blunder).then((id) => {

@@ -1,6 +1,6 @@
 
 class Blunder {
-    constructor({ positionID = null, matchID = null, storageMatchID = null, type = 'move', level = 0, timesAsked = 0, totalLostEquity = 0, moves = [] } = {}) {
+    constructor({ positionID = null, matchID = null, storageMatchID = null, type = 'move', level = 0, timesAsked = 0, totalLostEquity = 0, moves = [], properCubeAction = null } = {}) {
         this.positionID = positionID;
         this.matchID = matchID;
         this.storageMatchID = storageMatchID;
@@ -9,11 +9,12 @@ class Blunder {
         this.timesAsked = timesAsked;
         this.totalLostEquity = totalLostEquity;
         this.moves = moves;
+        this.properCubeAction = properCubeAction;
     }
 
 
-    static create({ positionID, matchID, moves = [] } = {}) {
-        return new Blunder({ positionID, matchID, moves });
+    static create({ positionID, matchID, moves = [], properCubeAction = null } = {}) {
+        return new Blunder({ positionID, matchID, moves, properCubeAction });
     }
 
     updateStatistics(selectedMove) {
