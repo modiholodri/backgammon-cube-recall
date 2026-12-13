@@ -50,6 +50,8 @@ function loadSettings() {
     // Theme Selection
     loadValueSetting('themeSelection', 'system-theme');
     loadValueSetting('challengeOrder', 'level');
+    loadCheckedSetting('challengeMoves', 'false');
+    loadCheckedSetting('challengeCubes', 'true');
     loadCheckedSetting('showStatisticDetails', 'true');
     showStatisticDetails = document.getElementById('showStatisticDetails').checked;
     const boardThemeSelection = localStorage.getItem('boardThemeSelection');
@@ -74,6 +76,8 @@ function saveSettings() {
     // Settings
     saveValueSetting('themeSelection'); 
     saveValueSetting('challengeOrder');
+    saveCheckedSetting('challengeMoves');
+    saveCheckedSetting('challengeCubes');
     saveCheckedSetting('showStatisticDetails');
     saveValueSetting('boardThemeSelection');
     saveValueSetting('heatMapTypeSelection');

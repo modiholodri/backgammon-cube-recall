@@ -62,6 +62,7 @@ In the Blunder Store in BG Roll Recall, click the **Import** button and select t
 Extracted checker-play mistakes and cube decisions are converted into question/answer situations.
 Checker-play questions contain up to five moves; cube decisions have four action choices.
 To answer a question just select a move from the available options by clicking on it.
+Choose whether to practice moves, cubes, or both in Settings under Practice Moves and Practice Cubes.
 
 ### Digesting Blunders
 
