@@ -195,6 +195,7 @@ function setStatisticDetails(showDetails) {
 if (typeof module !== 'undefined' && module.exports) {
     module.exports = Blunder;
     module.exports.getPerformance = getPerformance;
+    module.exports.moveToTable = moveToTable;
 }
 
 function moveToTableRow(singleMove) {
@@ -203,14 +204,25 @@ function moveToTableRow(singleMove) {
     const equity = Number(singleMove.equity);
     const equityColor = getColorWithLevels(equity, -1.000, 0.000, 1.000);
     if (singleMove.type === 'cube') {
-        const coloredEquity = `<span style="color: ${equityColor}">${singleMove.equity}</span>`;
-        const coloredLostEquity = `<span style="color: ${blunderColor}">${singleMove.lostEquity}</span>`;
-        return `|${coloredEquity}|${singleMove.notation}|${coloredLostEquity}|`;
+        const coloredEquity = `<span style="color: ${equityColor}">${singleMove.equity}</span><br><span style="color: ${blunderColor}">${singleMove.lostEquity}</span><br><br>`;
+        const coloredCubeNotation = `<span style="color: ${blunderColor}">${singleMove.notation.replace(/,\s*/g, ',<br>')}</span>`;
+        const chances = formatMoveChances(singleMove.chances);
+        return `|${coloredEquity}|${coloredCubeNotation}|${chances}|`;
     }
 
     const coloredEquity = `<span style="color: ${equityColor}">${singleMove.equity}</span><br><span style="color: ${blunderColor}">${singleMove.lostEquity}</span><br><br>`;
     const coloredMoveNotation = `<span style="color: ${blunderColor}">${singleMove.notation.replace(' ', '<br>')}</span>`;
-    const [winningChancesRaw, losingChancesRaw] = singleMove.chances.split(' - ');
+    const chances = formatMoveChances(singleMove.chances);
+
+    return `|${coloredEquity}|${coloredMoveNotation}|${chances}|`;
+}
+
+function formatMoveChances(chances) {
+    if (typeof chances !== 'string' || !chances.includes(' - ')) {
+        return '';
+    }
+
+    const [winningChancesRaw, losingChancesRaw] = chances.split(' - ');
     const winningChances = winningChancesRaw.trim().split(/\s+/);
     const losingChances = losingChancesRaw.trim().split(/\s+/);
 
@@ -222,11 +234,9 @@ function moveToTableRow(singleMove) {
     const winningBackgammonColor = getGradientColor(Number(winningChances[2]), 25, 'lime');
     const losingBackgammonColor = getGradientColor(Number(losingChances[2]), 25, 'magenta');
 
-    const chances = `<span style="color: ${winningChancesColor}">${winningChances[0]}</span> - <span style="color: ${losingChancesColor}">${losingChances[0]}</span><br>` +
-                    `<span style="color: ${winningGammonColor}">${winningChances[1]}</span> - <span style="color: ${losingGammonColor}">${losingChances[1]}</span><br>` +
-                    `<span style="color: ${winningBackgammonColor}">${winningChances[2]}</span> - <span style="color: ${losingBackgammonColor}">${losingChances[2]}</span>`;
-
-    return `|${coloredEquity}|${coloredMoveNotation}|${chances}|`;
+    return `<span style="color: ${winningChancesColor}">${winningChances[0]}</span> - <span style="color: ${losingChancesColor}">${losingChances[0]}</span><br>` +
+           `<span style="color: ${winningGammonColor}">${winningChances[1]}</span> - <span style="color: ${losingGammonColor}">${losingChances[1]}</span><br>` +
+           `<span style="color: ${winningBackgammonColor}">${winningChances[2]}</span> - <span style="color: ${losingBackgammonColor}">${losingChances[2]}</span>`;
 }
 
     // Returns a color interpolated from gray to a target color based on value/maxValue.
@@ -291,11 +301,14 @@ function getColorWithLevels(value, awfulLevel, mediumLevel, perfectLevel)
     return `magenta`;
 }
 
-function moveToTable(move) {
+function moveToTable(move, properCubeAction = null) {
     if (move.type === 'cube') {
-        const headers = '|Equity|Cube decision|Lost equity|';
+        const action = typeof properCubeAction === 'string' && properCubeAction
+            ? `**${properCubeAction}**\n\n`
+            : '';
+        const headers = '| | | |';
         const separator = '|:-:|:-:|:-:|';
-        return `${headers}\n${separator}\n${moveToTableRow(move)}\n`;
+        return `${action}${headers}\n${separator}\n${moveToTableRow(move)}\n`;
     }
 
     const headers = '| | | |';
