@@ -19,14 +19,27 @@ function loadBlunders(result, callback) {
 function fetchBlundersFromStore() {
     // Ensure loadBlunders completes before continuing (without making this function async)
     const challengeOrder = document.getElementById('challengeOrder')?.value || 'level';
+    const includeMoves = document.getElementById('challengeMoves')?.checked ?? false;
+    const includeCubes = document.getElementById('challengeCubes')?.checked ?? true;
     const _blunders = blunderStore.getAllBlunders(challengeOrder);
     Promise.resolve(_blunders)
         .then(res => Promise.resolve(loadBlunders(res)))
+        .then(() => { blunders = filterBlundersByType(blunders, includeMoves, includeCubes); })
         .then(() => { showNextBlunder(); })
         .catch(err => { console.error('Failed to load blunders:', err); });
 }
 
+function filterBlundersByType(blunders, includeMoves, includeCubes) {
+    if (!Array.isArray(blunders)) return [];
+    return blunders.filter(blunder => blunder?.type === 'cube' ? includeCubes : includeMoves);
+}
+
 function challengeOrderChanged() {
+    currentBlunder = -1;
+    fetchBlundersFromStore();
+}
+
+function challengeTypesChanged() {
     currentBlunder = -1;
     fetchBlundersFromStore();
 }
