@@ -1,0 +1,76 @@
+const assert = require('node:assert/strict');
+const test = require('node:test');
+const { parseCubeDecision } = require('../src/ExtractBlunders');
+
+function cubeLines({ probs, rows, properAction }) {
+    return [
+        '<table class="cubedecision">',
+        `<tr><td>&nbsp;</td><td colspan="3" class="cubeprobs"> ${probs}</td></tr>`,
+        '<tr><td colspan="4">Cubeful equities:</td></tr>',
+        ...rows,
+        '<tr><td colspan="2">Proper cube action:</td><td colspan="2" class="cubeaction">' + properAction + '</td></tr>',
+        '</table>'
+    ];
+}
+
+test('extracts cube probabilities, equities, proper action, and lost equity', () => {
+    const lines = cubeLines({
+        probs: '67.0 20.3 0.8 - 33.0 6.6 0.2',
+        rows: [
+            '<tr><td>1.</td><td>Double, take</td><td class="cubeequity">+0.753</td><td>&nbsp;</td></tr>',
+            '<tr><td>2.</td><td>Double, pass</td><td class="cubeequity">+1.000</td><td>+0.247</td></tr>',
+            '<tr><td>3.</td><td>No double</td><td class="cubeequity">+0.697</td><td>-0.056</td></tr>'
+        ],
+        properAction: 'Double, take'
+    });
+
+    const decision = parseCubeDecision(lines);
+
+    assert.equal(decision.properCubeAction, 'Double, take');
+    assert.equal(decision.correctNotation, 'Double, Take');
+    assert.equal(decision.chances, '67.0 20.3 0.8 - 33.0 6.6 0.2');
+    assert.deepEqual(decision.moves.map((move) => ({
+        notation: move.notation,
+        chances: move.chances,
+        equity: move.equity,
+        lostEquity: move.lostEquity,
+        lostEquityValue: move.lostEquityValue
+    })), [
+        { notation: 'No Double', chances: '67.0 20.3 0.8 - 33.0 6.6 0.2', equity: '+0.697', lostEquity: '(-0.056)', lostEquityValue: 0.056 },
+        { notation: 'Double, Take', chances: '67.0 20.3 0.8 - 33.0 6.6 0.2', equity: '+0.753', lostEquity: '(0.000)', lostEquityValue: 0 },
+        { notation: 'Double, Pass', chances: '67.0 20.3 0.8 - 33.0 6.6 0.2', equity: '+1.000', lostEquity: '(+0.247)', lostEquityValue: 0.247 },
+        { notation: 'Too Good to Double', chances: '67.0 20.3 0.8 - 33.0 6.6 0.2', equity: '+0.697', lostEquity: '(0.000)', lostEquityValue: 0 }
+    ]);
+});
+
+test('preserves redouble action text and recognizes no-redouble and too-good variants', () => {
+    const noRedouble = parseCubeDecision(cubeLines({
+        probs: '33.7 4.9 0.0 - 66.3 14.8 0.3',
+        rows: [
+            '<tr><td>1.</td><td>No double</td><td class="cubeequity">-0.320</td><td>&nbsp;</td></tr>',
+            '<tr><td>2.</td><td>Double, pass</td><td class="cubeequity">+1.000</td><td>+1.320</td></tr>',
+            '<tr><td>3.</td><td>Double, take</td><td class="cubeequity">-1.157</td><td>-0.837</td></tr>'
+        ],
+        properAction: 'No redouble, take (38.8%)'
+    }));
+
+    assert.equal(noRedouble.properCubeAction, 'No redouble, take (38.8%)');
+    assert.equal(noRedouble.correctNotation, 'No Redouble, Take');
+    assert.equal(noRedouble.actionClass, 'no-double');
+    assert.equal(noRedouble.chances, '33.7 4.9 0.0 - 66.3 14.8 0.3');
+    assert.ok(noRedouble.moves.some((move) => move.notation === 'No Redouble, Take' && move.isCorrect));
+
+    const tooGood = parseCubeDecision(cubeLines({
+        probs: '81.4 44.0 1.1 - 18.6 2.1 0.0',
+        rows: [
+            '<tr><td>1.</td><td>No double</td><td class="cubeequity">+1.274</td><td>&nbsp;</td></tr>',
+            '<tr><td>2.</td><td>Double, take</td><td class="cubeequity">+1.791</td><td>+0.517</td></tr>',
+            '<tr><td>3.</td><td>Double, pass</td><td class="cubeequity">+1.000</td><td>-0.274</td></tr>'
+        ],
+        properAction: 'Too good to redouble, pass (34.7%)'
+    }));
+
+    assert.equal(tooGood.properCubeAction, 'Too good to redouble, pass (34.7%)');
+    assert.equal(tooGood.correctNotation, 'Too Good to Redouble, Pass');
+    assert.ok(tooGood.moves.some((move) => move.notation === 'Too Good to Redouble, Pass' && move.isCorrect));
+});
