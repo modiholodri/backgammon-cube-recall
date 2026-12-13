@@ -204,13 +204,13 @@ function moveToTableRow(singleMove) {
     const equity = Number(singleMove.equity);
     const equityColor = getColorWithLevels(equity, -1.000, 0.000, 1.000);
     if (singleMove.type === 'cube') {
-        const coloredEquity = `<span style="color: ${equityColor}">${singleMove.equity}</span><br><span style="color: ${blunderColor}">${singleMove.lostEquity}</span><br><br>`;
+        const coloredEquity = `<span style="color: ${equityColor}">${singleMove.equity}</span><br><span style="color: ${blunderColor}">${singleMove.lostEquity}</span><br>`;
         const coloredCubeNotation = `<span style="color: ${blunderColor}">${singleMove.notation.replace(/,\s*/g, ',<br>')}</span>`;
         const chances = formatMoveChances(singleMove.chances);
         return `|${coloredEquity}|${coloredCubeNotation}|${chances}|`;
     }
 
-    const coloredEquity = `<span style="color: ${equityColor}">${singleMove.equity}</span><br><span style="color: ${blunderColor}">${singleMove.lostEquity}</span><br><br>`;
+    const coloredEquity = `<span style="color: ${equityColor}">${singleMove.equity}</span><br><span style="color: ${blunderColor}">${singleMove.lostEquity}</span><br>`;
     const coloredMoveNotation = `<span style="color: ${blunderColor}">${singleMove.notation.replace(' ', '<br>')}</span>`;
     const chances = formatMoveChances(singleMove.chances);
 
