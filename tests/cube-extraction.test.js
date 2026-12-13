@@ -1,6 +1,24 @@
 const assert = require('node:assert/strict');
 const test = require('node:test');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
 const { parseCubeDecision } = require('../src/ExtractBlunders');
+
+const blunderContext = vm.createContext({
+    document: {
+        getElementById: (id) => id === 'doubtfulLostEquity'
+            ? { value: '0.030' }
+            : id === 'veryBadLostEquity'
+                ? { value: '0.120' }
+                : null
+    },
+    module: { exports: {} }
+});
+const moveSource = fs.readFileSync(path.join(__dirname, '../src/Move.js'), 'utf8');
+const blunderSource = fs.readFileSync(path.join(__dirname, '../src/Blunder.js'), 'utf8');
+vm.runInContext(`${moveSource}\n${blunderSource}\nglobalThis.moveToTable = moveToTable;`, blunderContext);
+const moveToTable = blunderContext.moveToTable;
 
 function cubeLines({ probs, rows, properAction }) {
     return [
@@ -73,4 +91,28 @@ test('preserves redouble action text and recognizes no-redouble and too-good var
     assert.equal(tooGood.properCubeAction, 'Too good to redouble, pass (34.7%)');
     assert.equal(tooGood.correctNotation, 'Too Good to Redouble, Pass');
     assert.ok(tooGood.moves.some((move) => move.notation === 'Too Good to Redouble, Pass' && move.isCorrect));
+});
+
+test('formats cube blunder details with proper action and all probabilities', () => {
+    const cubeMove = {
+        type: 'cube',
+        notation: 'Double, Take',
+        chances: '67.0 20.3 0.8 - 33.0 6.6 0.2',
+        equity: '+0.753',
+        lostEquity: '(0.000)',
+        lostEquityValue: 0
+    };
+
+    const table = moveToTable(cubeMove, 'Double, take');
+
+    assert.match(table, /\*\*Double, take\*\*/);
+    assert.doesNotMatch(table, /Proper cube action/);
+    assert.match(table, /\| \| \| \|\n\|:-:\|:-:\|:-:\|\n\|/);
+    assert.doesNotMatch(table, /\|Equity\|Cube decision\|Lost equity\|/);
+    assert.match(table, /67\.0/);
+    assert.match(table, /20\.3/);
+    assert.match(table, /0\.8/);
+    assert.match(table, /33\.0/);
+    assert.match(table, /6\.6/);
+    assert.match(table, /0\.2/);
 });

@@ -292,7 +292,7 @@ function checkSelectedMoveOption(revealBestMove = false) {
     });
 
     if (selectedMove) {
-        const moveEvaluation = moveToTable(selectedMove);
+        const moveEvaluation = moveToTable(selectedMove, blunder.type === 'cube' ? blunder.properCubeAction : null);
         const moveEvaluationTable = marked.parse(moveEvaluation);
         moveDisplay.innerHTML = moveEvaluationTable;
         if (lastCheckedBlunder != currentBlunder) {

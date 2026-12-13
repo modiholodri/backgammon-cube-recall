@@ -307,10 +307,6 @@ hr.rounded {
         order: 1;
     }
 
-    #blunderInfo .form-control > span:last-child {
-        display: none !important;
-    }
-
     #deleteBlunder,
     #submit {
         display: block !important;
