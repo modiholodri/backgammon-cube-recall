@@ -45,6 +45,35 @@ function saveCheckedSetting(elementName) {
     localStorage.setItem(elementName, checked);
 }
 
+function normalizeChallengeTypes(includeMoves, includeCubes, changedElementName = null) {
+    if (includeMoves || includeCubes) {
+        return { includeMoves, includeCubes };
+    }
+    if (changedElementName === 'challengeMoves') {
+        return { includeMoves: false, includeCubes: true };
+    }
+    if (changedElementName === 'challengeCubes') {
+        return { includeMoves: true, includeCubes: false };
+    }
+    return { includeMoves: false, includeCubes: true };
+}
+
+function enforceChallengeTypeSelection(changedElementName = null) {
+    const movesElement = document.getElementById('challengeMoves');
+    const cubesElement = document.getElementById('challengeCubes');
+    if (!movesElement || !cubesElement) return;
+
+    const normalized = normalizeChallengeTypes(
+        movesElement.checked,
+        cubesElement.checked,
+        changedElementName
+    );
+    movesElement.checked = normalized.includeMoves;
+    cubesElement.checked = normalized.includeCubes;
+    saveCheckedSetting('challengeMoves');
+    saveCheckedSetting('challengeCubes');
+}
+
 // Load settings from localStorage
 function loadSettings() {
     // Theme Selection
@@ -52,6 +81,7 @@ function loadSettings() {
     loadValueSetting('challengeOrder', 'level');
     loadCheckedSetting('challengeMoves', 'false');
     loadCheckedSetting('challengeCubes', 'true');
+    enforceChallengeTypeSelection();
     loadCheckedSetting('showStatisticDetails', 'true');
     showStatisticDetails = document.getElementById('showStatisticDetails').checked;
     const boardThemeSelection = localStorage.getItem('boardThemeSelection');

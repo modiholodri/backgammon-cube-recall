@@ -16,7 +16,7 @@ function loadBlunders(result, callback) {
     }
 }
 
-function fetchBlundersFromStore() {
+function fetchBlundersFromStore({ preserveSettings = false } = {}) {
     // Ensure loadBlunders completes before continuing (without making this function async)
     const challengeOrder = document.getElementById('challengeOrder')?.value || 'level';
     const includeMoves = document.getElementById('challengeMoves')?.checked ?? false;
@@ -25,7 +25,7 @@ function fetchBlundersFromStore() {
     Promise.resolve(_blunders)
         .then(res => Promise.resolve(loadBlunders(res)))
         .then(() => { blunders = filterBlundersByType(blunders, includeMoves, includeCubes); })
-        .then(() => { showNextBlunder(); })
+        .then(() => { showNextBlunder(preserveSettings); })
         .catch(err => { console.error('Failed to load blunders:', err); });
 }
 
@@ -42,20 +42,23 @@ function challengeOrderChanged() {
     fetchBlundersFromStore();
 }
 
-function challengeTypesChanged() {
+function challengeTypesChanged(changedElement = null) {
+    if (typeof enforceChallengeTypeSelection === 'function') {
+        enforceChallengeTypeSelection(changedElement?.id || null);
+    }
     currentBlunder = -1;
-    fetchBlundersFromStore();
+    fetchBlundersFromStore({ preserveSettings: true });
 }
 
-function collapseDigestSections() {
-    collapseElements(['blunderStore', 'settings']);
+function collapseDigestSections(preserveSettings = false) {
+    collapseElements(preserveSettings ? ['blunderStore'] : ['blunderStore', 'settings']);
     if (typeof document !== 'undefined') {
         document.body?.classList.add('digesting');
     }
 }
 
-function showNextBlunder() {
-    collapseDigestSections();
+function showNextBlunder(preserveSettings = false) {
+    collapseDigestSections(preserveSettings);
 
     if (!Array.isArray(blunders) || blunders.length === 0) {
         console.log('No blunders available');
