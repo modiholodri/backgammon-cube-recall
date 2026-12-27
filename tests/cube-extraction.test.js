@@ -71,11 +71,11 @@ test('extracts cube probabilities, equities, proper action, and lost equity', ()
         { notation: 'No Double', chances: '67.0 20.3 0.8 - 33.0 6.6 0.2', equity: '+0.697', lostEquity: '(-0.056)', lostEquityValue: 0.056 },
         { notation: 'Double, Take', chances: '67.0 20.3 0.8 - 33.0 6.6 0.2', equity: '+0.753', lostEquity: '(0.000)', lostEquityValue: 0 },
         { notation: 'Double, Pass', chances: '67.0 20.3 0.8 - 33.0 6.6 0.2', equity: '+1.000', lostEquity: '(+0.247)', lostEquityValue: 0.247 },
-        { notation: 'Too Good to Double', chances: '67.0 20.3 0.8 - 33.0 6.6 0.2', equity: '+0.697', lostEquity: '(-0.056)', lostEquityValue: 0.056 }
+        { notation: 'Too Good to Double', chances: '67.0 20.3 0.8 - 33.0 6.6 0.2', equity: '+0.697', lostEquity: '(0.000)', lostEquityValue: 0 }
     ]);
 });
 
-test('gives Too Good to Double the same lost equity as No Double', () => {
+test('gives synthetic Too Good to Double zero lost equity', () => {
     const decision = parseCubeDecision(cubeLines({
         probs: '67.0 20.3 0.8 - 33.0 6.6 0.2',
         rows: [
@@ -90,8 +90,8 @@ test('gives Too Good to Double the same lost equity as No Double', () => {
     const tooGood = decision.moves.find((move) => move.notation === 'Too Good to Double');
 
     assert.equal(decision.correctNotation, 'Too Good to Double');
-    assert.equal(tooGood.lostEquity, noDouble.lostEquity);
-    assert.equal(tooGood.lostEquityValue, noDouble.lostEquityValue);
+    assert.equal(tooGood.lostEquity, '(0.000)');
+    assert.equal(tooGood.lostEquityValue, 0);
 });
 
 test('finds the best move without an isCorrect flag', () => {
@@ -230,21 +230,22 @@ test('formats cube blunder details with proper action and all probabilities', ()
     assert.match(table, /0\.2/);
 });
 
-test('colors cube answer options from correctness instead of synthetic lost equity', () => {
-    assert.equal(cubeActionColor('Too Good to Double', 'Double, take (38.8%)', 0), 'magenta');
+test('colors cube answer options according to absolute lost equity', () => {
+    assert.match(cubeActionColor('Too Good to Double', 'Double, take (38.8%)', 0.056), /^hsl\(/);
     assert.equal(cubeActionColor('Double, Take', 'Double, take (38.8%)', 0), 'lime');
     assert.equal(cubeActionColor('Too Good to Double', 'Too good to double (38.8%)', 0), 'lime');
-    assert.equal(cubeActionColor('No Double', 'No double, take (38.8%)', 0), 'lime');
+    assert.match(cubeActionColor('No Double', 'No double, take (38.8%)', -0.020), /^hsl\(/);
+    assert.equal(cubeActionColor('Double, Pass', 'Double, take (38.8%)', 0.247), 'magenta');
 
     const wrongTooGoodTable = moveToTable({
         notation: 'Too Good to Double',
         chances: '67.0 20.3 0.8 - 33.0 6.6 0.2',
         equity: '+0.697',
-        lostEquity: '(0.000)',
-        lostEquityValue: 0
+        lostEquity: '(+0.056)',
+        lostEquityValue: 0.056
     }, 'Double, take');
 
-    assert.match(wrongTooGoodTable, /<span style="color: magenta">Too Good<br>to Double<\/span>/);
+    assert.match(wrongTooGoodTable, /<span style="color: hsl\([^"]+\)">Too Good<br>to Double<\/span>/);
 
     const correctNoDoubleTable = moveToTable({
         notation: 'No Double',

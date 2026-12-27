@@ -208,9 +208,21 @@ function parseCubeDecision(lines)
     ];
 
     if (!choices.some((choice) => choice.notation === correctNotation)) {
-        choices.push({ ...noDouble, notation: correctNotation, isSynthetic: true });
+        choices.push({
+            ...noDouble,
+            notation: correctNotation,
+            lostEquity: '(0.000)',
+            lostEquityValue: 0,
+            isSynthetic: true
+        });
     } else if (choices.length < 4) {
-        choices.push({ ...noDouble, notation: 'Too Good to Double', isSynthetic: true });
+        choices.push({
+            ...noDouble,
+            notation: 'Too Good to Double',
+            lostEquity: '(0.000)',
+            lostEquityValue: 0,
+            isSynthetic: true
+        });
     }
 
     return {

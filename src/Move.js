@@ -61,6 +61,7 @@ class Move {
 
 function moveColor(lostEquity)
 {
+    lostEquity = Math.abs(Number(lostEquity) || 0);
     const perfectLostEquity = 0.000;
     const doubtfulLostEquity = Math.abs(Number(document.getElementById('doubtfulLostEquity').value));
     const veryBadLostEquity = Math.abs(Number(document.getElementById('veryBadLostEquity').value));
