@@ -215,9 +215,11 @@ function colorMoveOptions() {
         }
         try {
             let color = 'gray';
-            moves.forEach((move, index) => {
-                if (move.notation === notation) { 
-                    color = moveColor(move.lostEquityValue);
+            moves.forEach((move) => {
+                if (move.notation === notation) {
+                    color = typeof blunder.properCubeAction === 'string' && blunder.properCubeAction.trim()
+                        ? cubeActionColor(move.notation, blunder.properCubeAction, move.lostEquityValue)
+                        : moveColor(move.lostEquityValue);
                 }
             });
 

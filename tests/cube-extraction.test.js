@@ -32,6 +32,7 @@ const Blunder = blunderContext.module.exports;
 const moveToTable = blunderContext.moveToTable;
 const formatCubeNotation = blunderContext.formatCubeNotation;
 const splitCubeNotation = blunderContext.splitCubeNotation;
+const cubeActionColor = blunderContext.cubeActionColor;
 
 function cubeLines({ probs, rows, properAction }) {
     return [
@@ -103,6 +104,21 @@ test('scores cube answers against the proper cube action, not lost equity', asyn
 
     assert.equal(correctAnswer.level, 2);
     assert.equal(incorrectAnswer.level, 0);
+});
+
+test('accepts Too Good to Double as correct despite trailing proper-action text', async () => {
+    const tooGoodAnswer = new Blunder({
+        level: 1,
+        properCubeAction: 'Too good to double, pass (34.7%)',
+        correctNotation: 'Too Good to Double'
+    });
+    tooGoodAnswer.showStatistics = () => {};
+
+    tooGoodAnswer.updateStatistics({ notation: 'Too Good to Double', lostEquityValue: 0 });
+    await new Promise((resolve) => setImmediate(resolve));
+
+    assert.equal(tooGoodAnswer.level, 2);
+    assert.equal(cubeActionColor('Too Good to Double', 'Too good to double, pass (34.7%)', 0), 'lime');
 });
 
 test('uses proper cube action as the only cube question differentiator', async () => {
@@ -193,4 +209,31 @@ test('formats cube blunder details with proper action and all probabilities', ()
     assert.match(table, /33\.0/);
     assert.match(table, /6\.6/);
     assert.match(table, /0\.2/);
+});
+
+test('colors cube answer options from correctness instead of synthetic lost equity', () => {
+    assert.equal(cubeActionColor('Too Good to Double', 'Double, take (38.8%)', 0), 'magenta');
+    assert.equal(cubeActionColor('Double, Take', 'Double, take (38.8%)', 0), 'lime');
+    assert.equal(cubeActionColor('Too Good to Double', 'Too good to double (38.8%)', 0), 'lime');
+    assert.equal(cubeActionColor('No Double', 'No double, take (38.8%)', 0), 'lime');
+
+    const wrongTooGoodTable = moveToTable({
+        notation: 'Too Good to Double',
+        chances: '67.0 20.3 0.8 - 33.0 6.6 0.2',
+        equity: '+0.697',
+        lostEquity: '(0.000)',
+        lostEquityValue: 0
+    }, 'Double, take');
+
+    assert.match(wrongTooGoodTable, /<span style="color: magenta">Too Good<br>to Double<\/span>/);
+
+    const correctNoDoubleTable = moveToTable({
+        notation: 'No Double',
+        chances: '67.0 20.3 0.8 - 33.0 6.6 0.2',
+        equity: '+0.697',
+        lostEquity: '(0.000)',
+        lostEquityValue: 0
+    }, 'No double, take (38.8%)');
+
+    assert.match(correctNoDoubleTable, /<span style="color: lime">No Double<\/span>/);
 });
