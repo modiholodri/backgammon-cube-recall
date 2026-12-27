@@ -21,7 +21,7 @@ class Blunder {
         const acceptedLostEquityElement = document.getElementById('acceptedLostEquity');
         const acceptedLostEquity = Math.abs(Number(acceptedLostEquityElement?.value) || 0);
         const lostEquity = Math.abs(Number(selectedMove?.lostEquityValue) || 0);
-        const properCubeAction = normalizeCubeAction(this.properCubeAction);
+        const properCubeAction = normalizeCubeAction(this.correctNotation || this.properCubeAction);
         const selectedCubeAction = normalizeCubeAction(selectedMove?.notation);
         const isCube = typeof this.properCubeAction === 'string' && this.properCubeAction.trim();
         const isIncorrect = isCube && selectedCubeAction
@@ -186,14 +186,44 @@ class Blunder {
 }
 
 function normalizeCubeAction(action) {
-    return typeof action === 'string'
-        ? action
-            .replace(/\s*\([^)]*\)\s*$/, '')
-            .replace(/\s*,\s*/g, ', ')
-            .replace(/\s+/g, ' ')
-            .trim()
-            .toLowerCase()
-        : '';
+    if (typeof action !== 'string') {
+        return '';
+    }
+
+    const normalizedAction = action
+        .replace(/\s*\([^)]*\)\s*$/, '')
+        .replace(/\s*,\s*/g, ', ')
+        .replace(/\s+/g, ' ')
+        .trim()
+        .toLowerCase();
+
+    if (normalizedAction.startsWith('too good to redouble')) {
+        return normalizedAction.includes('pass')
+            ? 'too good to redouble, pass'
+            : 'too good to redouble';
+    }
+    if (normalizedAction.startsWith('too good to double')) {
+        return 'too good to double';
+    }
+    if (normalizedAction.startsWith('no redouble')) {
+        return normalizedAction.includes('take')
+            ? 'no redouble, take'
+            : 'no redouble';
+    }
+    if (normalizedAction.startsWith('no double')) {
+        return 'no double';
+    }
+    return normalizedAction;
+}
+
+function cubeActionColor(notation, properCubeAction, lostEquityValue) {
+    if (typeof properCubeAction === 'string' && properCubeAction.trim()) {
+        return normalizeCubeAction(notation) === normalizeCubeAction(properCubeAction)
+            ? 'lime'
+            : 'magenta';
+    }
+
+    return moveColor(lostEquityValue);
 }
 
 let showStatisticDetails = true;
@@ -225,10 +255,13 @@ if (typeof module !== 'undefined' && module.exports) {
     module.exports.getPerformance = getPerformance;
     module.exports.moveToTable = moveToTable;
     module.exports.formatCubeNotation = formatCubeNotation;
+    module.exports.cubeActionColor = cubeActionColor;
 }
 
-function moveToTableRow(singleMove, isCube = false) {
-    const blunderColor = moveColor(singleMove.lostEquityValue);
+function moveToTableRow(singleMove, isCube = false, properCubeAction = null) {
+    const blunderColor = isCube
+        ? cubeActionColor(singleMove.notation, properCubeAction, singleMove.lostEquityValue)
+        : moveColor(singleMove.lostEquityValue);
 
     const equity = Number(singleMove.equity);
     const equityColor = getColorWithLevels(equity, -1.000, 0.000, 1.000);
@@ -338,7 +371,7 @@ function moveToTable(move, properCubeAction = null) {
             : '';
         const headers = '| | | |';
         const separator = '|:-:|:-:|:-:|';
-        return `${action}${headers}\n${separator}\n${moveToTableRow(move, true)}\n`;
+        return `${action}${headers}\n${separator}\n${moveToTableRow(move, true, properCubeAction)}\n`;
     }
 
     const headers = '| | | |';
