@@ -224,8 +224,8 @@ function parseCubeDecision(lines)
             notation: choice.notation,
             chances,
             equity: choice.equity,
-            lostEquity: choice.isSynthetic ? '(0.000)' : choice.lostEquity,
-            lostEquityValue: choice.isSynthetic ? 0 : choice.lostEquityValue
+            lostEquity: choice.lostEquity,
+            lostEquityValue: choice.lostEquityValue
         }))
     };
 }
