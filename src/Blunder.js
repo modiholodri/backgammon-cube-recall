@@ -217,13 +217,7 @@ function normalizeCubeAction(action) {
 }
 
 function cubeActionColor(notation, properCubeAction, lostEquityValue) {
-    if (typeof properCubeAction === 'string' && properCubeAction.trim()) {
-        return normalizeCubeAction(notation) === normalizeCubeAction(properCubeAction)
-            ? 'lime'
-            : 'magenta';
-    }
-
-    return moveColor(lostEquityValue);
+    return moveColor(Math.abs(Number(lostEquityValue) || 0));
 }
 
 let showStatisticDetails = true;
