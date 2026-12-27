@@ -226,8 +226,7 @@ function parseCubeDecision(lines)
             chances,
             equity: choice.equity,
             lostEquity: choice.isSynthetic ? '(0.000)' : choice.lostEquity,
-            lostEquityValue: choice.isSynthetic ? 0 : choice.lostEquityValue,
-            isCorrect: choice.notation === correctNotation
+            lostEquityValue: choice.isSynthetic ? 0 : choice.lostEquityValue
         }))
     };
 }
@@ -375,6 +374,7 @@ async function ReadHTML(file)
             matchID: candidate.matchID,
             moves: candidate.cubeDecision.moves,
             properCubeAction: candidate.cubeDecision.properCubeAction,
+            correctNotation: candidate.cubeDecision.correctNotation,
             type: 'cube'
         });
         pendingWrites.push(blunderStore.addBlunder(blunder).then((id) => {

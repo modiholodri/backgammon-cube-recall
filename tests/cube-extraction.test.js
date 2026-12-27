@@ -4,14 +4,21 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 const { parseCubeDecision } = require('../src/ExtractBlunders');
+const { findBestMove } = require('../src/DigestBlunders');
 
 const blunderContext = vm.createContext({
     document: {
-        getElementById: (id) => id === 'doubtfulLostEquity'
+        getElementById: (id) => id === 'acceptedLostEquity'
             ? { value: '0.030' }
-            : id === 'veryBadLostEquity'
-                ? { value: '0.120' }
-                : null
+            : id === 'doubtfulLostEquity'
+                ? { value: '0.030' }
+                : id === 'veryBadLostEquity'
+                    ? { value: '0.120' }
+                    : null
+    },
+    blunderStore: {
+        updateBlunder: () => Promise.resolve(),
+        updateLevelStats: () => {}
     },
     module: { exports: {} }
 });
@@ -21,6 +28,7 @@ vm.runInContext(
     `${moveSource}\n${blunderSource}\nglobalThis.moveToTable = moveToTable;\nglobalThis.formatCubeNotation = formatCubeNotation;\nglobalThis.splitCubeNotation = splitCubeNotation;`,
     blunderContext
 );
+const Blunder = blunderContext.module.exports;
 const moveToTable = blunderContext.moveToTable;
 const formatCubeNotation = blunderContext.formatCubeNotation;
 const splitCubeNotation = blunderContext.splitCubeNotation;
@@ -66,6 +74,39 @@ test('extracts cube probabilities, equities, proper action, and lost equity', ()
     ]);
 });
 
+test('finds the best move without an isCorrect flag', () => {
+    const moves = [
+        { notation: 'No Double', lostEquityValue: 0.056 },
+        { notation: 'Double, Take', lostEquityValue: 0 },
+        { notation: 'Double, Pass', lostEquityValue: 0.247 }
+    ];
+
+    assert.equal(findBestMove(moves, 'Double, Take').notation, 'Double, Take');
+    assert.equal(findBestMove(moves).notation, 'Double, Take');
+});
+
+test('scores cube answers against the proper cube action, not lost equity', async () => {
+    const correctAnswer = new Blunder({
+        type: 'cube',
+        level: 1,
+        properCubeAction: 'Double, take (38.8%)'
+    });
+    const incorrectAnswer = new Blunder({
+        type: 'cube',
+        level: 1,
+        properCubeAction: 'Double, take (38.8%)'
+    });
+    correctAnswer.showStatistics = () => {};
+    incorrectAnswer.showStatistics = () => {};
+
+    correctAnswer.updateStatistics({ notation: 'Double, Take', lostEquityValue: 0.5 });
+    incorrectAnswer.updateStatistics({ notation: 'No Double', lostEquityValue: 0 });
+    await new Promise((resolve) => setImmediate(resolve));
+
+    assert.equal(correctAnswer.level, 2);
+    assert.equal(incorrectAnswer.level, 0);
+});
+
 test('preserves redouble action text and recognizes no-redouble and too-good variants', () => {
     const noRedouble = parseCubeDecision(cubeLines({
         probs: '33.7 4.9 0.0 - 66.3 14.8 0.3',
@@ -81,7 +122,8 @@ test('preserves redouble action text and recognizes no-redouble and too-good var
     assert.equal(noRedouble.correctNotation, 'No Redouble, Take');
     assert.equal(noRedouble.actionClass, 'no-double');
     assert.equal(noRedouble.chances, '33.7 4.9 0.0 - 66.3 14.8 0.3');
-    assert.ok(noRedouble.moves.some((move) => move.notation === 'No Redouble, Take' && move.isCorrect));
+    assert.ok(noRedouble.moves.some((move) => move.notation === 'No Redouble, Take'));
+    assert.equal(noRedouble.moves.some((move) => Object.prototype.hasOwnProperty.call(move, 'isCorrect')), false);
 
     const tooGood = parseCubeDecision(cubeLines({
         probs: '81.4 44.0 1.1 - 18.6 2.1 0.0',
@@ -95,7 +137,8 @@ test('preserves redouble action text and recognizes no-redouble and too-good var
 
     assert.equal(tooGood.properCubeAction, 'Too good to redouble, pass (34.7%)');
     assert.equal(tooGood.correctNotation, 'Too Good to Redouble, Pass');
-    assert.ok(tooGood.moves.some((move) => move.notation === 'Too Good to Redouble, Pass' && move.isCorrect));
+    assert.ok(tooGood.moves.some((move) => move.notation === 'Too Good to Redouble, Pass'));
+    assert.equal(tooGood.moves.some((move) => Object.prototype.hasOwnProperty.call(move, 'isCorrect')), false);
 });
 
 test('adds a short line break to long cube action labels', () => {

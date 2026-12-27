@@ -1,6 +1,6 @@
 
 class Blunder {
-    constructor({ positionID = null, matchID = null, storageMatchID = null, type = 'move', level = 0, timesAsked = 0, totalLostEquity = 0, moves = [], properCubeAction = null } = {}) {
+    constructor({ positionID = null, matchID = null, storageMatchID = null, type = 'move', level = 0, timesAsked = 0, totalLostEquity = 0, moves = [], properCubeAction = null, correctNotation = null } = {}) {
         this.positionID = positionID;
         this.matchID = matchID;
         this.storageMatchID = storageMatchID;
@@ -10,20 +10,26 @@ class Blunder {
         this.totalLostEquity = totalLostEquity;
         this.moves = moves;
         this.properCubeAction = properCubeAction;
+        this.correctNotation = correctNotation;
     }
 
 
-    static create({ positionID, matchID, moves = [], properCubeAction = null } = {}) {
-        return new Blunder({ positionID, matchID, moves, properCubeAction });
+    static create({ positionID, matchID, moves = [], properCubeAction = null, correctNotation = null } = {}) {
+        return new Blunder({ positionID, matchID, moves, properCubeAction, correctNotation });
     }
 
     updateStatistics(selectedMove) {
         const acceptedLostEquityElement = document.getElementById('acceptedLostEquity');
         const acceptedLostEquity = Math.abs(Number(acceptedLostEquityElement?.value) || 0);
         const lostEquity = Math.abs(Number(selectedMove?.lostEquityValue) || 0);
+        const properCubeAction = normalizeCubeAction(this.properCubeAction);
+        const selectedCubeAction = normalizeCubeAction(selectedMove?.notation);
+        const isIncorrect = this.type === 'cube' && properCubeAction && selectedCubeAction
+            ? selectedCubeAction !== properCubeAction
+            : lostEquity >= acceptedLostEquity;
 
         this.timesAsked++;
-        if (selectedMove?.isCorrect === false || lostEquity >= acceptedLostEquity) {
+        if (isIncorrect) {
             if (this.level > 0) this.level--;
         }
         else {
@@ -177,6 +183,17 @@ class Blunder {
             moveDisplay.innerHTML = '<p> <br> <br> </p>';
         }
     }
+}
+
+function normalizeCubeAction(action) {
+    return typeof action === 'string'
+        ? action
+            .replace(/\s*\([^)]*\)\s*$/, '')
+            .replace(/\s*,\s*/g, ', ')
+            .replace(/\s+/g, ' ')
+            .trim()
+            .toLowerCase()
+        : '';
 }
 
 let showStatisticDetails = true;
