@@ -236,6 +236,27 @@ function revealBestMoveOption() {
     checkSelectedMoveOption(true);
 }
 
+function findBestMove(moves, correctNotation = null) {
+    if (!Array.isArray(moves) || moves.length === 0) {
+        return null;
+    }
+
+    if (typeof correctNotation === 'string' && correctNotation) {
+        const matchingMove = moves.find((move) => move?.notation === correctNotation);
+        if (matchingMove) {
+            return matchingMove;
+        }
+    }
+
+    return moves.reduce((bestMove, move) => {
+        if (!move || typeof move !== 'object') return bestMove;
+        if (!bestMove) return move;
+        const lostEquity = Math.abs(Number(move.lostEquityValue) || 0);
+        const bestLostEquity = Math.abs(Number(bestMove.lostEquityValue) || 0);
+        return lostEquity < bestLostEquity ? move : bestMove;
+    }, null);
+}
+
 function checkSelectedMoveOption(revealBestMove = false) {
     collapseDigestSections();
 
@@ -278,18 +299,16 @@ function checkSelectedMoveOption(revealBestMove = false) {
 
     let selectedMove = null;
     moves.forEach((move, index) => {
-        if (revealBestMove) {
-            if (move.isCorrect === true || (move.isCorrect === undefined && move.lostEquityValue === 0.0)) {
-                selectedMove = move;
-            }
-        }
-        else {
+        if (!revealBestMove) {
             if (move.notation === selectedMoveNotation) { 
                 console.log(`Selected ${index + 1}. best move :`, move);
                 selectedMove = move;
             }
         }
     });
+    if (revealBestMove) {
+        selectedMove = findBestMove(moves, blunder.correctNotation);
+    }
 
     if (selectedMove) {
         const moveEvaluation = moveToTable(selectedMove, blunder.type === 'cube' ? blunder.properCubeAction : null);
@@ -371,4 +390,8 @@ async function deleteCurrentBlunder() {
 
     performDeleteCurrentBlunder();
     return true;
+}
+
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = { findBestMove };
 }
