@@ -31,7 +31,10 @@ function fetchBlundersFromStore() {
 
 function filterBlundersByType(blunders, includeMoves, includeCubes) {
     if (!Array.isArray(blunders)) return [];
-    return blunders.filter(blunder => blunder?.type === 'cube' ? includeCubes : includeMoves);
+    return blunders.filter(blunder => {
+        const isCube = typeof blunder?.properCubeAction === 'string' && blunder.properCubeAction.trim();
+        return isCube ? includeCubes : includeMoves;
+    });
 }
 
 function challengeOrderChanged() {
@@ -311,7 +314,12 @@ function checkSelectedMoveOption(revealBestMove = false) {
     }
 
     if (selectedMove) {
-        const moveEvaluation = moveToTable(selectedMove, blunder.type === 'cube' ? blunder.properCubeAction : null);
+        const moveEvaluation = moveToTable(
+            selectedMove,
+            typeof blunder.properCubeAction === 'string' && blunder.properCubeAction.trim()
+                ? blunder.properCubeAction
+                : null
+        );
         const moveEvaluationTable = marked.parse(moveEvaluation);
         moveDisplay.innerHTML = moveEvaluationTable;
         if (lastCheckedBlunder != currentBlunder) {
@@ -324,7 +332,8 @@ function checkSelectedMoveOption(revealBestMove = false) {
             colorMoveOptions();
             lastCheckedBlunder = currentBlunder;
         }
-        if (blunder.type !== 'cube' && typeof setSelectedMoveArrows === 'function') {
+        const isCube = typeof blunder.properCubeAction === 'string' && blunder.properCubeAction.trim();
+        if (!isCube && typeof setSelectedMoveArrows === 'function') {
             setSelectedMoveArrows(selectedMove);
         }
     }

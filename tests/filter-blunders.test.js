@@ -9,8 +9,8 @@ const context = vm.createContext({});
 vm.runInContext(`${source}\nglobalThis.filterBlundersByType = filterBlundersByType;`, context);
 
 const filterBlundersByType = context.filterBlundersByType;
-const moves = { type: 'move', positionID: 'move-1' };
-const cubes = { type: 'cube', positionID: 'cube-1' };
+const moves = { positionID: 'move-1', type: 'cube' };
+const cubes = { positionID: 'cube-1', properCubeAction: 'Double, Take' };
 
 test('filters practice challenges to cubes when only cubes are enabled', () => {
     assert.deepEqual(filterBlundersByType([moves, cubes], false, true), [cubes]);
