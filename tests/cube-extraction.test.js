@@ -71,8 +71,27 @@ test('extracts cube probabilities, equities, proper action, and lost equity', ()
         { notation: 'No Double', chances: '67.0 20.3 0.8 - 33.0 6.6 0.2', equity: '+0.697', lostEquity: '(-0.056)', lostEquityValue: 0.056 },
         { notation: 'Double, Take', chances: '67.0 20.3 0.8 - 33.0 6.6 0.2', equity: '+0.753', lostEquity: '(0.000)', lostEquityValue: 0 },
         { notation: 'Double, Pass', chances: '67.0 20.3 0.8 - 33.0 6.6 0.2', equity: '+1.000', lostEquity: '(+0.247)', lostEquityValue: 0.247 },
-        { notation: 'Too Good to Double', chances: '67.0 20.3 0.8 - 33.0 6.6 0.2', equity: '+0.697', lostEquity: '(0.000)', lostEquityValue: 0 }
+        { notation: 'Too Good to Double', chances: '67.0 20.3 0.8 - 33.0 6.6 0.2', equity: '+0.697', lostEquity: '(-0.056)', lostEquityValue: 0.056 }
     ]);
+});
+
+test('gives Too Good to Double the same lost equity as No Double', () => {
+    const decision = parseCubeDecision(cubeLines({
+        probs: '67.0 20.3 0.8 - 33.0 6.6 0.2',
+        rows: [
+            '<tr><td>1.</td><td>Double, take</td><td class="cubeequity">+0.753</td><td>&nbsp;</td></tr>',
+            '<tr><td>2.</td><td>Double, pass</td><td class="cubeequity">+1.000</td><td>+0.247</td></tr>',
+            '<tr><td>3.</td><td>No double</td><td class="cubeequity">+0.697</td><td>-0.056</td></tr>'
+        ],
+        properAction: 'Too good to double'
+    }));
+
+    const noDouble = decision.moves.find((move) => move.notation === 'No Double');
+    const tooGood = decision.moves.find((move) => move.notation === 'Too Good to Double');
+
+    assert.equal(decision.correctNotation, 'Too Good to Double');
+    assert.equal(tooGood.lostEquity, noDouble.lostEquity);
+    assert.equal(tooGood.lostEquityValue, noDouble.lostEquityValue);
 });
 
 test('finds the best move without an isCorrect flag', () => {
