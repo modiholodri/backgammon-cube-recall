@@ -221,7 +221,6 @@ function parseCubeDecision(lines)
             ? 'double'
             : 'no-double',
         moves: choices.map((choice) => ({
-            type: 'cube',
             notation: choice.notation,
             chances,
             equity: choice.equity,
@@ -374,8 +373,7 @@ async function ReadHTML(file)
             matchID: candidate.matchID,
             moves: candidate.cubeDecision.moves,
             properCubeAction: candidate.cubeDecision.properCubeAction,
-            correctNotation: candidate.cubeDecision.correctNotation,
-            type: 'cube'
+            correctNotation: candidate.cubeDecision.correctNotation
         });
         pendingWrites.push(blunderStore.addBlunder(blunder).then((id) => {
             console.log('Cube blunder added with ID:', candidate.positionID, ':', candidate.matchID);

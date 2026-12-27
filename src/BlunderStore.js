@@ -71,34 +71,36 @@ class BlunderStore extends Dexie {
 
     toStoredBlunder(blunder) {
         const { storageMatchID, boardMatchID, ...storedBlunder } = blunder;
-        if (blunder.type !== 'cube') {
+        delete storedBlunder.type;
+        const isCube = typeof blunder.properCubeAction === 'string' && blunder.properCubeAction.trim();
+        if (!isCube) {
             return storedBlunder;
         }
 
         return {
             ...storedBlunder,
             matchID: storageMatchID || `cube:${blunder.matchID}`,
-            boardMatchID: blunder.matchID,
-            type: 'cube'
+            boardMatchID: blunder.matchID
         };
     }
 
     async getAllStoredBlunders() {
         return (await this.blunders.toArray()).map((blunder) => {
-            if (blunder.type === 'cube') {
+            const isCube = typeof blunder.properCubeAction === 'string' && blunder.properCubeAction.trim();
+            if (isCube) {
                 const matchID = blunder.boardMatchID ||
                     (blunder.matchID.startsWith('cube:')
                         ? blunder.matchID.slice('cube:'.length)
                         : blunder.matchID);
-                const { boardMatchID, ...cubeBlunder } = blunder;
+                const { boardMatchID, type, ...cubeBlunder } = blunder;
                 return {
                     ...cubeBlunder,
                     matchID,
-                    storageMatchID: blunder.matchID,
-                    type: 'cube'
+                    storageMatchID: blunder.matchID
                 };
             }
-            return { ...blunder, type: blunder.type || 'move' };
+            const { type, storageMatchID, boardMatchID, ...moveBlunder } = blunder;
+            return moveBlunder;
         });
     }
 
@@ -128,8 +130,7 @@ class BlunderStore extends Dexie {
             throw new Error('Blunder must include positionID and matchID');
         }
 
-        const type = blunder.type || 'move';
-        const storedBlunder = this.toStoredBlunder({ ...blunder, type });
+        const storedBlunder = this.toStoredBlunder(blunder);
         const existing = await this.blunders.get([storedBlunder.positionID, storedBlunder.matchID]);
 
         if (existing) {
@@ -145,30 +146,34 @@ class BlunderStore extends Dexie {
 
         existingBlunders.forEach((existingBlunder) => {
             if (existingBlunder && existingBlunder.positionID != null && existingBlunder.matchID != null) {
-                const type = existingBlunder.type || 'move';
-                existingByKey.set(`${existingBlunder.positionID}:${existingBlunder.matchID}:${type}`, existingBlunder);
+                const isCube = typeof existingBlunder.properCubeAction === 'string' && existingBlunder.properCubeAction.trim();
+                existingByKey.set(`${existingBlunder.positionID}:${existingBlunder.matchID}:${isCube ? 'cube' : 'move'}`, existingBlunder);
             }
         });
 
         const resetPerformance = document.getElementById('resetBlunderPerformance').checked;
 
         return blunders.map((blunder) => {
-            const type = blunder.type || 'move';
-            const key = `${blunder.positionID}:${blunder.matchID}:${type}`;
+            const normalized = { ...blunder };
+            delete normalized.type;
+            const isCube = typeof normalized.properCubeAction === 'string' && normalized.properCubeAction.trim();
+            if (!isCube) {
+                delete normalized.properCubeAction;
+            }
+            const key = `${normalized.positionID}:${normalized.matchID}:${isCube ? 'cube' : 'move'}`;
             const existingBlunder = existingByKey.get(key);
 
             if (!existingBlunder) {
                 if (resetPerformance) {
-                    return { ...blunder, type, level: 0, timesAsked: 0, totalLostEquity: 0 };
+                    return { ...normalized, level: 0, timesAsked: 0, totalLostEquity: 0 };
                 }
-                return { ...blunder, type };
+                return normalized;
             }
 
             if (resetPerformance) {
                 return {
-                    ...blunder,
+                    ...normalized,
                     ...existingBlunder,
-                    type,
                     level: 0,
                     timesAsked: 0,
                     totalLostEquity: 0,
@@ -176,8 +181,7 @@ class BlunderStore extends Dexie {
             }
 
             return {
-                ...blunder,
-                type,
+                ...normalized,
                 level: existingBlunder.level ?? blunder.level,
                 timesAsked: existingBlunder.timesAsked ?? blunder.timesAsked,
                 totalLostEquity: existingBlunder.totalLostEquity ?? blunder.totalLostEquity,

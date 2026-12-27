@@ -1,10 +1,9 @@
 
 class Blunder {
-    constructor({ positionID = null, matchID = null, storageMatchID = null, type = 'move', level = 0, timesAsked = 0, totalLostEquity = 0, moves = [], properCubeAction = null, correctNotation = null } = {}) {
+    constructor({ positionID = null, matchID = null, storageMatchID = null, level = 0, timesAsked = 0, totalLostEquity = 0, moves = [], properCubeAction = null, correctNotation = null } = {}) {
         this.positionID = positionID;
         this.matchID = matchID;
         this.storageMatchID = storageMatchID;
-        this.type = type;
         this.level = level;
         this.timesAsked = timesAsked;
         this.totalLostEquity = totalLostEquity;
@@ -24,7 +23,8 @@ class Blunder {
         const lostEquity = Math.abs(Number(selectedMove?.lostEquityValue) || 0);
         const properCubeAction = normalizeCubeAction(this.properCubeAction);
         const selectedCubeAction = normalizeCubeAction(selectedMove?.notation);
-        const isIncorrect = this.type === 'cube' && properCubeAction && selectedCubeAction
+        const isCube = typeof this.properCubeAction === 'string' && this.properCubeAction.trim();
+        const isIncorrect = isCube && selectedCubeAction
             ? selectedCubeAction !== properCubeAction
             : lostEquity >= acceptedLostEquity;
 
@@ -159,7 +159,7 @@ class Blunder {
             try {
                 readMatchID(this.matchID);
                 addCubeToBoard();
-                if (this.type === 'cube') {
+                if (typeof this.properCubeAction === 'string' && this.properCubeAction.trim()) {
                     matchInfo.FirstDice = 0;
                     matchInfo.SecondDice = 0;
                 }
@@ -227,12 +227,12 @@ if (typeof module !== 'undefined' && module.exports) {
     module.exports.formatCubeNotation = formatCubeNotation;
 }
 
-function moveToTableRow(singleMove) {
+function moveToTableRow(singleMove, isCube = false) {
     const blunderColor = moveColor(singleMove.lostEquityValue);
 
     const equity = Number(singleMove.equity);
     const equityColor = getColorWithLevels(equity, -1.000, 0.000, 1.000);
-    if (singleMove.type === 'cube') {
+    if (isCube) {
         const coloredEquity = `<span style="color: ${equityColor}">${singleMove.equity}</span><br><span style="color: ${blunderColor}">${singleMove.lostEquity}</span><br>`;
         const coloredCubeNotation = `<span style="color: ${blunderColor}">${formatCubeNotation(singleMove.notation)}</span>`;
         const chances = formatMoveChances(singleMove.chances);
@@ -331,13 +331,14 @@ function getColorWithLevels(value, awfulLevel, mediumLevel, perfectLevel)
 }
 
 function moveToTable(move, properCubeAction = null) {
-    if (move.type === 'cube') {
+    const isCube = typeof properCubeAction === 'string' && properCubeAction.trim();
+    if (isCube) {
         const action = typeof properCubeAction === 'string' && properCubeAction
             ? `**${formatCubeNotation(properCubeAction)}**\n\n`
             : '';
         const headers = '| | | |';
         const separator = '|:-:|:-:|:-:|';
-        return `${action}${headers}\n${separator}\n${moveToTableRow(move)}\n`;
+        return `${action}${headers}\n${separator}\n${moveToTableRow(move, true)}\n`;
     }
 
     const headers = '| | | |';

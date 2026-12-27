@@ -87,12 +87,10 @@ test('finds the best move without an isCorrect flag', () => {
 
 test('scores cube answers against the proper cube action, not lost equity', async () => {
     const correctAnswer = new Blunder({
-        type: 'cube',
         level: 1,
         properCubeAction: 'Double, take (38.8%)'
     });
     const incorrectAnswer = new Blunder({
-        type: 'cube',
         level: 1,
         properCubeAction: 'Double, take (38.8%)'
     });
@@ -105,6 +103,20 @@ test('scores cube answers against the proper cube action, not lost equity', asyn
 
     assert.equal(correctAnswer.level, 2);
     assert.equal(incorrectAnswer.level, 0);
+});
+
+test('uses proper cube action as the only cube question differentiator', async () => {
+    const contradictoryMove = new Blunder({
+        type: 'cube',
+        level: 1,
+        properCubeAction: null
+    });
+    contradictoryMove.showStatistics = () => {};
+
+    contradictoryMove.updateStatistics({ notation: 'Some Move', lostEquityValue: 0.031 });
+    await new Promise((resolve) => setImmediate(resolve));
+
+    assert.equal(contradictoryMove.level, 0);
 });
 
 test('preserves redouble action text and recognizes no-redouble and too-good variants', () => {
@@ -162,7 +174,6 @@ test('adds a short line break to long cube action labels', () => {
 
 test('formats cube blunder details with proper action and all probabilities', () => {
     const cubeMove = {
-        type: 'cube',
         notation: 'Double, Take',
         chances: '67.0 20.3 0.8 - 33.0 6.6 0.2',
         equity: '+0.753',
