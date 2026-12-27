@@ -1,4968 +1,1952 @@
 [
   {
-    "positionID": "/30CAAB7AAAAAA",
-    "matchID": "cAmgAEAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 1,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
-        "equity": "+2.025",
-        "lostEquity": "(+1.025)",
-        "lostEquityValue": 1.025,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "/3cBAAC3bQsABA",
-    "matchID": "MIHmAFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 1,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "3.0 0.0 0.0 - 97.0 0.0 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "3.0 0.0 0.0 - 97.0 0.0 0.0",
-        "equity": "-1.800",
-        "lostEquity": "(-0.800)",
-        "lostEquityValue": 0.8,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "3.0 0.0 0.0 - 97.0 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+2.000)",
-        "lostEquityValue": 2,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "3.0 0.0 0.0 - 97.0 0.0 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (28.6%)"
-  },
-  {
-    "positionID": "/40TAAC3bQMAQg",
-    "matchID": "MAH3AFAAEAAE",
-    "type": "cube",
+    "positionID": "1m0GATCMnxkDQA",
+    "matchID": "MAGnAAAAAAAE",
     "level": 1,
     "timesAsked": 1,
     "totalLostEquity": 0,
     "moves": [
       {
-        "type": "cube",
         "notation": "No Double",
-        "chances": "27.3 1.0 0.0 - 72.7 3.5 0.0",
-        "equity": "-0.604",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "27.3 1.0 0.0 - 72.7 3.5 0.0",
-        "equity": "-0.995",
-        "lostEquity": "(-0.391)",
-        "lostEquityValue": 0.391,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "27.3 1.0 0.0 - 72.7 3.5 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+1.604)",
-        "lostEquityValue": 1.604,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "27.3 1.0 0.0 - 72.7 3.5 0.0",
-        "equity": "-0.604",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (19.6%)"
-  },
-  {
-    "positionID": "/z0AAGC77QYAAA",
-    "matchID": "cImyAEAACAAE",
-    "type": "move",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "notation": "5/off 4/off",
-        "chances": "96.5 40.4 1.1 - 3.5 0.0 0.0",
-        "equity": "+1.389",
+        "chances": "37.7 10.4 0.8 - 62.3 29.9 0.6",
+        "equity": "-0.532",
         "lostEquity": "(0.000)",
         "lostEquityValue": 0
       },
       {
-        "notation": "6/2 5/off",
-        "chances": "96.0 37.8 0.7 - 4.0 0.0 0.0",
-        "equity": "+1.362",
-        "lostEquity": "(-0.027)",
-        "lostEquityValue": 0.027
-      },
-      {
-        "notation": "6/2 6/1",
-        "chances": "98.3 36.4 0.5 - 1.7 0.0 0.0",
-        "equity": "+1.359",
-        "lostEquity": "(-0.030)",
-        "lostEquityValue": 0.03
-      },
-      {
-        "notation": "5/1 5/off",
-        "chances": "96.0 37.5 0.7 - 4.0 0.0 0.0",
-        "equity": "+1.357",
-        "lostEquity": "(-0.032)",
-        "lostEquityValue": 0.032
-      },
-      {
-        "notation": "6/1 5/1",
-        "chances": "95.3 33.3 0.4 - 4.7 0.0 0.0",
-        "equity": "+1.310",
-        "lostEquity": "(-0.080)",
-        "lostEquityValue": 0.08
-      }
-    ],
-    "properCubeAction": null
-  },
-  {
-    "positionID": "/z0iAAB7BgAAAA",
-    "matchID": "cImyAEAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "100.0 0.1 0.0 - 0.0 0.0 0.0",
-        "equity": "+1.001",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
         "notation": "Double, Take",
-        "chances": "100.0 0.1 0.0 - 0.0 0.0 0.0",
-        "equity": "+2.027",
-        "lostEquity": "(+1.027)",
-        "lostEquityValue": 1.027,
-        "isCorrect": false
+        "chances": "37.7 10.4 0.8 - 62.3 29.9 0.6",
+        "equity": "-1.210",
+        "lostEquity": "(-0.678)",
+        "lostEquityValue": 0.678
       },
       {
-        "type": "cube",
         "notation": "Double, Pass",
-        "chances": "100.0 0.1 0.0 - 0.0 0.0 0.0",
+        "chances": "37.7 10.4 0.8 - 62.3 29.9 0.6",
         "equity": "+1.000",
-        "lostEquity": "(-0.001)",
-        "lostEquityValue": 0.001,
-        "isCorrect": false
+        "lostEquity": "(+1.532)",
+        "lostEquityValue": 1.532
       },
       {
-        "type": "cube",
         "notation": "Too Good to Double",
-        "chances": "100.0 0.1 0.0 - 0.0 0.0 0.0",
-        "equity": "+1.001",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      }
-    ],
-    "properCubeAction": "Too good to double, pass (0.1%)"
-  },
-  {
-    "positionID": "/zcGAAC3bQMEBA",
-    "matchID": "MIHqAFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "7.9 0.0 0.0 - 92.1 0.1 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "7.9 0.0 0.0 - 92.1 0.1 0.0",
-        "equity": "-1.800",
-        "lostEquity": "(-0.800)",
-        "lostEquityValue": 0.8,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "7.9 0.0 0.0 - 92.1 0.1 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+2.000)",
-        "lostEquityValue": 2,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "7.9 0.0 0.0 - 92.1 0.1 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (28.6%)"
-  },
-  {
-    "positionID": "/zsAAMBt2wEIAA",
-    "matchID": "MIHlAFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "2.1 0.0 0.0 - 97.9 0.0 0.0",
-        "equity": "-0.998",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "2.1 0.0 0.0 - 97.9 0.0 0.0",
-        "equity": "-1.800",
-        "lostEquity": "(-0.802)",
-        "lostEquityValue": 0.802,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "2.1 0.0 0.0 - 97.9 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+1.998)",
-        "lostEquityValue": 1.998,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "2.1 0.0 0.0 - 97.9 0.0 0.0",
-        "equity": "-0.998",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (28.6%)"
-  },
-  {
-    "positionID": "0HPwASTg88QBUA",
-    "matchID": "cImqAEAAEAAE",
-    "type": "move",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "notation": "bar/20* 24/22",
-        "chances": "55.8 16.2 0.7 - 44.2 10.0 0.4",
-        "equity": "+0.475",
+        "chances": "37.7 10.4 0.8 - 62.3 29.9 0.6",
+        "equity": "-0.532",
         "lostEquity": "(0.000)",
         "lostEquityValue": 0
-      },
-      {
-        "notation": "bar/20* 10/8",
-        "chances": "55.1 16.1 0.6 - 44.9 10.1 0.3",
-        "equity": "+0.458",
-        "lostEquity": "(-0.017)",
-        "lostEquityValue": 0.017
-      },
-      {
-        "notation": "bar/20* 13/11",
-        "chances": "54.0 16.5 0.8 - 46.0 10.6 0.5",
-        "equity": "+0.445",
-        "lostEquity": "(-0.030)",
-        "lostEquityValue": 0.03
-      },
-      {
-        "notation": "bar/20*/18",
-        "chances": "54.7 15.6 0.7 - 45.3 11.0 0.4",
-        "equity": "+0.439",
-        "lostEquity": "(-0.036)",
-        "lostEquityValue": 0.036
-      },
-      {
-        "notation": "bar/20* 8/6",
-        "chances": "53.7 16.3 0.7 - 46.3 10.5 0.4",
-        "equity": "+0.435",
-        "lostEquity": "(-0.040)",
-        "lostEquityValue": 0.04
       }
     ],
-    "properCubeAction": null
+    "properCubeAction": "No double, take (30.7%)",
+    "correctNotation": "No Double"
   },
   {
-    "positionID": "0QIAAL0dAAAAAA",
-    "matchID": "MIHuAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "1.9 0.0 0.0 - 98.1 0.0 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "1.9 0.0 0.0 - 98.1 0.0 0.0",
-        "equity": "-1.926",
-        "lostEquity": "(-0.926)",
-        "lostEquityValue": 0.926,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "1.9 0.0 0.0 - 98.1 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+2.000)",
-        "lostEquityValue": 2,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "1.9 0.0 0.0 - 98.1 0.0 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (31.6%)"
-  },
-  {
-    "positionID": "194GACDu3gAAAA",
-    "matchID": "cAngABAAAAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "96.6 2.7 0.1 - 3.4 0.0 0.0",
-        "equity": "+0.976",
-        "lostEquity": "(-0.024)",
-        "lostEquityValue": 0.024,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "96.6 2.7 0.1 - 3.4 0.0 0.0",
-        "equity": "+1.948",
-        "lostEquity": "(+0.948)",
-        "lostEquityValue": 0.948,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "96.6 2.7 0.1 - 3.4 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "96.6 2.7 0.1 - 3.4 0.0 0.0",
-        "equity": "+0.976",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "22yCARjw7g0GAA",
-    "matchID": "cAn7AFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "77.5 6.0 0.1 - 22.5 1.6 0.0",
-        "equity": "+0.878",
-        "lostEquity": "(-0.077)",
-        "lostEquityValue": 0.077,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "77.5 6.0 0.1 - 22.5 1.6 0.0",
-        "equity": "+0.956",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "77.5 6.0 0.1 - 22.5 1.6 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+0.044)",
-        "lostEquityValue": 0.044,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "77.5 6.0 0.1 - 22.5 1.6 0.0",
-        "equity": "+0.878",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, take"
-  },
-  {
-    "positionID": "25iYAShwd4MxAA",
-    "matchID": "cAnvAFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "74.8 22.0 0.8 - 25.2 6.1 0.1",
-        "equity": "+0.937",
-        "lostEquity": "(-0.063)",
-        "lostEquityValue": 0.063,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "74.8 22.0 0.8 - 25.2 6.1 0.1",
-        "equity": "+1.366",
-        "lostEquity": "(+0.366)",
-        "lostEquityValue": 0.366,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "74.8 22.0 0.8 - 25.2 6.1 0.1",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "74.8 22.0 0.8 - 25.2 6.1 0.1",
-        "equity": "+0.937",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "2DYhwBawPxsARA",
-    "matchID": "MIHmAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "40.7 16.9 1.0 - 59.3 16.9 0.7",
-        "equity": "-0.754",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "40.7 16.9 1.0 - 59.3 16.9 0.7",
-        "equity": "-1.951",
-        "lostEquity": "(-1.197)",
-        "lostEquityValue": 1.197,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "40.7 16.9 1.0 - 59.3 16.9 0.7",
-        "equity": "+1.000",
-        "lostEquity": "(+1.754)",
-        "lostEquityValue": 1.754,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "40.7 16.9 1.0 - 59.3 16.9 0.7",
-        "equity": "-0.754",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (40.6%)"
-  },
-  {
-    "positionID": "2G0CiA2wnzsAQA",
-    "matchID": "MAHnAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "50.1 15.9 0.7 - 49.9 10.9 0.4",
-        "equity": "-0.188",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "50.1 15.9 0.7 - 49.9 10.9 0.4",
-        "equity": "-1.718",
-        "lostEquity": "(-1.530)",
-        "lostEquityValue": 1.53,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "50.1 15.9 0.7 - 49.9 10.9 0.4",
-        "equity": "+1.000",
-        "lostEquity": "(+1.188)",
-        "lostEquityValue": 1.188,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "50.1 15.9 0.7 - 49.9 10.9 0.4",
-        "equity": "-0.188",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (56.3%)"
-  },
-  {
-    "positionID": "2G4DDAbw3g0GAA",
-    "matchID": "cAnzABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "79.7 5.8 0.1 - 20.3 1.4 0.0",
-        "equity": "+0.998",
-        "lostEquity": "(-0.002)",
-        "lostEquityValue": 0.002,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "79.7 5.8 0.1 - 20.3 1.4 0.0",
-        "equity": "+1.229",
-        "lostEquity": "(+0.229)",
-        "lostEquityValue": 0.229,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "79.7 5.8 0.1 - 20.3 1.4 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "79.7 5.8 0.1 - 20.3 1.4 0.0",
-        "equity": "+0.998",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "2G4HAwgb+wEARg",
-    "matchID": "MIHlAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "18.0 2.5 0.0 - 82.0 18.3 0.7",
-        "equity": "-1.025",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "18.0 2.5 0.0 - 82.0 18.3 0.7",
-        "equity": "-2.385",
-        "lostEquity": "(-1.361)",
-        "lostEquityValue": 1.361,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "18.0 2.5 0.0 - 82.0 18.3 0.7",
-        "equity": "+1.000",
-        "lostEquity": "(+2.025)",
-        "lostEquityValue": 2.025,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "18.0 2.5 0.0 - 82.0 18.3 0.7",
-        "equity": "-1.025",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (40.2%)"
-  },
-  {
-    "positionID": "2G4HEwAb9wEADg",
-    "matchID": "MAHrAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "19.5 1.8 0.0 - 80.5 10.6 0.2",
-        "equity": "-0.961",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "19.5 1.8 0.0 - 80.5 10.6 0.2",
-        "equity": "-2.033",
-        "lostEquity": "(-1.072)",
-        "lostEquityValue": 1.072,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "19.5 1.8 0.0 - 80.5 10.6 0.2",
-        "equity": "+1.000",
-        "lostEquity": "(+1.961)",
-        "lostEquityValue": 1.961,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "19.5 1.8 0.0 - 80.5 10.6 0.2",
-        "equity": "-0.961",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (35.4%)"
-  },
-  {
-    "positionID": "2LaDCQiN/QUADA",
-    "matchID": "MIHyAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "27.4 7.9 0.1 - 72.6 16.1 0.4",
-        "equity": "-0.955",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "27.4 7.9 0.1 - 72.6 16.1 0.4",
-        "equity": "-2.080",
-        "lostEquity": "(-1.124)",
-        "lostEquityValue": 1.124,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "27.4 7.9 0.1 - 72.6 16.1 0.4",
-        "equity": "+1.000",
-        "lostEquity": "(+1.955)",
-        "lostEquityValue": 1.955,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "27.4 7.9 0.1 - 72.6 16.1 0.4",
-        "equity": "-0.955",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (36.5%)"
-  },
-  {
-    "positionID": "2LaRIQiN/QEIDA",
-    "matchID": "MIHyAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "28.4 10.1 0.2 - 71.6 18.3 0.6",
-        "equity": "-0.982",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "28.4 10.1 0.2 - 71.6 18.3 0.6",
-        "equity": "-2.139",
-        "lostEquity": "(-1.156)",
-        "lostEquityValue": 1.156,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "28.4 10.1 0.2 - 71.6 18.3 0.6",
-        "equity": "+1.000",
-        "lostEquity": "(+1.982)",
-        "lostEquityValue": 1.982,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "28.4 10.1 0.2 - 71.6 18.3 0.6",
-        "equity": "-0.982",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (36.8%)"
-  },
-  {
-    "positionID": "2LbBAQyN/QEIKA",
-    "matchID": "MAHlAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "16.3 3.9 0.1 - 83.7 27.4 0.9",
-        "equity": "-1.104",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "16.3 3.9 0.1 - 83.7 27.4 0.9",
-        "equity": "-2.793",
-        "lostEquity": "(-1.689)",
-        "lostEquityValue": 1.689,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "16.3 3.9 0.1 - 83.7 27.4 0.9",
-        "equity": "+1.000",
-        "lostEquity": "(+2.104)",
-        "lostEquityValue": 2.104,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "16.3 3.9 0.1 - 83.7 27.4 0.9",
-        "equity": "-1.104",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (44.5%)"
-  },
-  {
-    "positionID": "2M4RDAZw7wYjAA",
-    "matchID": "cAn3ABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "73.8 8.7 0.2 - 26.2 3.5 0.1",
-        "equity": "+0.843",
-        "lostEquity": "(-0.108)",
-        "lostEquityValue": 0.108,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "73.8 8.7 0.2 - 26.2 3.5 0.1",
-        "equity": "+0.950",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "73.8 8.7 0.2 - 26.2 3.5 0.1",
-        "equity": "+1.000",
-        "lostEquity": "(+0.050)",
-        "lostEquityValue": 0.05,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "73.8 8.7 0.2 - 26.2 3.5 0.1",
-        "equity": "+0.843",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, take"
-  },
-  {
-    "positionID": "2M4lCAZwbweDAA",
-    "matchID": "cAnlABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "74.0 13.3 0.3 - 26.0 4.1 0.2",
-        "equity": "+0.861",
-        "lostEquity": "(-0.139)",
-        "lostEquityValue": 0.139,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "74.0 13.3 0.3 - 26.0 4.1 0.2",
-        "equity": "+1.060",
-        "lostEquity": "(+0.060)",
-        "lostEquityValue": 0.06,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "74.0 13.3 0.3 - 26.0 4.1 0.2",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "74.0 13.3 0.3 - 26.0 4.1 0.2",
-        "equity": "+0.861",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "2N0OBgCb7gEARg",
-    "matchID": "MAHvAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "15.3 1.3 0.0 - 84.7 14.7 0.5",
-        "equity": "-1.032",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "15.3 1.3 0.0 - 84.7 14.7 0.5",
-        "equity": "-2.302",
-        "lostEquity": "(-1.269)",
-        "lostEquityValue": 1.269,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "15.3 1.3 0.0 - 84.7 14.7 0.5",
-        "equity": "+1.000",
-        "lostEquity": "(+2.032)",
-        "lostEquityValue": 2.032,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "15.3 1.3 0.0 - 84.7 14.7 0.5",
-        "equity": "-1.032",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (38.4%)"
-  },
-  {
-    "positionID": "2dsBAKBsDwAAAA",
-    "matchID": "cAnyAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "80.9 0.0 0.0 - 19.1 0.0 0.0",
-        "equity": "+0.859",
-        "lostEquity": "(-0.141)",
-        "lostEquityValue": 0.141,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "80.9 0.0 0.0 - 19.1 0.0 0.0",
-        "equity": "+1.035",
-        "lostEquity": "(+0.035)",
-        "lostEquityValue": 0.035,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "80.9 0.0 0.0 - 19.1 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "80.9 0.0 0.0 - 19.1 0.0 0.0",
-        "equity": "+0.859",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "2m4BMDDs7TwAAA",
-    "matchID": "UQmqAAAAAAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 11,
-    "totalLostEquity": 0.853,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "79.0 20.0 1.6 - 21.0 1.0 0.0",
-        "equity": "+0.993",
-        "lostEquity": "(-0.007)",
-        "lostEquityValue": 0.007,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "79.0 20.0 1.6 - 21.0 1.0 0.0",
-        "equity": "+1.416",
-        "lostEquity": "(+0.416)",
-        "lostEquityValue": 0.416,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "79.0 20.0 1.6 - 21.0 1.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "79.0 20.0 1.6 - 21.0 1.0 0.0",
-        "equity": "+0.993",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Redouble, pass"
-  },
-  {
-    "positionID": "2m4LwADsnAcDQA",
-    "matchID": "UQmrAAAAAAAE",
-    "type": "cube",
+    "positionID": "1roLAAzj7mMAAA",
+    "matchID": "cAmvABAAGAAE",
     "level": 1,
     "timesAsked": 1,
     "totalLostEquity": 0,
     "moves": [
       {
-        "type": "cube",
         "notation": "No Double",
-        "chances": "21.6 6.1 0.2 - 78.4 31.0 0.4",
-        "equity": "-0.816",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "21.6 6.1 0.2 - 78.4 31.0 0.4",
-        "equity": "-1.795",
-        "lostEquity": "(-0.979)",
-        "lostEquityValue": 0.979,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "21.6 6.1 0.2 - 78.4 31.0 0.4",
-        "equity": "+1.000",
-        "lostEquity": "(+1.816)",
-        "lostEquityValue": 1.816,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "No Redouble, Take",
-        "chances": "21.6 6.1 0.2 - 78.4 31.0 0.4",
-        "equity": "-0.816",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      }
-    ],
-    "properCubeAction": "No redouble, take (35.0%)"
-  },
-  {
-    "positionID": "2xjMAVCw25ExAA",
-    "matchID": "cAnuAFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "74.2 21.7 0.7 - 25.8 6.4 0.1",
+        "chances": "83.9 4.7 0.1 - 16.1 0.6 0.0",
         "equity": "+0.938",
-        "lostEquity": "(-0.062)",
-        "lostEquityValue": 0.062,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "74.2 21.7 0.7 - 25.8 6.4 0.1",
-        "equity": "+1.329",
-        "lostEquity": "(+0.329)",
-        "lostEquityValue": 0.329,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "74.2 21.7 0.7 - 25.8 6.4 0.1",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "74.2 21.7 0.7 - 25.8 6.4 0.1",
-        "equity": "+0.938",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "2xjMAVCw25gxAA",
-    "matchID": "cAnlAFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "73.0 20.3 0.7 - 27.0 6.8 0.1",
-        "equity": "+0.925",
-        "lostEquity": "(-0.075)",
-        "lostEquityValue": 0.075,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "73.0 20.3 0.7 - 27.0 6.8 0.1",
-        "equity": "+1.225",
-        "lostEquity": "(+0.225)",
-        "lostEquityValue": 0.225,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "73.0 20.3 0.7 - 27.0 6.8 0.1",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "73.0 20.3 0.7 - 27.0 6.8 0.1",
-        "equity": "+0.925",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "2zSYARhwdxMHAA",
-    "matchID": "cAn3AFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "79.5 7.7 0.2 - 20.5 2.3 0.0",
-        "equity": "+0.964",
-        "lostEquity": "(-0.036)",
-        "lostEquityValue": 0.036,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "79.5 7.7 0.2 - 20.5 2.3 0.0",
-        "equity": "+1.105",
-        "lostEquity": "(+0.105)",
-        "lostEquityValue": 0.105,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "79.5 7.7 0.2 - 20.5 2.3 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "79.5 7.7 0.2 - 20.5 2.3 0.0",
-        "equity": "+0.964",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "4HPhASjgc/ABMA",
-    "matchID": "cAmmAAAAAAAE",
-    "type": "move",
-    "level": 0,
-    "timesAsked": 1,
-    "totalLostEquity": 0.053,
-    "moves": [
-      {
-        "notation": "6/2*/1*",
-        "chances": "47.1 13.2 0.5 - 52.9 15.6 0.9",
-        "equity": "-0.120",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0
-      },
-      {
-        "notation": "24/23 13/9",
-        "chances": "45.9 12.3 0.5 - 54.1 16.1 0.8",
-        "equity": "-0.173",
-        "lostEquity": "(-0.053)",
-        "lostEquityValue": 0.053
-      },
-      {
-        "notation": "24/23 6/2*",
-        "chances": "46.0 11.7 0.5 - 54.0 16.1 0.9",
-        "equity": "-0.176",
-        "lostEquity": "(-0.056)",
-        "lostEquityValue": 0.056
-      },
-      {
-        "notation": "24/23 24/20",
-        "chances": "46.1 11.1 0.5 - 53.9 16.0 0.6",
-        "equity": "-0.182",
         "lostEquity": "(-0.062)",
         "lostEquityValue": 0.062
       },
       {
-        "notation": "13/8",
-        "chances": "45.4 11.9 0.5 - 54.6 16.8 0.8",
-        "equity": "-0.198",
-        "lostEquity": "(-0.078)",
-        "lostEquityValue": 0.078
+        "notation": "Double, Take",
+        "chances": "83.9 4.7 0.1 - 16.1 0.6 0.0",
+        "equity": "+1.228",
+        "lostEquity": "(+0.228)",
+        "lostEquityValue": 0.228
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "83.9 4.7 0.1 - 16.1 0.6 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "83.9 4.7 0.1 - 16.1 0.6 0.0",
+        "equity": "+0.938",
+        "lostEquity": "(-0.062)",
+        "lostEquityValue": 0.062
       }
     ],
-    "properCubeAction": null
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
   },
   {
-    "positionID": "4HPhESDgc/AAVA",
-    "matchID": "cImmAAAAAAAE",
-    "type": "move",
-    "level": 0,
-    "timesAsked": 0,
+    "positionID": "22aCABawuwMPAA",
+    "matchID": "MAGgAAAAEAAE",
+    "level": 1,
+    "timesAsked": 1,
     "totalLostEquity": 0,
     "moves": [
       {
-        "notation": "bar/20 6/5",
-        "chances": "42.8 10.8 0.5 - 57.2 18.6 1.3",
+        "notation": "No Double",
+        "chances": "78.5 14.2 0.6 - 21.5 3.2 0.0",
+        "equity": "+0.961",
+        "lostEquity": "(-0.039)",
+        "lostEquityValue": 0.039
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "78.5 14.2 0.6 - 21.5 3.2 0.0",
+        "equity": "+1.267",
+        "lostEquity": "(+0.267)",
+        "lostEquityValue": 0.267
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "78.5 14.2 0.6 - 21.5 3.2 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "78.5 14.2 0.6 - 21.5 3.2 0.0",
+        "equity": "+0.961",
+        "lostEquity": "(-0.039)",
+        "lostEquityValue": 0.039
+      }
+    ],
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
+  },
+  {
+    "positionID": "22bAAEqwc3AHAg",
+    "matchID": "MAG7AAAAEAAE",
+    "level": 1,
+    "timesAsked": 1,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "62.7 17.6 1.1 - 37.3 14.1 0.2",
+        "equity": "+0.559",
+        "lostEquity": "(-0.020)",
+        "lostEquityValue": 0.02
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "62.7 17.6 1.1 - 37.3 14.1 0.2",
+        "equity": "+0.580",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "62.7 17.6 1.1 - 37.3 14.1 0.2",
+        "equity": "+1.000",
+        "lostEquity": "(+0.420)",
+        "lostEquityValue": 0.42
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "62.7 17.6 1.1 - 37.3 14.1 0.2",
+        "equity": "+0.559",
+        "lostEquity": "(-0.020)",
+        "lostEquityValue": 0.02
+      }
+    ],
+    "properCubeAction": "Double, take",
+    "correctNotation": "Double, Take"
+  },
+  {
+    "positionID": "3bYDAAybu2MAAA",
+    "matchID": "cIm2ABAAGAAE",
+    "level": 1,
+    "timesAsked": 1,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "82.5 3.6 0.0 - 17.5 0.5 0.0",
+        "equity": "+0.871",
+        "lostEquity": "(-0.129)",
+        "lostEquityValue": 0.129
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "82.5 3.6 0.0 - 17.5 0.5 0.0",
+        "equity": "+1.102",
+        "lostEquity": "(+0.102)",
+        "lostEquityValue": 0.102
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "82.5 3.6 0.0 - 17.5 0.5 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "82.5 3.6 0.0 - 17.5 0.5 0.0",
+        "equity": "+0.871",
+        "lostEquity": "(-0.129)",
+        "lostEquityValue": 0.129
+      }
+    ],
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
+  },
+  {
+    "positionID": "3bYDAgg33wYAAA",
+    "matchID": "cAmvABAAGAAE",
+    "level": 1,
+    "timesAsked": 1,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "92.5 2.4 0.0 - 7.5 0.0 0.0",
+        "equity": "+0.979",
+        "lostEquity": "(-0.021)",
+        "lostEquityValue": 0.021
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "92.5 2.4 0.0 - 7.5 0.0 0.0",
+        "equity": "+2.026",
+        "lostEquity": "(+1.026)",
+        "lostEquityValue": 1.026
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "92.5 2.4 0.0 - 7.5 0.0 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "92.5 2.4 0.0 - 7.5 0.0 0.0",
+        "equity": "+0.979",
+        "lostEquity": "(-0.021)",
+        "lostEquityValue": 0.021
+      }
+    ],
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
+  },
+  {
+    "positionID": "3bYDggA33wAAEA",
+    "matchID": "cAmpABAAGAAE",
+    "level": 1,
+    "timesAsked": 1,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "19.4 4.0 0.1 - 80.6 0.0 0.0",
+        "equity": "-0.798",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "19.4 4.0 0.1 - 80.6 0.0 0.0",
+        "equity": "-1.845",
+        "lostEquity": "(-1.047)",
+        "lostEquityValue": 1.047
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "19.4 4.0 0.1 - 80.6 0.0 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(+1.798)",
+        "lostEquityValue": 1.798
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "19.4 4.0 0.1 - 80.6 0.0 0.0",
+        "equity": "-0.798",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (36.8%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "3bYJwACMnxkDQA",
+    "matchID": "MAGmAAAAAAAE",
+    "level": 1,
+    "timesAsked": 1,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "20.0 3.7 0.1 - 80.0 44.1 0.3",
+        "equity": "-1.107",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "20.0 3.7 0.1 - 80.0 44.1 0.3",
+        "equity": "-2.351",
+        "lostEquity": "(-1.244)",
+        "lostEquityValue": 1.244
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "20.0 3.7 0.1 - 80.0 44.1 0.3",
+        "equity": "+1.000",
+        "lostEquity": "(+2.107)",
+        "lostEquityValue": 2.107
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "20.0 3.7 0.1 - 80.0 44.1 0.3",
+        "equity": "-1.107",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (37.1%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "4+5jAABm3QYBDA",
+    "matchID": "MAG3ABAAGAAE",
+    "level": 1,
+    "timesAsked": 1,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "18.0 0.7 0.0 - 82.0 4.8 0.1",
+        "equity": "-0.999",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "18.0 0.7 0.0 - 82.0 4.8 0.1",
+        "equity": "-1.860",
+        "lostEquity": "(-0.861)",
+        "lostEquityValue": 0.861
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "18.0 0.7 0.0 - 82.0 4.8 0.1",
+        "equity": "+1.000",
+        "lostEquity": "(+1.999)",
+        "lostEquityValue": 1.999
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "18.0 0.7 0.0 - 82.0 4.8 0.1",
+        "equity": "-0.999",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (30.1%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "4/aYAQCmXoMBDA",
+    "matchID": "MAGrABAAGAAE",
+    "level": 1,
+    "timesAsked": 1,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "19.0 0.9 0.0 - 81.0 5.8 0.1",
+        "equity": "-0.972",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "19.0 0.9 0.0 - 81.0 5.8 0.1",
+        "equity": "-1.804",
+        "lostEquity": "(-0.832)",
+        "lostEquityValue": 0.832
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "19.0 0.9 0.0 - 81.0 5.8 0.1",
+        "equity": "+1.000",
+        "lostEquity": "(+1.972)",
+        "lostEquityValue": 1.972
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "19.0 0.9 0.0 - 81.0 5.8 0.1",
+        "equity": "-0.972",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (29.7%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "45mDIQSwhziAZQ",
+    "matchID": "MIGlAAAAAAAE",
+    "level": 1,
+    "timesAsked": 1,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "42.7 9.0 0.2 - 57.3 39.9 3.4",
+        "equity": "-0.642",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "42.7 9.0 0.2 - 57.3 39.9 3.4",
+        "equity": "-1.202",
+        "lostEquity": "(-0.559)",
+        "lostEquityValue": 0.559
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "42.7 9.0 0.2 - 57.3 39.9 3.4",
+        "equity": "+1.000",
+        "lostEquity": "(+1.642)",
+        "lostEquityValue": 1.642
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "42.7 9.0 0.2 - 57.3 39.9 3.4",
+        "equity": "-0.642",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (25.4%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "45yhgwDZOQFgFg",
+    "matchID": "UYmyACAAAAAE",
+    "level": 0,
+    "timesAsked": 1,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "37.4 11.7 0.3 - 62.6 21.7 1.0",
+        "equity": "+0.012",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "37.4 11.7 0.3 - 62.6 21.7 1.0",
+        "equity": "-0.114",
+        "lostEquity": "(-0.127)",
+        "lostEquityValue": 0.127
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "37.4 11.7 0.3 - 62.6 21.7 1.0",
+        "equity": "+1.000",
+        "lostEquity": "(+0.988)",
+        "lostEquityValue": 0.988
+      },
+      {
+        "notation": "No Redouble, Take",
+        "chances": "37.4 11.7 0.3 - 62.6 21.7 1.0",
+        "equity": "+0.012",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No redouble, take (11.4%)",
+    "correctNotation": "No Redouble, Take"
+  },
+  {
+    "positionID": "45zBADTMziwDEA",
+    "matchID": "cAmnABAAEAAE",
+    "level": 1,
+    "timesAsked": 1,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "74.0 24.4 2.0 - 26.0 7.3 0.2",
+        "equity": "+0.930",
+        "lostEquity": "(-0.070)",
+        "lostEquityValue": 0.07
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "74.0 24.4 2.0 - 26.0 7.3 0.2",
+        "equity": "+1.212",
+        "lostEquity": "(+0.212)",
+        "lostEquityValue": 0.212
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "74.0 24.4 2.0 - 26.0 7.3 0.2",
+        "equity": "+1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "74.0 24.4 2.0 - 26.0 7.3 0.2",
+        "equity": "+0.930",
+        "lostEquity": "(-0.070)",
+        "lostEquityValue": 0.07
+      }
+    ],
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
+  },
+  {
+    "positionID": "45zBQUDZOUHAFA",
+    "matchID": "UQmmACAAAAAE",
+    "level": 0,
+    "timesAsked": 2,
+    "totalLostEquity": 0.269,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "58.2 30.4 0.6 - 41.8 14.8 0.8",
+        "equity": "+0.804",
+        "lostEquity": "(-0.196)",
+        "lostEquityValue": 0.196
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "58.2 30.4 0.6 - 41.8 14.8 0.8",
+        "equity": "+1.073",
+        "lostEquity": "(+0.073)",
+        "lostEquityValue": 0.073
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "58.2 30.4 0.6 - 41.8 14.8 0.8",
+        "equity": "+1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "58.2 30.4 0.6 - 41.8 14.8 0.8",
+        "equity": "+0.804",
+        "lostEquity": "(-0.196)",
+        "lostEquityValue": 0.196
+      }
+    ],
+    "properCubeAction": "Redouble, pass",
+    "correctNotation": "Double, Pass"
+  },
+  {
+    "positionID": "48yDIQSwhziAZQ",
+    "matchID": "MIGmAAAAAAAE",
+    "level": 1,
+    "timesAsked": 1,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "41.4 8.8 0.2 - 58.6 39.5 3.1",
+        "equity": "-0.677",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "41.4 8.8 0.2 - 58.6 39.5 3.1",
+        "equity": "-1.264",
+        "lostEquity": "(-0.587)",
+        "lostEquityValue": 0.587
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "41.4 8.8 0.2 - 58.6 39.5 3.1",
+        "equity": "+1.000",
+        "lostEquity": "(+1.677)",
+        "lostEquityValue": 1.677
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "41.4 8.8 0.2 - 58.6 39.5 3.1",
+        "equity": "-0.677",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (25.9%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "48yDQSCwJ3EASw",
+    "matchID": "MAGyAAAAAAAE",
+    "level": 1,
+    "timesAsked": 1,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "47.3 12.3 0.4 - 52.7 28.5 1.6",
         "equity": "-0.329",
         "lostEquity": "(0.000)",
         "lostEquityValue": 0
       },
       {
-        "notation": "bar/20 24/23",
-        "chances": "40.1 9.6 0.4 - 59.9 15.9 0.8",
-        "equity": "-0.389",
-        "lostEquity": "(-0.060)",
-        "lostEquityValue": 0.06
+        "notation": "Double, Take",
+        "chances": "47.3 12.3 0.4 - 52.7 28.5 1.6",
+        "equity": "-0.730",
+        "lostEquity": "(-0.401)",
+        "lostEquityValue": 0.401
       },
       {
-        "notation": "bar/24 23/18",
-        "chances": "40.8 10.0 0.4 - 59.2 18.5 1.3",
-        "equity": "-0.393",
-        "lostEquity": "(-0.064)",
-        "lostEquityValue": 0.064
+        "notation": "Double, Pass",
+        "chances": "47.3 12.3 0.4 - 52.7 28.5 1.6",
+        "equity": "+1.000",
+        "lostEquity": "(+1.329)",
+        "lostEquityValue": 1.329
       },
       {
-        "notation": "bar/24 6/1*",
-        "chances": "40.6 10.2 0.4 - 59.4 18.7 1.5",
-        "equity": "-0.400",
-        "lostEquity": "(-0.070)",
-        "lostEquityValue": 0.07
-      },
-      {
-        "notation": "bar/24 13/8",
-        "chances": "40.1 10.2 0.4 - 59.9 17.9 1.2",
-        "equity": "-0.407",
-        "lostEquity": "(-0.078)",
-        "lostEquityValue": 0.078
+        "notation": "Too Good to Double",
+        "chances": "47.3 12.3 0.4 - 52.7 28.5 1.6",
+        "equity": "-0.329",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
       }
     ],
-    "properCubeAction": null
+    "properCubeAction": "No double, take (23.2%)",
+    "correctNotation": "No Double"
   },
   {
-    "positionID": "4NuGwQDg8+AEEQ",
-    "matchID": "cAmqAAAAAAAE",
-    "type": "move",
+    "positionID": "4HPkAURj5uABIQ",
+    "matchID": "cAmrAAAAAAAE",
     "level": 0,
     "timesAsked": 0,
     "totalLostEquity": 0,
     "moves": [
       {
-        "notation": "8/4 6/4",
-        "chances": "35.2 7.8 0.2 - 64.8 19.5 0.8",
-        "equity": "-0.606",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0
+        "notation": "No Double",
+        "chances": "68.0 36.1 1.6 - 32.0 6.6 0.3",
+        "equity": "+0.848",
+        "lostEquity": "(-0.152)",
+        "lostEquityValue": 0.152
       },
       {
-        "notation": "15/11 13/11",
-        "chances": "34.7 7.0 0.2 - 65.3 20.0 0.7",
-        "equity": "-0.653",
-        "lostEquity": "(-0.048)",
-        "lostEquityValue": 0.048
-      },
-      {
-        "notation": "15/13 8/4",
-        "chances": "33.0 6.6 0.2 - 67.0 20.3 0.8",
-        "equity": "-0.753",
-        "lostEquity": "(-0.148)",
-        "lostEquityValue": 0.148
-      },
-      {
-        "notation": "15/11 6/4",
-        "chances": "33.3 7.2 0.2 - 66.7 22.2 1.2",
-        "equity": "-0.778",
-        "lostEquity": "(-0.173)",
+        "notation": "Double, Take",
+        "chances": "68.0 36.1 1.6 - 32.0 6.6 0.3",
+        "equity": "+1.173",
+        "lostEquity": "(+0.173)",
         "lostEquityValue": 0.173
       },
       {
-        "notation": "15/13 6/2",
-        "chances": "32.0 6.3 0.1 - 68.0 20.8 0.7",
-        "equity": "-0.815",
-        "lostEquity": "(-0.210)",
-        "lostEquityValue": 0.21
-      }
-    ],
-    "properCubeAction": null
-  },
-  {
-    "positionID": "4NuGwQDg8+AEEQ",
-    "matchID": "cAmqAAAAAAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 5,
-    "totalLostEquity": 4.476,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "36.7 6.5 0.2 - 63.3 14.7 0.4",
-        "equity": "-0.492",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "36.7 6.5 0.2 - 63.3 14.7 0.4",
-        "equity": "-1.136",
-        "lostEquity": "(-0.644)",
-        "lostEquityValue": 0.644,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
         "notation": "Double, Pass",
-        "chances": "36.7 6.5 0.2 - 63.3 14.7 0.4",
+        "chances": "68.0 36.1 1.6 - 32.0 6.6 0.3",
         "equity": "+1.000",
-        "lostEquity": "(+1.492)",
-        "lostEquityValue": 1.492,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "36.7 6.5 0.2 - 63.3 14.7 0.4",
-        "equity": "-0.492",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (30.2%)"
-  },
-  {
-    "positionID": "4O3gAFiMz8IDCA",
-    "matchID": "MAGgAAAAAAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "64.6 24.1 2.4 - 35.4 6.9 0.3",
-        "equity": "+0.718",
-        "lostEquity": "(-0.016)",
-        "lostEquityValue": 0.016,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "64.6 24.1 2.4 - 35.4 6.9 0.3",
-        "equity": "+0.733",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "64.6 24.1 2.4 - 35.4 6.9 0.3",
-        "equity": "+1.000",
-        "lostEquity": "(+0.267)",
-        "lostEquityValue": 0.267,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "64.6 24.1 2.4 - 35.4 6.9 0.3",
-        "equity": "+0.718",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, take"
-  },
-  {
-    "positionID": "4POYA0A2HmGAJg",
-    "matchID": "cImmAEAACAAE",
-    "type": "move",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "notation": "22/16",
-        "chances": "47.9 18.8 0.5 - 52.1 14.5 1.0",
-        "equity": "+0.924",
         "lostEquity": "(0.000)",
         "lostEquityValue": 0
       },
       {
-        "notation": "21/16 9/8",
-        "chances": "46.8 18.3 0.5 - 53.2 14.3 0.7",
-        "equity": "+0.910",
-        "lostEquity": "(-0.013)",
-        "lostEquityValue": 0.013
-      },
-      {
-        "notation": "21/15",
-        "chances": "46.3 18.1 0.5 - 53.7 14.6 0.7",
-        "equity": "+0.892",
-        "lostEquity": "(-0.032)",
-        "lostEquityValue": 0.032
-      },
-      {
-        "notation": "24/23 21/16",
-        "chances": "46.5 17.2 0.4 - 53.5 13.7 0.7",
-        "equity": "+0.887",
-        "lostEquity": "(-0.036)",
-        "lostEquityValue": 0.036
-      },
-      {
-        "notation": "13/8 9/8",
-        "chances": "45.3 17.7 0.5 - 54.7 14.2 0.8",
-        "equity": "+0.849",
-        "lostEquity": "(-0.075)",
-        "lostEquityValue": 0.075
-      }
-    ],
-    "properCubeAction": null
-  },
-  {
-    "positionID": "4PPgEQKM5+AAUg",
-    "matchID": "cAmzAEAACAAE",
-    "type": "move",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "notation": "bar/21 22/16",
-        "chances": "46.6 13.7 0.5 - 53.4 14.1 0.7",
-        "equity": "+0.822",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0
-      },
-      {
-        "notation": "bar/21 13/7",
-        "chances": "44.0 13.4 0.5 - 56.0 14.9 1.0",
-        "equity": "+0.756",
-        "lostEquity": "(-0.066)",
-        "lostEquityValue": 0.066
-      },
-      {
-        "notation": "bar/15",
-        "chances": "44.1 12.5 0.4 - 55.9 14.4 0.7",
-        "equity": "+0.729",
-        "lostEquity": "(-0.093)",
-        "lostEquityValue": 0.093
-      },
-      {
-        "notation": "bar/21 8/2",
-        "chances": "42.9 13.3 0.4 - 57.1 16.1 1.0",
-        "equity": "+0.718",
-        "lostEquity": "(-0.104)",
-        "lostEquityValue": 0.104
-      },
-      {
-        "notation": "bar/21 24/18",
-        "chances": "44.4 11.5 0.4 - 55.6 13.6 0.6",
-        "equity": "+0.704",
-        "lostEquity": "(-0.118)",
-        "lostEquityValue": 0.118
-      }
-    ],
-    "properCubeAction": null
-  },
-  {
-    "positionID": "5x0AALTtdgEAAA",
-    "matchID": "QYmlAEAAEAAE",
-    "type": "move",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "notation": "7/6 4/1",
-        "chances": "86.4 0.0 0.0 - 13.6 0.0 0.0",
-        "equity": "+0.728",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0
-      },
-      {
-        "notation": "6/5 4/1",
-        "chances": "86.2 0.0 0.0 - 13.8 0.0 0.0",
-        "equity": "+0.725",
-        "lostEquity": "(-0.003)",
-        "lostEquityValue": 0.003
-      },
-      {
-        "notation": "7/3",
-        "chances": "85.5 0.0 0.0 - 14.5 0.0 0.0",
-        "equity": "+0.710",
-        "lostEquity": "(-0.018)",
-        "lostEquityValue": 0.018
-      },
-      {
-        "notation": "7/4 6/5",
-        "chances": "84.7 0.0 0.0 - 15.3 0.0 0.0",
-        "equity": "+0.694",
-        "lostEquity": "(-0.034)",
-        "lostEquityValue": 0.034
-      },
-      {
-        "notation": "6/2",
-        "chances": "84.3 0.0 0.0 - 15.7 0.0 0.0",
-        "equity": "+0.686",
-        "lostEquity": "(-0.042)",
-        "lostEquityValue": 0.042
-      }
-    ],
-    "properCubeAction": null
-  },
-  {
-    "positionID": "7DaDgwC2MyNgQA",
-    "matchID": "MAGpACAAAAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "30.7 6.3 0.1 - 69.3 24.4 0.7",
-        "equity": "-0.766",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "30.7 6.3 0.1 - 69.3 24.4 0.7",
-        "equity": "-1.956",
-        "lostEquity": "(-1.190)",
-        "lostEquityValue": 1.19,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "30.7 6.3 0.1 - 69.3 24.4 0.7",
-        "equity": "+1.000",
-        "lostEquity": "(+1.766)",
-        "lostEquityValue": 1.766,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
         "notation": "Too Good to Double",
-        "chances": "30.7 6.3 0.1 - 69.3 24.4 0.7",
-        "equity": "-0.766",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (40.3%)"
-  },
-  {
-    "positionID": "7t4AAODabQAABg",
-    "matchID": "MIH2ABAAAAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "4.9 0.0 0.0 - 95.1 19.8 0.6",
-        "equity": "-1.165",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "4.9 0.0 0.0 - 95.1 19.8 0.6",
-        "equity": "-2.417",
-        "lostEquity": "(-1.251)",
-        "lostEquityValue": 1.251,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "4.9 0.0 0.0 - 95.1 19.8 0.6",
-        "equity": "+1.000",
-        "lostEquity": "(+2.165)",
-        "lostEquityValue": 2.165,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "4.9 0.0 0.0 - 95.1 19.8 0.6",
-        "equity": "-1.165",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (36.6%)"
-  },
-  {
-    "positionID": "8N4NBgDYzhEMBg",
-    "matchID": "MAHmABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "21.2 1.6 0.0 - 78.8 6.0 0.0",
-        "equity": "-0.999",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "21.2 1.6 0.0 - 78.8 6.0 0.0",
-        "equity": "-2.147",
-        "lostEquity": "(-1.148)",
-        "lostEquityValue": 1.148,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "21.2 1.6 0.0 - 78.8 6.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+1.999)",
-        "lostEquityValue": 1.999,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "21.2 1.6 0.0 - 78.8 6.0 0.0",
-        "equity": "-0.999",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (36.5%)"
-  },
-  {
-    "positionID": "8O4NBgDbNJgBGA",
-    "matchID": "MAHvAFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "22.0 2.0 0.0 - 78.0 6.3 0.2",
-        "equity": "-0.972",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "22.0 2.0 0.0 - 78.0 6.3 0.2",
-        "equity": "-1.800",
-        "lostEquity": "(-0.828)",
-        "lostEquityValue": 0.828,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "22.0 2.0 0.0 - 78.0 6.3 0.2",
-        "equity": "+1.000",
-        "lostEquity": "(+1.972)",
-        "lostEquityValue": 1.972,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "22.0 2.0 0.0 - 78.0 6.3 0.2",
-        "equity": "-0.972",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (29.6%)"
-  },
-  {
-    "positionID": "9HYAAOjYAAAAAA",
-    "matchID": "cAnpAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "95.6 0.0 0.0 - 4.4 0.0 0.0",
-        "equity": "+0.988",
-        "lostEquity": "(-0.012)",
-        "lostEquityValue": 0.012,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "95.6 0.0 0.0 - 4.4 0.0 0.0",
-        "equity": "+1.721",
-        "lostEquity": "(+0.721)",
-        "lostEquityValue": 0.721,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "95.6 0.0 0.0 - 4.4 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "95.6 0.0 0.0 - 4.4 0.0 0.0",
-        "equity": "+0.988",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "F287AABsuwkIBg",
-    "matchID": "MAHqABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "15.7 0.7 0.0 - 84.3 3.2 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "15.7 0.7 0.0 - 84.3 3.2 0.0",
-        "equity": "-2.153",
-        "lostEquity": "(-1.153)",
-        "lostEquityValue": 1.153,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "15.7 0.7 0.0 - 84.3 3.2 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+2.000)",
-        "lostEquityValue": 2,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "15.7 0.7 0.0 - 84.3 3.2 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (36.6%)"
-  },
-  {
-    "positionID": "F7eNAQBsuwEMBg",
-    "matchID": "MAHnABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "18.4 1.0 0.0 - 81.6 5.0 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "18.4 1.0 0.0 - 81.6 5.0 0.0",
-        "equity": "-2.153",
-        "lostEquity": "(-1.153)",
-        "lostEquityValue": 1.153,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "18.4 1.0 0.0 - 81.6 5.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+2.000)",
-        "lostEquityValue": 2,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "18.4 1.0 0.0 - 81.6 5.0 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (36.6%)"
-  },
-  {
-    "positionID": "G/cBAA7YbgcDCA",
-    "matchID": "cAnnAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "80.4 11.9 0.3 - 19.6 2.0 0.0",
-        "equity": "+0.977",
-        "lostEquity": "(-0.023)",
-        "lostEquityValue": 0.023,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "80.4 11.9 0.3 - 19.6 2.0 0.0",
-        "equity": "+1.564",
-        "lostEquity": "(+0.564)",
-        "lostEquityValue": 0.564,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "80.4 11.9 0.3 - 19.6 2.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "80.4 11.9 0.3 - 19.6 2.0 0.0",
-        "equity": "+0.977",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "Gs/BA0DbdgcAAA",
-    "matchID": "MAHqAFAAIAAE",
-    "type": "move",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "notation": "6/2 5/3",
-        "chances": "98.1 85.7 0.1 - 1.9 0.0 0.0",
-        "equity": "+2.621",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0
-      },
-      {
-        "notation": "6/4 5/1",
-        "chances": "97.8 84.8 0.2 - 2.2 0.0 0.0",
-        "equity": "+2.594",
-        "lostEquity": "(-0.027)",
-        "lostEquityValue": 0.027
-      },
-      {
-        "notation": "6/off",
-        "chances": "97.1 85.7 0.2 - 2.9 0.0 0.0",
-        "equity": "+2.580",
-        "lostEquity": "(-0.042)",
-        "lostEquityValue": 0.042
-      },
-      {
-        "notation": "4/2 4/off",
-        "chances": "97.0 75.6 0.3 - 3.0 0.0 0.0",
-        "equity": "+2.382",
-        "lostEquity": "(-0.240)",
-        "lostEquityValue": 0.24
-      },
-      {
-        "notation": "6/4 6/2",
-        "chances": "87.7 66.7 0.2 - 12.3 0.0 0.0",
-        "equity": "+1.866",
-        "lostEquity": "(-0.756)",
-        "lostEquityValue": 0.756
-      }
-    ],
-    "properCubeAction": null
-  },
-  {
-    "positionID": "HRsAALK3AwAAAA",
-    "matchID": "MIHlAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "7.6 0.0 0.0 - 92.4 0.0 0.0",
-        "equity": "-0.978",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "7.6 0.0 0.0 - 92.4 0.0 0.0",
-        "equity": "-1.926",
-        "lostEquity": "(-0.948)",
-        "lostEquityValue": 0.948,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "7.6 0.0 0.0 - 92.4 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+1.978)",
-        "lostEquityValue": 1.978,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "7.6 0.0 0.0 - 92.4 0.0 0.0",
-        "equity": "-0.978",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (32.4%)"
-  },
-  {
-    "positionID": "IAAA4BkAAAAAAA",
-    "matchID": "MAHqAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "0.5 0.0 0.0 - 99.5 0.0 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "0.5 0.0 0.0 - 99.5 0.0 0.0",
-        "equity": "-1.926",
-        "lostEquity": "(-0.926)",
-        "lostEquityValue": 0.926,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "0.5 0.0 0.0 - 99.5 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+2.000)",
-        "lostEquityValue": 2,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "0.5 0.0 0.0 - 99.5 0.0 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (31.6%)"
-  },
-  {
-    "positionID": "M7cdEAC27QQDQA",
-    "matchID": "cIntAAAAAAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "26.7 3.4 0.0 - 73.3 8.9 0.1",
-        "equity": "-0.741",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "26.7 3.4 0.0 - 73.3 8.9 0.1",
-        "equity": "-1.560",
-        "lostEquity": "(-0.819)",
-        "lostEquityValue": 0.819,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "26.7 3.4 0.0 - 73.3 8.9 0.1",
-        "equity": "+1.000",
-        "lostEquity": "(+1.741)",
-        "lostEquityValue": 1.741,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "26.7 3.4 0.0 - 73.3 8.9 0.1",
-        "equity": "-0.741",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (32.0%)"
-  },
-  {
-    "positionID": "W/YDAAzYtoMJQA",
-    "matchID": "cIntAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "73.0 16.0 0.6 - 27.0 9.6 0.1",
-        "equity": "+0.908",
-        "lostEquity": "(-0.092)",
-        "lostEquityValue": 0.092,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "73.0 16.0 0.6 - 27.0 9.6 0.1",
-        "equity": "+1.414",
-        "lostEquity": "(+0.414)",
-        "lostEquityValue": 0.414,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "73.0 16.0 0.6 - 27.0 9.6 0.1",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "73.0 16.0 0.6 - 27.0 9.6 0.1",
-        "equity": "+0.908",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "Yj87ACDYbQKIDQ",
-    "matchID": "cInpAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "59.4 13.6 0.5 - 40.6 13.6 0.5",
-        "equity": "+0.600",
-        "lostEquity": "(-0.071)",
-        "lostEquityValue": 0.071,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "59.4 13.6 0.5 - 40.6 13.6 0.5",
-        "equity": "+0.671",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "59.4 13.6 0.5 - 40.6 13.6 0.5",
-        "equity": "+1.000",
-        "lostEquity": "(+0.329)",
-        "lostEquityValue": 0.329,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "59.4 13.6 0.5 - 40.6 13.6 0.5",
-        "equity": "+0.600",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, take"
-  },
-  {
-    "positionID": "Yn82AAjYNoHARg",
-    "matchID": "cInkAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "56.7 13.8 0.5 - 43.3 19.0 1.0",
-        "equity": "+0.539",
-        "lostEquity": "(-0.013)",
-        "lostEquityValue": 0.013,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "56.7 13.8 0.5 - 43.3 19.0 1.0",
-        "equity": "+0.552",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "56.7 13.8 0.5 - 43.3 19.0 1.0",
-        "equity": "+1.000",
-        "lostEquity": "(+0.448)",
-        "lostEquityValue": 0.448,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "56.7 13.8 0.5 - 43.3 19.0 1.0",
-        "equity": "+0.539",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, take"
-  },
-  {
-    "positionID": "ZXsAAFh7OwAAAA",
-    "matchID": "MAHlAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "28.5 0.0 0.0 - 71.5 0.0 0.0",
-        "equity": "-0.651",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "28.5 0.0 0.0 - 71.5 0.0 0.0",
-        "equity": "-1.867",
-        "lostEquity": "(-1.216)",
-        "lostEquityValue": 1.216,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "28.5 0.0 0.0 - 71.5 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+1.651)",
-        "lostEquityValue": 1.651,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "28.5 0.0 0.0 - 71.5 0.0 0.0",
-        "equity": "-0.651",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (42.4%)"
-  },
-  {
-    "positionID": "ZbcNBgCb7gEIDA",
-    "matchID": "MAHlAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "24.0 1.9 0.0 - 76.0 6.4 0.1",
-        "equity": "-0.970",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "24.0 1.9 0.0 - 76.0 6.4 0.1",
-        "equity": "-1.935",
-        "lostEquity": "(-0.965)",
-        "lostEquityValue": 0.965,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "24.0 1.9 0.0 - 76.0 6.4 0.1",
-        "equity": "+1.000",
-        "lostEquity": "(+1.970)",
-        "lostEquityValue": 1.97,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "24.0 1.9 0.0 - 76.0 6.4 0.1",
-        "equity": "-0.970",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (32.9%)"
-  },
-  {
-    "positionID": "a28HAIC4ewAAAA",
-    "matchID": "cInqAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "73.8 0.0 0.0 - 26.2 0.0 0.0",
-        "equity": "+0.688",
-        "lostEquity": "(-0.020)",
-        "lostEquityValue": 0.02,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "73.8 0.0 0.0 - 26.2 0.0 0.0",
-        "equity": "+0.708",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "73.8 0.0 0.0 - 26.2 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+0.292)",
-        "lostEquityValue": 0.292,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "73.8 0.0 0.0 - 26.2 0.0 0.0",
-        "equity": "+0.688",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, take"
-  },
-  {
-    "positionID": "bLcBMEHsnAdDAA",
-    "matchID": "UQmyAAAAAAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 2,
-    "totalLostEquity": 0.086,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "68.1 21.8 0.4 - 31.9 6.1 0.2",
-        "equity": "+0.805",
-        "lostEquity": "(-0.043)",
-        "lostEquityValue": 0.043,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "68.1 21.8 0.4 - 31.9 6.1 0.2",
+        "chances": "68.0 36.1 1.6 - 32.0 6.6 0.3",
         "equity": "+0.848",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "68.1 21.8 0.4 - 31.9 6.1 0.2",
-        "equity": "+1.000",
-        "lostEquity": "(+0.152)",
-        "lostEquityValue": 0.152,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "68.1 21.8 0.4 - 31.9 6.1 0.2",
-        "equity": "+0.805",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
+        "lostEquity": "(-0.152)",
+        "lostEquityValue": 0.152
       }
     ],
-    "properCubeAction": "Redouble, take"
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
   },
   {
-    "positionID": "bLcBMFDsdh4BAA",
-    "matchID": "UQmuAAAAAAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 1,
-    "totalLostEquity": 0.319,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "83.2 45.5 1.1 - 16.8 1.4 0.0",
-        "equity": "+1.319",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "83.2 45.5 1.1 - 16.8 1.4 0.0",
-        "equity": "+1.907",
-        "lostEquity": "(+0.588)",
-        "lostEquityValue": 0.588,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "83.2 45.5 1.1 - 16.8 1.4 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(-0.319)",
-        "lostEquityValue": 0.319,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Redouble, Pass",
-        "chances": "83.2 45.5 1.1 - 16.8 1.4 0.0",
-        "equity": "+1.319",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      }
-    ],
-    "properCubeAction": "Too good to redouble, pass (35.2%)"
-  },
-  {
-    "positionID": "bLcBMFDsdh5AAA",
-    "matchID": "UYmmAAAAAAAE",
-    "type": "move",
+    "positionID": "4HPkAWBjZvABMA",
+    "matchID": "cImyAAAAAAAE",
     "level": 0,
     "timesAsked": 0,
     "totalLostEquity": 0,
     "moves": [
       {
-        "notation": "17/16 8/3",
-        "chances": "79.5 39.1 1.1 - 20.5 2.2 0.0",
-        "equity": "+1.202",
+        "notation": "No Double",
+        "chances": "67.3 39.1 1.6 - 32.7 7.8 0.4",
+        "equity": "+0.888",
+        "lostEquity": "(-0.112)",
+        "lostEquityValue": 0.112
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "67.3 39.1 1.6 - 32.7 7.8 0.4",
+        "equity": "+1.182",
+        "lostEquity": "(+0.182)",
+        "lostEquityValue": 0.182
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "67.3 39.1 1.6 - 32.7 7.8 0.4",
+        "equity": "+1.000",
         "lostEquity": "(0.000)",
         "lostEquityValue": 0
       },
       {
-        "notation": "8/3 6/5",
-        "chances": "78.7 39.2 1.1 - 21.3 2.4 0.0",
-        "equity": "+1.192",
-        "lostEquity": "(-0.010)",
-        "lostEquityValue": 0.01
+        "notation": "Too Good to Double",
+        "chances": "67.3 39.1 1.6 - 32.7 7.8 0.4",
+        "equity": "+0.888",
+        "lostEquity": "(-0.112)",
+        "lostEquityValue": 0.112
+      }
+    ],
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
+  },
+  {
+    "positionID": "4PPgASSYZ/ABMA",
+    "matchID": "MAGgACAAGAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "55.6 17.7 0.7 - 44.4 11.3 0.5",
+        "equity": "+0.455",
+        "lostEquity": "(-0.015)",
+        "lostEquityValue": 0.015
       },
       {
-        "notation": "8/3 4/3",
-        "chances": "76.3 36.1 1.1 - 23.7 3.0 0.1",
-        "equity": "+1.124",
+        "notation": "Double, Take",
+        "chances": "55.6 17.7 0.7 - 44.4 11.3 0.5",
+        "equity": "+0.470",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "55.6 17.7 0.7 - 44.4 11.3 0.5",
+        "equity": "+1.000",
+        "lostEquity": "(+0.530)",
+        "lostEquityValue": 0.53
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "55.6 17.7 0.7 - 44.4 11.3 0.5",
+        "equity": "+0.455",
+        "lostEquity": "(-0.015)",
+        "lostEquityValue": 0.015
+      }
+    ],
+    "properCubeAction": "Double, take",
+    "correctNotation": "Double, Take"
+  },
+  {
+    "positionID": "5jaDATCMzywDQA",
+    "matchID": "MIGuAAAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "35.5 9.0 0.5 - 64.5 33.2 1.0",
+        "equity": "-0.751",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "35.5 9.0 0.5 - 64.5 33.2 1.0",
+        "equity": "-1.462",
+        "lostEquity": "(-0.710)",
+        "lostEquityValue": 0.71
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "35.5 9.0 0.5 - 64.5 33.2 1.0",
+        "equity": "+1.000",
+        "lostEquity": "(+1.751)",
+        "lostEquityValue": 1.751
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "35.5 9.0 0.5 - 64.5 33.2 1.0",
+        "equity": "-0.751",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (28.9%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "5wIAAL87BQIAAA",
+    "matchID": "MIGqABAAEAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "0.0 0.0 0.0 - 100.0 0.0 0.0",
+        "equity": "-1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "0.0 0.0 0.0 - 100.0 0.0 0.0",
+        "equity": "-2.727",
+        "lostEquity": "(-1.727)",
+        "lostEquityValue": 1.727
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "0.0 0.0 0.0 - 100.0 0.0 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(+2.000)",
+        "lostEquityValue": 2
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "0.0 0.0 0.0 - 100.0 0.0 0.0",
+        "equity": "-1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (46.3%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "5z0XAAC2bQDgGA",
+    "matchID": "UQmzACAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "52.5 5.4 0.1 - 47.5 22.7 0.6",
+        "equity": "+0.261",
+        "lostEquity": "(-0.200)",
+        "lostEquityValue": 0.2
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "52.5 5.4 0.1 - 47.5 22.7 0.6",
+        "equity": "+0.461",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "52.5 5.4 0.1 - 47.5 22.7 0.6",
+        "equity": "+1.000",
+        "lostEquity": "(+0.539)",
+        "lostEquityValue": 0.539
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "52.5 5.4 0.1 - 47.5 22.7 0.6",
+        "equity": "+0.261",
+        "lostEquity": "(-0.200)",
+        "lostEquityValue": 0.2
+      }
+    ],
+    "properCubeAction": "Redouble, take",
+    "correctNotation": "Double, Take"
+  },
+  {
+    "positionID": "854HAEDsGiLgGA",
+    "matchID": "UQmyACAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "51.1 6.5 0.1 - 48.9 27.9 1.5",
+        "equity": "+0.409",
+        "lostEquity": "(-0.006)",
+        "lostEquityValue": 0.006
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "51.1 6.5 0.1 - 48.9 27.9 1.5",
+        "equity": "+0.415",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "51.1 6.5 0.1 - 48.9 27.9 1.5",
+        "equity": "+1.000",
+        "lostEquity": "(+0.585)",
+        "lostEquityValue": 0.585
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "51.1 6.5 0.1 - 48.9 27.9 1.5",
+        "equity": "+0.409",
+        "lostEquity": "(-0.006)",
+        "lostEquityValue": 0.006
+      }
+    ],
+    "properCubeAction": "Redouble, take",
+    "correctNotation": "Double, Take"
+  },
+  {
+    "positionID": "854HAgDsGoDiGA",
+    "matchID": "UQmzACAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "36.3 3.9 0.1 - 63.7 44.6 2.6",
+        "equity": "-0.258",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "36.3 3.9 0.1 - 63.7 44.6 2.6",
+        "equity": "-0.273",
+        "lostEquity": "(-0.015)",
+        "lostEquityValue": 0.015
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "36.3 3.9 0.1 - 63.7 44.6 2.6",
+        "equity": "+1.000",
+        "lostEquity": "(+1.258)",
+        "lostEquityValue": 1.258
+      },
+      {
+        "notation": "No Redouble, Take",
+        "chances": "36.3 3.9 0.1 - 63.7 44.6 2.6",
+        "equity": "-0.258",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No redouble, take (1.2%)",
+    "correctNotation": "No Redouble, Take"
+  },
+  {
+    "positionID": "854HBAC2bQBgTA",
+    "matchID": "UYmpACAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "29.7 1.8 0.0 - 70.3 41.8 1.9",
+        "equity": "-0.499",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "29.7 1.8 0.0 - 70.3 41.8 1.9",
+        "equity": "-0.597",
+        "lostEquity": "(-0.098)",
+        "lostEquityValue": 0.098
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "29.7 1.8 0.0 - 70.3 41.8 1.9",
+        "equity": "+1.000",
+        "lostEquity": "(+1.499)",
+        "lostEquityValue": 1.499
+      },
+      {
+        "notation": "No Redouble, Take",
+        "chances": "29.7 1.8 0.0 - 70.3 41.8 1.9",
+        "equity": "-0.499",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No redouble, take (6.1%)",
+    "correctNotation": "No Redouble, Take"
+  },
+  {
+    "positionID": "Gp8ZAyBu2wRgQA",
+    "matchID": "cAmpAAAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "72.2 36.3 0.9 - 27.8 5.8 0.2",
+        "equity": "+0.922",
         "lostEquity": "(-0.078)",
         "lostEquityValue": 0.078
       },
       {
-        "notation": "17/12 6/5",
-        "chances": "77.6 32.0 0.8 - 22.4 2.6 0.0",
-        "equity": "+1.046",
-        "lostEquity": "(-0.156)",
-        "lostEquityValue": 0.156
-      },
-      {
-        "notation": "17/11",
-        "chances": "77.5 30.8 0.8 - 22.5 2.6 0.1",
-        "equity": "+1.025",
-        "lostEquity": "(-0.177)",
-        "lostEquityValue": 0.177
-      }
-    ],
-    "properCubeAction": null
-  },
-  {
-    "positionID": "bLsJCAYXt40BAA",
-    "matchID": "cAnvABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "81.9 4.3 0.0 - 18.1 1.0 0.0",
-        "equity": "+0.997",
-        "lostEquity": "(-0.003)",
-        "lostEquityValue": 0.003,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
         "notation": "Double, Take",
-        "chances": "81.9 4.3 0.0 - 18.1 1.0 0.0",
-        "equity": "+1.313",
-        "lostEquity": "(+0.313)",
-        "lostEquityValue": 0.313,
-        "isCorrect": false
+        "chances": "72.2 36.3 0.9 - 27.8 5.8 0.2",
+        "equity": "+1.398",
+        "lostEquity": "(+0.398)",
+        "lostEquityValue": 0.398
       },
       {
-        "type": "cube",
         "notation": "Double, Pass",
-        "chances": "81.9 4.3 0.0 - 18.1 1.0 0.0",
+        "chances": "72.2 36.3 0.9 - 27.8 5.8 0.2",
         "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "81.9 4.3 0.0 - 18.1 1.0 0.0",
-        "equity": "+0.997",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "bLuDAAYXbzsAAA",
-    "matchID": "cInuABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "83.7 2.7 0.0 - 16.3 0.6 0.0",
-        "equity": "+0.982",
-        "lostEquity": "(-0.018)",
-        "lostEquityValue": 0.018,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "83.7 2.7 0.0 - 16.3 0.6 0.0",
-        "equity": "+1.377",
-        "lostEquity": "(+0.377)",
-        "lostEquityValue": 0.377,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "83.7 2.7 0.0 - 16.3 0.6 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "83.7 2.7 0.0 - 16.3 0.6 0.0",
-        "equity": "+0.982",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "cD8PBgA2DhjBDg",
-    "matchID": "cAmqAEAACAAE",
-    "type": "move",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "notation": "22/18 13/11",
-        "chances": "39.0 5.9 0.1 - 61.0 26.8 1.1",
-        "equity": "+0.367",
         "lostEquity": "(0.000)",
         "lostEquityValue": 0
       },
       {
-        "notation": "22/16",
-        "chances": "38.8 5.9 0.1 - 61.2 23.3 0.8",
-        "equity": "+0.360",
-        "lostEquity": "(-0.007)",
-        "lostEquityValue": 0.007
-      },
-      {
-        "notation": "22/18 6/4",
-        "chances": "38.8 5.5 0.1 - 61.2 29.2 1.3",
-        "equity": "+0.348",
-        "lostEquity": "(-0.019)",
-        "lostEquityValue": 0.019
-      },
-      {
-        "notation": "13/9 6/4",
-        "chances": "38.4 5.8 0.1 - 61.6 27.4 1.1",
-        "equity": "+0.344",
-        "lostEquity": "(-0.023)",
-        "lostEquityValue": 0.023
-      },
-      {
-        "notation": "22/18 16/14",
-        "chances": "38.0 5.6 0.1 - 62.0 26.8 1.0",
-        "equity": "+0.328",
-        "lostEquity": "(-0.039)",
-        "lostEquityValue": 0.039
-      }
-    ],
-    "properCubeAction": null
-  },
-  {
-    "positionID": "cG8HgwDYziUAQw",
-    "matchID": "MAHvABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "34.8 8.1 0.2 - 65.2 12.9 0.4",
-        "equity": "-0.580",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "34.8 8.1 0.2 - 65.2 12.9 0.4",
-        "equity": "-1.399",
-        "lostEquity": "(-0.818)",
-        "lostEquityValue": 0.818,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "34.8 8.1 0.2 - 65.2 12.9 0.4",
-        "equity": "+1.000",
-        "lostEquity": "(+1.580)",
-        "lostEquityValue": 1.58,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
         "notation": "Too Good to Double",
-        "chances": "34.8 8.1 0.2 - 65.2 12.9 0.4",
-        "equity": "-0.580",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
+        "chances": "72.2 36.3 0.9 - 27.8 5.8 0.2",
+        "equity": "+0.922",
+        "lostEquity": "(-0.078)",
+        "lostEquityValue": 0.078
       }
     ],
-    "properCubeAction": "No double, take (34.1%)"
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
   },
   {
-    "positionID": "cHcTBwDbmJgBKA",
-    "matchID": "MIHlAFAAEAAE",
-    "type": "cube",
+    "positionID": "N98AAFC37YAgAA",
+    "matchID": "MAGgABAAGAAE",
     "level": 0,
     "timesAsked": 0,
     "totalLostEquity": 0,
     "moves": [
       {
-        "type": "cube",
         "notation": "No Double",
-        "chances": "25.2 5.4 0.0 - 74.8 14.1 0.5",
-        "equity": "-0.856",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
+        "chances": "89.6 0.0 0.0 - 10.4 1.3 0.0",
+        "equity": "+0.931",
+        "lostEquity": "(-0.069)",
+        "lostEquityValue": 0.069
       },
       {
-        "type": "cube",
         "notation": "Double, Take",
-        "chances": "25.2 5.4 0.0 - 74.8 14.1 0.5",
-        "equity": "-1.889",
-        "lostEquity": "(-1.033)",
-        "lostEquityValue": 1.033,
-        "isCorrect": false
+        "chances": "89.6 0.0 0.0 - 10.4 1.3 0.0",
+        "equity": "+1.444",
+        "lostEquity": "(+0.444)",
+        "lostEquityValue": 0.444
       },
       {
-        "type": "cube",
         "notation": "Double, Pass",
-        "chances": "25.2 5.4 0.0 - 74.8 14.1 0.5",
+        "chances": "89.6 0.0 0.0 - 10.4 1.3 0.0",
         "equity": "+1.000",
-        "lostEquity": "(+1.856)",
-        "lostEquityValue": 1.856,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "25.2 5.4 0.0 - 74.8 14.1 0.5",
-        "equity": "-0.856",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (35.8%)"
-  },
-  {
-    "positionID": "cHeDMQDbGMwBUA",
-    "matchID": "MIHqAFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "27.5 6.0 0.1 - 72.5 19.1 0.9",
-        "equity": "-0.938",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "27.5 6.0 0.1 - 72.5 19.1 0.9",
-        "equity": "-1.911",
-        "lostEquity": "(-0.972)",
-        "lostEquityValue": 0.972,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "27.5 6.0 0.1 - 72.5 19.1 0.9",
-        "equity": "+1.000",
-        "lostEquity": "(+1.938)",
-        "lostEquityValue": 1.938,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "27.5 6.0 0.1 - 72.5 19.1 0.9",
-        "equity": "-0.938",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (33.4%)"
-  },
-  {
-    "positionID": "cO8GIwDYzhEEQw",
-    "matchID": "MAHvABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "29.2 5.6 0.1 - 70.8 14.4 0.4",
-        "equity": "-0.803",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "29.2 5.6 0.1 - 70.8 14.4 0.4",
-        "equity": "-1.784",
-        "lostEquity": "(-0.980)",
-        "lostEquityValue": 0.98,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "29.2 5.6 0.1 - 70.8 14.4 0.4",
-        "equity": "+1.000",
-        "lostEquity": "(+1.803)",
-        "lostEquityValue": 1.803,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "29.2 5.6 0.1 - 70.8 14.4 0.4",
-        "equity": "-0.803",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (35.2%)"
-  },
-  {
-    "positionID": "cfcAALDtdgIAAA",
-    "matchID": "MAHqAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "31.5 0.0 0.0 - 68.5 0.0 0.0",
-        "equity": "-0.533",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "31.5 0.0 0.0 - 68.5 0.0 0.0",
-        "equity": "-1.853",
-        "lostEquity": "(-1.320)",
-        "lostEquityValue": 1.32,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "31.5 0.0 0.0 - 68.5 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+1.533)",
-        "lostEquityValue": 1.533,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "31.5 0.0 0.0 - 68.5 0.0 0.0",
-        "equity": "-0.533",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (46.3%)"
-  },
-  {
-    "positionID": "eAIAAAgAAAAAAA",
-    "matchID": "cInpAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
-        "equity": "+1.926",
-        "lostEquity": "(+0.926)",
-        "lostEquityValue": 0.926,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "eAYAAFQAAAAAAA",
-    "matchID": "cInyAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "98.4 0.0 0.0 - 1.6 0.0 0.0",
-        "equity": "+0.995",
-        "lostEquity": "(-0.005)",
-        "lostEquityValue": 0.005,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "98.4 0.0 0.0 - 1.6 0.0 0.0",
-        "equity": "+1.853",
-        "lostEquity": "(+0.853)",
-        "lostEquityValue": 0.853,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "98.4 0.0 0.0 - 1.6 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "98.4 0.0 0.0 - 1.6 0.0 0.0",
-        "equity": "+0.995",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "eB0AAKIFAAAAAA",
-    "matchID": "cInmAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "98.7 0.0 0.0 - 1.3 0.0 0.0",
-        "equity": "+0.999",
-        "lostEquity": "(-0.001)",
-        "lostEquityValue": 0.001,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "98.7 0.0 0.0 - 1.3 0.0 0.0",
-        "equity": "+1.866",
-        "lostEquity": "(+0.866)",
-        "lostEquityValue": 0.866,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "98.7 0.0 0.0 - 1.3 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "98.7 0.0 0.0 - 1.3 0.0 0.0",
-        "equity": "+0.999",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "em8DAAa3eRsAAA",
-    "matchID": "cAnyABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "91.9 2.4 0.0 - 8.1 0.1 0.0",
-        "equity": "+0.977",
-        "lostEquity": "(-0.023)",
-        "lostEquityValue": 0.023,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "91.9 2.4 0.0 - 8.1 0.1 0.0",
-        "equity": "+1.796",
-        "lostEquity": "(+0.796)",
-        "lostEquityValue": 0.796,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "91.9 2.4 0.0 - 8.1 0.1 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "91.9 2.4 0.0 - 8.1 0.1 0.0",
-        "equity": "+0.977",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "eu8NAAB/FwAAAA",
-    "matchID": "cAngABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "99.8 0.0 0.0 - 0.2 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "99.8 0.0 0.0 - 0.2 0.0 0.0",
-        "equity": "+2.143",
-        "lostEquity": "(+1.143)",
-        "lostEquityValue": 1.143,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "99.8 0.0 0.0 - 0.2 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "99.8 0.0 0.0 - 0.2 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "f+MZAAC3bQMAQg",
-    "matchID": "MAHlAFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "20.6 0.8 0.0 - 79.4 2.9 0.0",
-        "equity": "-0.914",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "20.6 0.8 0.0 - 79.4 2.9 0.0",
-        "equity": "-1.800",
-        "lostEquity": "(-0.886)",
-        "lostEquityValue": 0.886,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "20.6 0.8 0.0 - 79.4 2.9 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+1.914)",
-        "lostEquityValue": 1.914,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "20.6 0.8 0.0 - 79.4 2.9 0.0",
-        "equity": "-0.914",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (31.6%)"
-  },
-  {
-    "positionID": "fxcAAKD3dhAAAA",
-    "matchID": "MAHnABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "0.4 0.0 0.0 - 99.6 0.0 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "0.4 0.0 0.0 - 99.6 0.0 0.0",
-        "equity": "-2.153",
-        "lostEquity": "(-1.153)",
-        "lostEquityValue": 1.153,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "0.4 0.0 0.0 - 99.6 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+2.000)",
-        "lostEquityValue": 2,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "0.4 0.0 0.0 - 99.6 0.0 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (36.6%)"
-  },
-  {
-    "positionID": "jM/CAwjg7eAAWA",
-    "matchID": "cAmvAAAAAAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "40.4 9.2 0.3 - 59.6 21.1 1.8",
-        "equity": "-0.451",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "40.4 9.2 0.3 - 59.6 21.1 1.8",
-        "equity": "-1.022",
-        "lostEquity": "(-0.571)",
-        "lostEquityValue": 0.571,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "40.4 9.2 0.3 - 59.6 21.1 1.8",
-        "equity": "+1.000",
-        "lostEquity": "(+1.451)",
-        "lostEquityValue": 1.451,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "40.4 9.2 0.3 - 59.6 21.1 1.8",
-        "equity": "-0.451",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (28.2%)"
-  },
-  {
-    "positionID": "jf0BCAzYtsEBDA",
-    "matchID": "cInqAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "77.0 18.7 0.7 - 23.0 4.5 0.1",
-        "equity": "+0.998",
-        "lostEquity": "(-0.002)",
-        "lostEquityValue": 0.002,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "77.0 18.7 0.7 - 23.0 4.5 0.1",
-        "equity": "+1.725",
-        "lostEquity": "(+0.725)",
-        "lostEquityValue": 0.725,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "77.0 18.7 0.7 - 23.0 4.5 0.1",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "77.0 18.7 0.7 - 23.0 4.5 0.1",
-        "equity": "+0.998",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "jf0FAAzYtpEhCA",
-    "matchID": "cInpAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "77.5 14.9 0.4 - 22.5 3.8 0.0",
-        "equity": "+0.980",
-        "lostEquity": "(-0.020)",
-        "lostEquityValue": 0.02,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "77.5 14.9 0.4 - 22.5 3.8 0.0",
-        "equity": "+1.573",
-        "lostEquity": "(+0.573)",
-        "lostEquityValue": 0.573,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "77.5 14.9 0.4 - 22.5 3.8 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "77.5 14.9 0.4 - 22.5 3.8 0.0",
-        "equity": "+0.980",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "m+4BCAzY3Q4GAA",
-    "matchID": "cAn3AFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "80.7 9.3 0.3 - 19.3 1.3 0.0",
-        "equity": "+0.993",
-        "lostEquity": "(-0.007)",
-        "lostEquityValue": 0.007,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "80.7 9.3 0.3 - 19.3 1.3 0.0",
-        "equity": "+1.460",
-        "lostEquity": "(+0.460)",
-        "lostEquityValue": 0.46,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "80.7 9.3 0.3 - 19.3 1.3 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "80.7 9.3 0.3 - 19.3 1.3 0.0",
-        "equity": "+0.993",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "m+4BCAzYbgcTAA",
-    "matchID": "cAnzAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "81.7 12.9 0.5 - 18.3 2.1 0.0",
-        "equity": "+0.999",
-        "lostEquity": "(-0.001)",
-        "lostEquityValue": 0.001,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "81.7 12.9 0.5 - 18.3 2.1 0.0",
-        "equity": "+1.677",
-        "lostEquity": "(+0.677)",
-        "lostEquityValue": 0.677,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "81.7 12.9 0.5 - 18.3 2.1 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "81.7 12.9 0.5 - 18.3 2.1 0.0",
-        "equity": "+0.999",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "m9sBCAxltw0GAA",
-    "matchID": "cAnrAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "76.7 7.0 0.1 - 23.3 2.1 0.0",
-        "equity": "+0.942",
-        "lostEquity": "(-0.058)",
-        "lostEquityValue": 0.058,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "76.7 7.0 0.1 - 23.3 2.1 0.0",
-        "equity": "+1.168",
-        "lostEquity": "(+0.168)",
-        "lostEquityValue": 0.168,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "76.7 7.0 0.1 - 23.3 2.1 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "76.7 7.0 0.1 - 23.3 2.1 0.0",
-        "equity": "+0.942",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "qAAAgNcBAAAAAA",
-    "matchID": "MAH3AFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "1.4 0.0 0.0 - 98.6 0.0 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "1.4 0.0 0.0 - 98.6 0.0 0.0",
-        "equity": "-1.926",
-        "lostEquity": "(-0.926)",
-        "lostEquityValue": 0.926,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "1.4 0.0 0.0 - 98.6 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+2.000)",
-        "lostEquityValue": 2,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "1.4 0.0 0.0 - 98.6 0.0 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (31.6%)"
-  },
-  {
-    "positionID": "sD8bICDYNiHAFg",
-    "matchID": "cInmAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "62.6 17.8 0.9 - 37.4 14.5 0.7",
-        "equity": "+0.762",
-        "lostEquity": "(-0.238)",
-        "lostEquityValue": 0.238,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "62.6 17.8 0.9 - 37.4 14.5 0.7",
-        "equity": "+1.017",
-        "lostEquity": "(+0.017)",
-        "lostEquityValue": 0.017,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "62.6 17.8 0.9 - 37.4 14.5 0.7",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "62.6 17.8 0.9 - 37.4 14.5 0.7",
-        "equity": "+0.762",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "sM/EAVDMtuABMA",
-    "matchID": "MAHgABAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "64.0 26.4 1.6 - 36.0 10.1 0.6",
-        "equity": "+0.742",
-        "lostEquity": "(-0.101)",
-        "lostEquityValue": 0.101,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "64.0 26.4 1.6 - 36.0 10.1 0.6",
-        "equity": "+0.843",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "64.0 26.4 1.6 - 36.0 10.1 0.6",
-        "equity": "+1.000",
-        "lostEquity": "(+0.157)",
-        "lostEquityValue": 0.157,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "64.0 26.4 1.6 - 36.0 10.1 0.6",
-        "equity": "+0.742",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, take"
-  },
-  {
-    "positionID": "sM8zBgA2DhhgJw",
-    "matchID": "cAmrAEAACAAE",
-    "type": "move",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "notation": "22/16 13/11",
-        "chances": "36.5 6.7 0.2 - 63.5 27.8 1.2",
-        "equity": "+0.319",
         "lostEquity": "(0.000)",
         "lostEquityValue": 0
       },
       {
-        "notation": "22/16 6/4",
-        "chances": "36.7 6.2 0.2 - 63.3 28.2 1.3",
-        "equity": "+0.307",
-        "lostEquity": "(-0.011)",
-        "lostEquityValue": 0.011
-      },
-      {
-        "notation": "22/14",
-        "chances": "36.3 6.4 0.2 - 63.7 26.1 1.0",
-        "equity": "+0.301",
-        "lostEquity": "(-0.018)",
-        "lostEquityValue": 0.018
-      },
-      {
-        "notation": "24/18 13/11",
-        "chances": "35.1 5.4 0.1 - 64.9 27.4 1.0",
-        "equity": "+0.232",
-        "lostEquity": "(-0.086)",
-        "lostEquityValue": 0.086
-      },
-      {
-        "notation": "24/16",
-        "chances": "35.0 5.5 0.1 - 65.0 25.1 0.9",
-        "equity": "+0.232",
-        "lostEquity": "(-0.086)",
-        "lostEquityValue": 0.086
-      }
-    ],
-    "properCubeAction": null
-  },
-  {
-    "positionID": "sNuRMQDbGMwBUA",
-    "matchID": "MAH3AFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "30.0 7.3 0.1 - 70.0 16.8 0.8",
-        "equity": "-0.918",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "30.0 7.3 0.1 - 70.0 16.8 0.8",
-        "equity": "-1.821",
-        "lostEquity": "(-0.903)",
-        "lostEquityValue": 0.903,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "30.0 7.3 0.1 - 70.0 16.8 0.8",
-        "equity": "+1.000",
-        "lostEquity": "(+1.918)",
-        "lostEquityValue": 1.918,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
         "notation": "Too Good to Double",
-        "chances": "30.0 7.3 0.1 - 70.0 16.8 0.8",
-        "equity": "-0.918",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
+        "chances": "89.6 0.0 0.0 - 10.4 1.3 0.0",
+        "equity": "+0.931",
+        "lostEquity": "(-0.069)",
+        "lostEquityValue": 0.069
       }
     ],
-    "properCubeAction": "No double, take (32.0%)"
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
   },
   {
-    "positionID": "sNuYMQDbGMwBUA",
-    "matchID": "MAH7AFAAEAAE",
-    "type": "cube",
+    "positionID": "N98GAIBu2wEABg",
+    "matchID": "MIGyABAAGAAE",
     "level": 0,
     "timesAsked": 0,
     "totalLostEquity": 0,
     "moves": [
       {
-        "type": "cube",
         "notation": "No Double",
-        "chances": "30.9 7.1 0.1 - 69.1 15.5 0.7",
-        "equity": "-0.858",
+        "chances": "7.0 0.0 0.0 - 93.0 3.4 0.1",
+        "equity": "-1.006",
         "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
+        "lostEquityValue": 0
       },
       {
-        "type": "cube",
         "notation": "Double, Take",
-        "chances": "30.9 7.1 0.1 - 69.1 15.5 0.7",
-        "equity": "-1.807",
-        "lostEquity": "(-0.949)",
-        "lostEquityValue": 0.949,
-        "isCorrect": false
+        "chances": "7.0 0.0 0.0 - 93.0 3.4 0.1",
+        "equity": "-2.403",
+        "lostEquity": "(-1.398)",
+        "lostEquityValue": 1.398
       },
       {
-        "type": "cube",
         "notation": "Double, Pass",
-        "chances": "30.9 7.1 0.1 - 69.1 15.5 0.7",
+        "chances": "7.0 0.0 0.0 - 93.0 3.4 0.1",
         "equity": "+1.000",
-        "lostEquity": "(+1.858)",
-        "lostEquityValue": 1.858,
-        "isCorrect": false
+        "lostEquity": "(+2.006)",
+        "lostEquityValue": 2.006
       },
       {
-        "type": "cube",
         "notation": "Too Good to Double",
-        "chances": "30.9 7.1 0.1 - 69.1 15.5 0.7",
-        "equity": "-0.858",
+        "chances": "7.0 0.0 0.0 - 93.0 3.4 0.1",
+        "equity": "-1.006",
         "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
+        "lostEquityValue": 0
       }
     ],
-    "properCubeAction": "No double, take (33.8%)"
+    "properCubeAction": "No double, take (41.1%)",
+    "correctNotation": "No Double"
   },
   {
-    "positionID": "t20DAEJ/4xkAAA",
-    "matchID": "cAnzAFAAEAAE",
-    "type": "cube",
+    "positionID": "Y+bgASHgc+QBYA",
+    "matchID": "MAGuAAAAAAAE",
     "level": 0,
     "timesAsked": 0,
     "totalLostEquity": 0,
     "moves": [
       {
-        "type": "cube",
         "notation": "No Double",
-        "chances": "78.7 6.0 0.0 - 21.3 0.9 0.0",
-        "equity": "+0.788",
+        "chances": "32.5 6.7 0.2 - 67.5 35.1 1.3",
+        "equity": "-0.889",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "32.5 6.7 0.2 - 67.5 35.1 1.3",
+        "equity": "-1.734",
+        "lostEquity": "(-0.845)",
+        "lostEquityValue": 0.845
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "32.5 6.7 0.2 - 67.5 35.1 1.3",
+        "equity": "+1.000",
+        "lostEquity": "(+1.889)",
+        "lostEquityValue": 1.889
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "32.5 6.7 0.2 - 67.5 35.1 1.3",
+        "equity": "-0.889",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (30.9%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "Y2bwATDgc+QBYA",
+    "matchID": "MIGkAAAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "39.3 9.5 0.4 - 60.7 29.0 0.9",
+        "equity": "-0.588",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "39.3 9.5 0.4 - 60.7 29.0 0.9",
+        "equity": "-1.222",
+        "lostEquity": "(-0.634)",
+        "lostEquityValue": 0.634
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "39.3 9.5 0.4 - 60.7 29.0 0.9",
+        "equity": "+1.000",
+        "lostEquity": "(+1.588)",
+        "lostEquityValue": 1.588
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "39.3 9.5 0.4 - 60.7 29.0 0.9",
+        "equity": "-0.588",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (28.5%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "Y86hgwCY8wHCRA",
+    "matchID": "cAm7ACAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "33.6 7.1 0.2 - 66.4 25.0 0.8",
+        "equity": "-0.620",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "33.6 7.1 0.2 - 66.4 25.0 0.8",
+        "equity": "-1.128",
+        "lostEquity": "(-0.507)",
+        "lostEquityValue": 0.507
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "33.6 7.1 0.2 - 66.4 25.0 0.8",
+        "equity": "+1.000",
+        "lostEquity": "(+1.620)",
+        "lostEquityValue": 1.62
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "33.6 7.1 0.2 - 66.4 25.0 0.8",
+        "equity": "-0.620",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (23.8%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "Zt0GAQzj9pgBAA",
+    "matchID": "cAm3ABAAGAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "82.0 6.0 0.1 - 18.0 0.8 0.0",
+        "equity": "+0.953",
+        "lostEquity": "(-0.047)",
+        "lostEquityValue": 0.047
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "82.0 6.0 0.1 - 18.0 0.8 0.0",
+        "equity": "+1.054",
+        "lostEquity": "(+0.054)",
+        "lostEquityValue": 0.054
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "82.0 6.0 0.1 - 18.0 0.8 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "82.0 6.0 0.1 - 18.0 0.8 0.0",
+        "equity": "+0.953",
+        "lostEquity": "(-0.047)",
+        "lostEquityValue": 0.047
+      }
+    ],
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
+  },
+  {
+    "positionID": "ZwAAwO+uBAAAAA",
+    "matchID": "MIGuABAAEAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "0.0 0.0 0.0 - 100.0 0.0 0.0",
+        "equity": "-1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "0.0 0.0 0.0 - 100.0 0.0 0.0",
+        "equity": "-2.727",
+        "lostEquity": "(-1.727)",
+        "lostEquityValue": 1.727
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "0.0 0.0 0.0 - 100.0 0.0 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(+2.000)",
+        "lostEquityValue": 2
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "0.0 0.0 0.0 - 100.0 0.0 0.0",
+        "equity": "-1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (46.3%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "bNsACA/H60wAIA",
+    "matchID": "cImqAAAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "28.8 13.8 0.2 - 71.2 18.8 0.5",
+        "equity": "-0.721",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "28.8 13.8 0.2 - 71.2 18.8 0.5",
+        "equity": "-1.538",
+        "lostEquity": "(-0.817)",
+        "lostEquityValue": 0.817
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "28.8 13.8 0.2 - 71.2 18.8 0.5",
+        "equity": "+1.000",
+        "lostEquity": "(+1.721)",
+        "lostEquityValue": 1.721
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "28.8 13.8 0.2 - 71.2 18.8 0.5",
+        "equity": "-0.721",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (32.2%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "jJ8ZAwjmNoMBMA",
+    "matchID": "cAmzAAAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "62.4 29.0 0.6 - 37.6 10.2 0.7",
+        "equity": "+0.534",
+        "lostEquity": "(-0.124)",
+        "lostEquityValue": 0.124
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "62.4 29.0 0.6 - 37.6 10.2 0.7",
+        "equity": "+0.658",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "62.4 29.0 0.6 - 37.6 10.2 0.7",
+        "equity": "+1.000",
+        "lostEquity": "(+0.342)",
+        "lostEquityValue": 0.342
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "62.4 29.0 0.6 - 37.6 10.2 0.7",
+        "equity": "+0.534",
+        "lostEquity": "(-0.124)",
+        "lostEquityValue": 0.124
+      }
+    ],
+    "properCubeAction": "Double, take",
+    "correctNotation": "Double, Take"
+  },
+  {
+    "positionID": "jJ8ZgwDWbQYBMA",
+    "matchID": "cAm7AAAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "62.1 28.8 0.4 - 37.9 7.9 0.6",
+        "equity": "+0.469",
         "lostEquity": "(-0.212)",
-        "lostEquityValue": 0.212,
-        "isCorrect": false
+        "lostEquityValue": 0.212
       },
       {
-        "type": "cube",
         "notation": "Double, Take",
-        "chances": "78.7 6.0 0.0 - 21.3 0.9 0.0",
-        "equity": "+1.005",
-        "lostEquity": "(+0.005)",
-        "lostEquityValue": 0.005,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "78.7 6.0 0.0 - 21.3 0.9 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "78.7 6.0 0.0 - 21.3 0.9 0.0",
-        "equity": "+0.788",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "t20DBAT/jRMAAA",
-    "matchID": "cAnzAFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "92.2 0.4 0.0 - 7.8 0.0 0.0",
-        "equity": "+0.981",
-        "lostEquity": "(-0.019)",
-        "lostEquityValue": 0.019,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "92.2 0.4 0.0 - 7.8 0.0 0.0",
-        "equity": "+1.453",
-        "lostEquity": "(+0.453)",
-        "lostEquityValue": 0.453,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "92.2 0.4 0.0 - 7.8 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "92.2 0.4 0.0 - 7.8 0.0 0.0",
-        "equity": "+0.981",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "t20HAgD/OwAAAA",
-    "matchID": "cAngAFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "99.3 0.0 0.0 - 0.7 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "99.3 0.0 0.0 - 0.7 0.0 0.0",
-        "equity": "+1.768",
-        "lostEquity": "(+0.768)",
-        "lostEquityValue": 0.768,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "99.3 0.0 0.0 - 0.7 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "99.3 0.0 0.0 - 0.7 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Optional double, pass"
-  },
-  {
-    "positionID": "t20HIAD/dwEAAA",
-    "matchID": "cInlAFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "98.3 0.0 0.0 - 1.7 0.0 0.0",
-        "equity": "+0.998",
-        "lostEquity": "(-0.002)",
-        "lostEquityValue": 0.002,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "98.3 0.0 0.0 - 1.7 0.0 0.0",
-        "equity": "+1.722",
-        "lostEquity": "(+0.722)",
-        "lostEquityValue": 0.722,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "98.3 0.0 0.0 - 1.7 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "98.3 0.0 0.0 - 1.7 0.0 0.0",
-        "equity": "+0.998",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "t20LAAT/NwYAAA",
-    "matchID": "cInpAFAAEAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "92.1 0.0 0.0 - 7.9 0.1 0.0",
-        "equity": "+0.865",
-        "lostEquity": "(-0.135)",
-        "lostEquityValue": 0.135,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "92.1 0.0 0.0 - 7.9 0.1 0.0",
-        "equity": "+1.436",
-        "lostEquity": "(+0.436)",
-        "lostEquityValue": 0.436,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "92.1 0.0 0.0 - 7.9 0.1 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "92.1 0.0 0.0 - 7.9 0.1 0.0",
-        "equity": "+0.865",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "t3kbAAC62wYABg",
-    "matchID": "MAHuABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "9.9 0.1 0.0 - 90.1 2.4 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "9.9 0.1 0.0 - 90.1 2.4 0.0",
-        "equity": "-2.153",
-        "lostEquity": "(-1.153)",
-        "lostEquityValue": 1.153,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "9.9 0.1 0.0 - 90.1 2.4 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+2.000)",
-        "lostEquityValue": 2,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "9.9 0.1 0.0 - 90.1 2.4 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (36.6%)"
-  },
-  {
-    "positionID": "t9w2AABsu4MABg",
-    "matchID": "MAHyABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "12.4 0.3 0.0 - 87.6 2.6 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "12.4 0.3 0.0 - 87.6 2.6 0.0",
-        "equity": "-2.153",
-        "lostEquity": "(-1.153)",
-        "lostEquityValue": 1.153,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "12.4 0.3 0.0 - 87.6 2.6 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+2.000)",
-        "lostEquityValue": 2,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "12.4 0.3 0.0 - 87.6 2.6 0.0",
-        "equity": "-1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (36.6%)"
-  },
-  {
-    "positionID": "tG0CgQ1iPzsAIA",
-    "matchID": "MIHpAFAAGAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "40.8 16.1 0.7 - 59.2 13.9 0.5",
-        "equity": "-0.575",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "40.8 16.1 0.7 - 59.2 13.9 0.5",
-        "equity": "-1.947",
-        "lostEquity": "(-1.371)",
-        "lostEquityValue": 1.371,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "40.8 16.1 0.7 - 59.2 13.9 0.5",
-        "equity": "+1.000",
-        "lostEquity": "(+1.575)",
-        "lostEquityValue": 1.575,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "40.8 16.1 0.7 - 59.2 13.9 0.5",
-        "equity": "-0.575",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (46.5%)"
-  },
-  {
-    "positionID": "tG0DDAbFuw0GAA",
-    "matchID": "cAnpABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "76.2 6.9 0.1 - 23.8 2.0 0.0",
-        "equity": "+0.921",
-        "lostEquity": "(-0.079)",
-        "lostEquityValue": 0.079,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "76.2 6.9 0.1 - 23.8 2.0 0.0",
-        "equity": "+1.065",
-        "lostEquity": "(+0.065)",
-        "lostEquityValue": 0.065,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "76.2 6.9 0.1 - 23.8 2.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "76.2 6.9 0.1 - 23.8 2.0 0.0",
-        "equity": "+0.921",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, pass"
-  },
-  {
-    "positionID": "tnMFYBDsNoMDQA",
-    "matchID": "cAmzACAAAAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "57.3 20.1 0.8 - 42.7 13.2 0.2",
-        "equity": "+0.361",
-        "lostEquity": "(-0.038)",
-        "lostEquityValue": 0.038,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "57.3 20.1 0.8 - 42.7 13.2 0.2",
-        "equity": "+0.399",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "57.3 20.1 0.8 - 42.7 13.2 0.2",
-        "equity": "+1.000",
-        "lostEquity": "(+0.601)",
-        "lostEquityValue": 0.601,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "57.3 20.1 0.8 - 42.7 13.2 0.2",
-        "equity": "+0.361",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, take"
-  },
-  {
-    "positionID": "tt0EEBh5dwcAAA",
-    "matchID": "AQGmAEAAEAAE",
-    "type": "move",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "notation": "6/5 4/off",
-        "chances": "88.8 19.9 0.6 - 11.2 0.0 0.0",
-        "equity": "+0.776",
+        "chances": "62.1 28.8 0.4 - 37.9 7.9 0.6",
+        "equity": "+0.680",
         "lostEquity": "(0.000)",
         "lostEquityValue": 0
       },
       {
-        "notation": "4/off 1/off",
-        "chances": "88.3 23.1 0.9 - 11.7 0.0 0.0",
-        "equity": "+0.766",
-        "lostEquity": "(-0.010)",
-        "lostEquityValue": 0.01
-      },
-      {
-        "notation": "6/1",
-        "chances": "88.0 17.9 0.4 - 12.0 0.0 0.0",
-        "equity": "+0.760",
-        "lostEquity": "(-0.016)",
-        "lostEquityValue": 0.016
-      },
-      {
-        "notation": "5/off",
-        "chances": "86.5 20.7 0.7 - 13.5 0.0 0.0",
-        "equity": "+0.729",
-        "lostEquity": "(-0.046)",
-        "lostEquityValue": 0.046
-      },
-      {
-        "notation": "5/1 4/3",
-        "chances": "83.1 15.4 0.4 - 16.9 0.0 0.0",
-        "equity": "+0.662",
-        "lostEquity": "(-0.114)",
-        "lostEquityValue": 0.114
-      }
-    ],
-    "properCubeAction": null
-  },
-  {
-    "positionID": "tu0EA0Aztx0QAA",
-    "matchID": "MAHgAAAAAAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "83.3 11.2 0.1 - 16.7 1.7 0.0",
-        "equity": "+0.932",
-        "lostEquity": "(-0.068)",
-        "lostEquityValue": 0.068,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "83.3 11.2 0.1 - 16.7 1.7 0.0",
-        "equity": "+1.446",
-        "lostEquity": "(+0.446)",
-        "lostEquityValue": 0.446,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
         "notation": "Double, Pass",
-        "chances": "83.3 11.2 0.1 - 16.7 1.7 0.0",
+        "chances": "62.1 28.8 0.4 - 37.9 7.9 0.6",
         "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
+        "lostEquity": "(+0.320)",
+        "lostEquityValue": 0.32
       },
       {
-        "type": "cube",
         "notation": "Too Good to Double",
-        "chances": "83.3 11.2 0.1 - 16.7 1.7 0.0",
-        "equity": "+0.932",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
+        "chances": "62.1 28.8 0.4 - 37.9 7.9 0.6",
+        "equity": "+0.469",
+        "lostEquity": "(-0.212)",
+        "lostEquityValue": 0.212
       }
     ],
-    "properCubeAction": "Double, pass"
+    "properCubeAction": "Double, take",
+    "correctNotation": "Double, Take"
   },
   {
-    "positionID": "tu0FADD23g4AAA",
-    "matchID": "UQmqAAAAAAAE",
-    "type": "cube",
-    "level": 1,
-    "timesAsked": 2,
-    "totalLostEquity": 0.692,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "85.5 13.3 0.7 - 14.5 0.0 0.0",
-        "equity": "+1.002",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "85.5 13.3 0.7 - 14.5 0.0 0.0",
-        "equity": "+1.695",
-        "lostEquity": "(+0.692)",
-        "lostEquityValue": 0.692,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "85.5 13.3 0.7 - 14.5 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(-0.002)",
-        "lostEquityValue": 0.002,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Redouble, Pass",
-        "chances": "85.5 13.3 0.7 - 14.5 0.0 0.0",
-        "equity": "+1.002",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      }
-    ],
-    "properCubeAction": "Too good to redouble, pass (0.4%)"
-  },
-  {
-    "positionID": "tu0FBCD23gYAAA",
-    "matchID": "UQmlAAAAAAAE",
-    "type": "cube",
-    "level": 1,
-    "timesAsked": 2,
-    "totalLostEquity": 0.874,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "90.1 7.6 0.1 - 9.9 0.0 0.0",
-        "equity": "+0.998",
-        "lostEquity": "(-0.002)",
-        "lostEquityValue": 0.002,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "90.1 7.6 0.1 - 9.9 0.0 0.0",
-        "equity": "+1.874",
-        "lostEquity": "(+0.874)",
-        "lostEquityValue": 0.874,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "90.1 7.6 0.1 - 9.9 0.0 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "90.1 7.6 0.1 - 9.9 0.0 0.0",
-        "equity": "+0.998",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Redouble, pass"
-  },
-  {
-    "positionID": "utsGAAa33DYAAA",
-    "matchID": "cInuABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "87.0 2.1 0.0 - 13.0 0.3 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "87.0 2.1 0.0 - 13.0 0.3 0.0",
-        "equity": "+1.536",
-        "lostEquity": "(+0.536)",
-        "lostEquityValue": 0.536,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "87.0 2.1 0.0 - 13.0 0.3 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "87.0 2.1 0.0 - 13.0 0.3 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Optional double, pass"
-  },
-  {
-    "positionID": "xbsNBgDYbgMMBg",
-    "matchID": "MAHlABAACAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "24.0 2.1 0.0 - 76.0 6.9 0.0",
-        "equity": "-0.999",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "24.0 2.1 0.0 - 76.0 6.9 0.0",
-        "equity": "-2.136",
-        "lostEquity": "(-1.137)",
-        "lostEquityValue": 1.137,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "24.0 2.1 0.0 - 76.0 6.9 0.0",
-        "equity": "+1.000",
-        "lostEquity": "(+1.999)",
-        "lostEquityValue": 1.999,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "24.0 2.1 0.0 - 76.0 6.9 0.0",
-        "equity": "-0.999",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "No double, take (36.2%)"
-  },
-  {
-    "positionID": "xvsMBgA2DmWADQ",
-    "matchID": "cAm7AEAACAAE",
-    "type": "move",
-    "level": 0,
-    "timesAsked": 0,
-    "totalLostEquity": 0,
-    "moves": [
-      {
-        "notation": "21/15(2) 11/5 10/4",
-        "chances": "32.7 4.4 0.1 - 67.3 15.5 0.8",
-        "equity": "+0.128",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0
-      },
-      {
-        "notation": "21/15(2) 13/7 11/5",
-        "chances": "32.2 4.0 0.1 - 67.8 15.6 0.7",
-        "equity": "+0.102",
-        "lostEquity": "(-0.026)",
-        "lostEquityValue": 0.026
-      },
-      {
-        "notation": "21/9 11/5 10/4",
-        "chances": "30.9 5.2 0.2 - 69.1 22.1 0.9",
-        "equity": "+0.101",
-        "lostEquity": "(-0.027)",
-        "lostEquityValue": 0.027
-      },
-      {
-        "notation": "13/7(2) 11/5 10/4",
-        "chances": "31.5 4.5 0.1 - 68.5 19.0 0.7",
-        "equity": "+0.096",
-        "lostEquity": "(-0.031)",
-        "lostEquityValue": 0.031
-      },
-      {
-        "notation": "21/15(2) 13/7(2)",
-        "chances": "32.3 3.7 0.1 - 67.7 10.8 0.3",
-        "equity": "+0.094",
-        "lostEquity": "(-0.034)",
-        "lostEquityValue": 0.034
-      }
-    ],
-    "properCubeAction": null
-  },
-  {
-    "positionID": "yOfgARHg24bBAA",
+    "positionID": "l9sZACBs2wAIDw",
     "matchID": "MAGgAAAAAAAE",
-    "type": "cube",
-    "level": 0,
-    "timesAsked": 1,
-    "totalLostEquity": 0.056,
-    "moves": [
-      {
-        "type": "cube",
-        "notation": "No Double",
-        "chances": "67.0 20.3 0.8 - 33.0 6.6 0.2",
-        "equity": "+0.697",
-        "lostEquity": "(-0.056)",
-        "lostEquityValue": 0.056,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Take",
-        "chances": "67.0 20.3 0.8 - 33.0 6.6 0.2",
-        "equity": "+0.753",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
-      },
-      {
-        "type": "cube",
-        "notation": "Double, Pass",
-        "chances": "67.0 20.3 0.8 - 33.0 6.6 0.2",
-        "equity": "+1.000",
-        "lostEquity": "(+0.247)",
-        "lostEquityValue": 0.247,
-        "isCorrect": false
-      },
-      {
-        "type": "cube",
-        "notation": "Too Good to Double",
-        "chances": "67.0 20.3 0.8 - 33.0 6.6 0.2",
-        "equity": "+0.697",
-        "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
-      }
-    ],
-    "properCubeAction": "Double, take"
-  },
-  {
-    "positionID": "zB7GAGSz7UKgAA",
-    "matchID": "EYHmABAAEAAE",
-    "type": "move",
     "level": 0,
     "timesAsked": 0,
     "totalLostEquity": 0,
     "moves": [
       {
-        "notation": "17/16 7/2*",
-        "chances": "88.7 77.0 4.3 - 11.3 1.9 0.1",
-        "equity": "+1.664",
+        "notation": "No Double",
+        "chances": "70.6 16.1 0.5 - 29.4 11.3 0.2",
+        "equity": "+0.679",
+        "lostEquity": "(-0.079)",
+        "lostEquityValue": 0.079
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "70.6 16.1 0.5 - 29.4 11.3 0.2",
+        "equity": "+0.758",
         "lostEquity": "(0.000)",
         "lostEquityValue": 0
       },
       {
-        "notation": "11/10 7/2*",
-        "chances": "88.5 77.1 4.4 - 11.5 2.2 0.1",
-        "equity": "+1.660",
-        "lostEquity": "(-0.004)",
-        "lostEquityValue": 0.004
+        "notation": "Double, Pass",
+        "chances": "70.6 16.1 0.5 - 29.4 11.3 0.2",
+        "equity": "+1.000",
+        "lostEquity": "(+0.242)",
+        "lostEquityValue": 0.242
       },
       {
-        "notation": "7/2* 6/5",
-        "chances": "88.1 76.2 4.2 - 11.9 2.3 0.1",
-        "equity": "+1.637",
-        "lostEquity": "(-0.027)",
-        "lostEquityValue": 0.027
-      },
-      {
-        "notation": "7/2* 3/2",
-        "chances": "88.0 76.7 4.3 - 12.0 2.5 0.1",
-        "equity": "+1.637",
-        "lostEquity": "(-0.027)",
-        "lostEquityValue": 0.027
-      },
-      {
-        "notation": "18/17 7/2*",
-        "chances": "88.2 75.8 4.1 - 11.8 1.8 0.0",
-        "equity": "+1.634",
-        "lostEquity": "(-0.030)",
-        "lostEquityValue": 0.03
+        "notation": "Too Good to Double",
+        "chances": "70.6 16.1 0.5 - 29.4 11.3 0.2",
+        "equity": "+0.679",
+        "lostEquity": "(-0.079)",
+        "lostEquityValue": 0.079
       }
     ],
-    "properCubeAction": null
+    "properCubeAction": "Double, take",
+    "correctNotation": "Double, Take"
   },
   {
-    "positionID": "zJ6MAWCzbZBBIA",
-    "matchID": "EQH3ABAAEAAE",
-    "type": "move",
+    "positionID": "m7tjAACu7QYADA",
+    "matchID": "MAGzABAAGAAE",
     "level": 0,
     "timesAsked": 0,
     "totalLostEquity": 0,
     "moves": [
       {
-        "notation": "13/8 13/7",
-        "chances": "86.7 74.2 3.7 - 13.3 2.8 0.1",
-        "equity": "+1.563",
+        "notation": "No Double",
+        "chances": "17.4 0.5 0.0 - 82.6 3.3 0.0",
+        "equity": "-0.988",
         "lostEquity": "(0.000)",
         "lostEquityValue": 0
       },
       {
-        "notation": "13/7 11/6",
-        "chances": "86.3 73.6 3.8 - 13.7 2.6 0.1",
-        "equity": "+1.551",
-        "lostEquity": "(-0.012)",
-        "lostEquityValue": 0.012
+        "notation": "Double, Take",
+        "chances": "17.4 0.5 0.0 - 82.6 3.3 0.0",
+        "equity": "-1.895",
+        "lostEquity": "(-0.908)",
+        "lostEquityValue": 0.908
       },
       {
-        "notation": "24/18 13/8",
-        "chances": "86.8 72.0 3.3 - 13.2 2.1 0.0",
-        "equity": "+1.539",
-        "lostEquity": "(-0.023)",
-        "lostEquityValue": 0.023
+        "notation": "Double, Pass",
+        "chances": "17.4 0.5 0.0 - 82.6 3.3 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(+1.988)",
+        "lostEquityValue": 1.988
       },
       {
-        "notation": "13/8 11/5",
-        "chances": "86.2 72.9 3.5 - 13.8 2.6 0.1",
-        "equity": "+1.536",
-        "lostEquity": "(-0.027)",
-        "lostEquityValue": 0.027
-      },
-      {
-        "notation": "24/18 11/6",
-        "chances": "86.3 71.5 3.3 - 13.7 2.1 0.0",
-        "equity": "+1.523",
-        "lostEquity": "(-0.040)",
-        "lostEquityValue": 0.04
+        "notation": "Too Good to Double",
+        "chances": "17.4 0.5 0.0 - 82.6 3.3 0.0",
+        "equity": "-0.988",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
       }
     ],
-    "properCubeAction": null
+    "properCubeAction": "No double, take (31.3%)",
+    "correctNotation": "No Double"
   },
   {
-    "positionID": "zLbgATCwz8QBUA",
-    "matchID": "cInuABAAEAAE",
-    "type": "cube",
+    "positionID": "mGfwATDgc/ABMA",
+    "matchID": "cImqACAAGAAE",
     "level": 0,
     "timesAsked": 0,
     "totalLostEquity": 0,
     "moves": [
       {
-        "type": "cube",
         "notation": "No Double",
-        "chances": "42.1 13.1 0.7 - 57.9 20.7 1.1",
-        "equity": "-0.461",
+        "chances": "46.3 12.1 0.5 - 53.7 16.9 0.7",
+        "equity": "-0.381",
         "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": true
+        "lostEquityValue": 0
       },
       {
-        "type": "cube",
         "notation": "Double, Take",
-        "chances": "42.1 13.1 0.7 - 57.9 20.7 1.1",
-        "equity": "-1.177",
-        "lostEquity": "(-0.717)",
-        "lostEquityValue": 0.717,
-        "isCorrect": false
+        "chances": "46.3 12.1 0.5 - 53.7 16.9 0.7",
+        "equity": "-1.291",
+        "lostEquity": "(-0.910)",
+        "lostEquityValue": 0.91
       },
       {
-        "type": "cube",
         "notation": "Double, Pass",
-        "chances": "42.1 13.1 0.7 - 57.9 20.7 1.1",
+        "chances": "46.3 12.1 0.5 - 53.7 16.9 0.7",
         "equity": "+1.000",
-        "lostEquity": "(+1.461)",
-        "lostEquityValue": 1.461,
-        "isCorrect": false
+        "lostEquity": "(+1.381)",
+        "lostEquityValue": 1.381
       },
       {
-        "type": "cube",
         "notation": "Too Good to Double",
-        "chances": "42.1 13.1 0.7 - 57.9 20.7 1.1",
-        "equity": "-0.461",
+        "chances": "46.3 12.1 0.5 - 53.7 16.9 0.7",
+        "equity": "-0.381",
         "lostEquity": "(0.000)",
-        "lostEquityValue": 0,
-        "isCorrect": false
+        "lostEquityValue": 0
       }
     ],
-    "properCubeAction": "No double, take (32.9%)"
+    "properCubeAction": "No double, take (39.7%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "mPMBwkRjzqGDAA",
+    "matchID": "MAGgACAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "73.4 40.6 1.2 - 26.6 4.7 0.2",
+        "equity": "+0.955",
+        "lostEquity": "(-0.045)",
+        "lostEquityValue": 0.045
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "73.4 40.6 1.2 - 26.6 4.7 0.2",
+        "equity": "+1.271",
+        "lostEquity": "(+0.271)",
+        "lostEquityValue": 0.271
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "73.4 40.6 1.2 - 26.6 4.7 0.2",
+        "equity": "+1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "73.4 40.6 1.2 - 26.6 4.7 0.2",
+        "equity": "+0.955",
+        "lostEquity": "(-0.045)",
+        "lostEquityValue": 0.045
+      }
+    ],
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
+  },
+  {
+    "positionID": "ru0GAAzL7WMAAA",
+    "matchID": "cAmmABAAGAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "82.8 3.8 0.0 - 17.2 0.6 0.0",
+        "equity": "+0.901",
+        "lostEquity": "(-0.099)",
+        "lostEquityValue": 0.099
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "82.8 3.8 0.0 - 17.2 0.6 0.0",
+        "equity": "+1.125",
+        "lostEquity": "(+0.125)",
+        "lostEquityValue": 0.125
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "82.8 3.8 0.0 - 17.2 0.6 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "82.8 3.8 0.0 - 17.2 0.6 0.0",
+        "equity": "+0.901",
+        "lostEquity": "(-0.099)",
+        "lostEquityValue": 0.099
+      }
+    ],
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
+  },
+  {
+    "positionID": "sCdxAEvjzINBIA",
+    "matchID": "cImlAAAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "62.3 44.5 2.7 - 37.7 7.9 0.4",
+        "equity": "+0.771",
+        "lostEquity": "(-0.229)",
+        "lostEquityValue": 0.229
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "62.3 44.5 2.7 - 37.7 7.9 0.4",
+        "equity": "+1.055",
+        "lostEquity": "(+0.055)",
+        "lostEquityValue": 0.055
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "62.3 44.5 2.7 - 37.7 7.9 0.4",
+        "equity": "+1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "62.3 44.5 2.7 - 37.7 7.9 0.4",
+        "equity": "+0.771",
+        "lostEquity": "(-0.229)",
+        "lostEquityValue": 0.229
+      }
+    ],
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
+  },
+  {
+    "positionID": "sHNwBwLbZsAASg",
+    "matchID": "cAm3AAAAEAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "42.7 17.9 0.2 - 57.3 13.9 0.6",
+        "equity": "-0.296",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "42.7 17.9 0.2 - 57.3 13.9 0.6",
+        "equity": "-1.397",
+        "lostEquity": "(-1.101)",
+        "lostEquityValue": 1.101
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "42.7 17.9 0.2 - 57.3 13.9 0.6",
+        "equity": "+1.000",
+        "lostEquity": "(+1.296)",
+        "lostEquityValue": 1.296
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "42.7 17.9 0.2 - 57.3 13.9 0.6",
+        "equity": "-0.296",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (45.9%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "sIc4IEvjzIMhBA",
+    "matchID": "cImlAAAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "62.2 45.0 2.9 - 37.8 7.2 0.3",
+        "equity": "+0.736",
+        "lostEquity": "(-0.264)",
+        "lostEquityValue": 0.264
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "62.2 45.0 2.9 - 37.8 7.2 0.3",
+        "equity": "+1.085",
+        "lostEquity": "(+0.085)",
+        "lostEquityValue": 0.085
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "62.2 45.0 2.9 - 37.8 7.2 0.3",
+        "equity": "+1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "62.2 45.0 2.9 - 37.8 7.2 0.3",
+        "equity": "+0.736",
+        "lostEquity": "(-0.264)",
+        "lostEquityValue": 0.264
+      }
+    ],
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
+  },
+  {
+    "positionID": "sIc4gEvjmYMhBA",
+    "matchID": "cAmuAAAAAAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "62.7 45.5 2.4 - 37.3 7.2 0.3",
+        "equity": "+0.769",
+        "lostEquity": "(-0.231)",
+        "lostEquityValue": 0.231
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "62.7 45.5 2.4 - 37.3 7.2 0.3",
+        "equity": "+1.106",
+        "lostEquity": "(+0.106)",
+        "lostEquityValue": 0.106
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "62.7 45.5 2.4 - 37.3 7.2 0.3",
+        "equity": "+1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "62.7 45.5 2.4 - 37.3 7.2 0.3",
+        "equity": "+0.769",
+        "lostEquity": "(-0.231)",
+        "lostEquityValue": 0.231
+      }
+    ],
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
+  },
+  {
+    "positionID": "sLsDDwDbZsAASg",
+    "matchID": "cImuAAAAEAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "24.8 4.2 0.0 - 75.2 14.3 0.5",
+        "equity": "-0.943",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "24.8 4.2 0.0 - 75.2 14.3 0.5",
+        "equity": "-1.903",
+        "lostEquity": "(-0.960)",
+        "lostEquityValue": 0.96
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "24.8 4.2 0.0 - 75.2 14.3 0.5",
+        "equity": "+1.000",
+        "lostEquity": "(+1.943)",
+        "lostEquityValue": 1.943
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "24.8 4.2 0.0 - 75.2 14.3 0.5",
+        "equity": "-0.943",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (33.1%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "v7sBAIAzAAAAAA",
+    "matchID": "cImlABAAEAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(+0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
+        "equity": "+2.727",
+        "lostEquity": "(+1.727)",
+        "lostEquityValue": 1.727
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(+0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
+  },
+  {
+    "positionID": "v7sSAADnAgAAAA",
+    "matchID": "cImuABAAEAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(+0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
+        "equity": "+2.727",
+        "lostEquity": "(+1.727)",
+        "lostEquityValue": 1.727
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "100.0 0.0 0.0 - 0.0 0.0 0.0",
+        "equity": "+1.000",
+        "lostEquity": "(+0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "Double, pass",
+    "correctNotation": "Double, Pass"
+  },
+  {
+    "positionID": "y+1jAADWugsADA",
+    "matchID": "MIGuABAAGAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "18.5 0.7 0.0 - 81.5 3.4 0.1",
+        "equity": "-0.959",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "18.5 0.7 0.0 - 81.5 3.4 0.1",
+        "equity": "-1.834",
+        "lostEquity": "(-0.875)",
+        "lostEquityValue": 0.875
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "18.5 0.7 0.0 - 81.5 3.4 0.1",
+        "equity": "+1.000",
+        "lostEquity": "(+1.959)",
+        "lostEquityValue": 1.959
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "18.5 0.7 0.0 - 81.5 3.4 0.1",
+        "equity": "-0.959",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (30.9%)",
+    "correctNotation": "No Double"
+  },
+  {
+    "positionID": "zM4sAxBjnsEAVA",
+    "matchID": "MAGlABAAEAAE",
+    "level": 0,
+    "timesAsked": 0,
+    "totalLostEquity": 0,
+    "moves": [
+      {
+        "notation": "No Double",
+        "chances": "27.0 7.6 0.2 - 73.0 26.4 2.0",
+        "equity": "-0.949",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      },
+      {
+        "notation": "Double, Take",
+        "chances": "27.0 7.6 0.2 - 73.0 26.4 2.0",
+        "equity": "-1.928",
+        "lostEquity": "(-0.979)",
+        "lostEquityValue": 0.979
+      },
+      {
+        "notation": "Double, Pass",
+        "chances": "27.0 7.6 0.2 - 73.0 26.4 2.0",
+        "equity": "+1.000",
+        "lostEquity": "(+1.949)",
+        "lostEquityValue": 1.949
+      },
+      {
+        "notation": "Too Good to Double",
+        "chances": "27.0 7.6 0.2 - 73.0 26.4 2.0",
+        "equity": "-0.949",
+        "lostEquity": "(0.000)",
+        "lostEquityValue": 0
+      }
+    ],
+    "properCubeAction": "No double, take (33.4%)",
+    "correctNotation": "No Double"
   }
 ]
