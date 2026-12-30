@@ -1,6 +1,6 @@
 # Backgammon Roll Recall
 
-Play matches against GNU Backgammon (further on only referred to as GNU), analyze your matches, extract your mistakes and learn from them.
+Play matches against GNU Backgammon (further on only referred to as GNUbg), analyze your matches, extract your mistakes and learn from them.
 You’ll face these critical moments repeatedly until you master them...
 
 Blunders progress one level up each time you answer within the limit (Accepted Lost Equity). 
@@ -8,37 +8,37 @@ If you lose more equity than accepted, the blunder goes one level down.
 You can select either to get the blunders with the lowest level or the highest PR first.
 Once you master a blunder it will be asked less frequent.
 
-Before you start Adjust the GNU Settings. Instructions can be found at the end of this ReadMe.
+Before you start Adjust the GNUbg Settings. Instructions can be found at the end of this ReadMe.
 
 ### Basic Preparation
 
+Things including a 💻 should be performed on a computer and headings including a 📱 on the mobile phone.
+
 The basic process to prepare BG Roll Recall on your mobile phone is as follows:
 
-- Play a Match in GNU
-- Analyze the Match with GNU
-- Export the Match from GNU
-- Extract Blunders in BG Roll Recall
-- Export Blunders from BG Roll Recall
-- Import Blunders in BG Roll Recall
-- Digest Blunders in BG Roll Recall
-
-Headings including a 💻 should be performed on a computer and headings including a 📱on the mobile phone.
+- 💻 Play a Match in GNU
+- 💻 Analyze the Match with GNU
+- 💻 Export the Match from GNU
+- 💻 Extract Blunders in BG Roll Recall
+- 💻 Export Blunders from BG Roll Recall
+- 📱 Import Blunders in BG Roll Recall
+- 📱 Digest Blunders in BG Roll Recall
 
 ##### 💻 Play a Match in GNU
 
-Click on New in GNU Backgammon and select the options according to your match preferences. 
-For tips and tricks how to play against GNU read the GNU User Manual.
+Click on New in GNUbg Backgammon and select the options according to your match preferences. 
+For tips and tricks how to play against GNUbg read the GNUbg User Manual.
 
 
 ##### 💻 Analyze the Match with GNU
 
 In GUN Backgammon in the menu go to Analyze - Analyze Match or Session. 
-It'll take a minute or two until GNU did it's calculations.
+It'll take a minute or two until GNUbg did it's calculations.
 
 
 ##### 💻 Export the Match from GNU
 
-After the match has been analyzed click on **Save** in GNU Backgammon. 
+After the match has been analyzed click on **Save** in GNUbg Backgammon. 
 You can leave the default name as it is but select HTML as file format.
 
 
@@ -135,7 +135,7 @@ Positions that have not yet been asked are counted as one attempt in modes weigh
 The Blunder Store is used  manage your blunders. 
 
 - **Import** reads blunders stored as JSON file.
-- **Extract** gets checker-play blunders and cube positions adjacent to No Double-to-Double transitions from a GNU analysis HTML file.
+- **Extract** gets checker-play blunders and cube positions adjacent to No Double-to-Double transitions from a GNUbg analysis HTML file.
 - **Export** exports the blunders in the Blunder Store as JSON file.
 - **Export Positions** exports each unique PositionID/MatchID pair as `PositionID:MatchID` in a text file. The default filename is `positions.txt`.
 - **Download Sample Blunders** fetches the bundled sample blunders into the Blunder Store.
@@ -160,28 +160,28 @@ The board background stays black in every theme; Moss, Walnut and Ocean themes c
 
 Shows useful stuff concerning Backgammon. Click on the Tip of the Day heading to show the next tip.
 
-### Adjust the GNU Settings
+### Adjust the GNUbg Settings
 
-The GNU Settings have to be adjusted only once.
+The GNUbg Settings have to be adjusted only once.
 
-###### GNU Player Settings
+###### GNUbg Player Settings
 
-Use Player 1 in GNU for all matches. Fill in your Player name in the GNU Player Settings.
+Use Player 1 in GNUbg for all matches. Fill in your Player name in the GNUbg Player Settings.
 
-###### GNU Analysis Settings
+###### GNUbg Analysis Settings
 
-Check all the checkboxes in the GNU Analysis Settings and the Analysis Level to Grandmaster. The Skills and Luck Thresholds define how much will be exported and later shown in BG Roll Recall.
+Check all the checkboxes in the GNUbg Analysis Settings and the Analysis Level to Grandmaster. The Skills and Luck Thresholds define how much will be exported and later shown in BG Roll Recall.
 
-###### GNU Export Settings
+###### GNUbg Export Settings
 
-In the GNU Export Settings uncheck following two and check all other export settings. Set Show at Most 5 Moves to five.
+In the GNUbg Export Settings uncheck following two and check all other export settings. Set Show at Most 5 Moves to five.
 
 - Show Evaluation Parameters
 - Show Rollout Parameters
 
-###### GNU Display Options
+###### GNUbg Display Options
 
-In the GNU Display Options uncheck the following setting:
+In the GNUbg Display Options uncheck the following setting:
 
 - Match Equity as MWC
 
