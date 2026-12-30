@@ -104,14 +104,6 @@ canvas {
     padding-inline: 0.75rem;
 }
 
-#statisticsSpacer {
-    height: 0;
-}
-
-body.digesting #statisticsSpacer {
-    height: 10vh;
-}
-
 .btn-outline-primary {
     border-color: var(--border-accent);
     margin-top: 15px;
@@ -234,6 +226,75 @@ hr.rounded {
     }
 }
 
+.portrait-ego-bruising-scale {
+    display: none;
+}
+
+@media (orientation: portrait) {
+    body.digesting .portrait-ego-bruising-scale {
+        display: block;
+        width: min(100%, 430px);
+        margin: 0.15rem auto 0;
+        padding-inline: 0.75rem;
+    }
+
+    .ego-scale-title {
+        margin-bottom: 0.1rem;
+        color: gray;
+        text-align: center;
+        font-size: 0.75rem;
+    }
+
+    .ego-scale {
+        position: relative;
+        height: 3.5rem;
+    }
+
+    .ego-scale-track {
+        position: relative;
+        height: 0.75rem;
+        border: 1px solid rgb(255 255 255 / 20%);
+        border-radius: 999px;
+        background: linear-gradient(
+            to right,
+            lime 0%,
+            hsl(120 100% 50%) 5.71%,
+            hsl(96 100% 50%) 14.29%,
+            hsl(60 100% 50%) 22.86%,
+            hsl(20 100% 50%) 34.29%,
+            hsl(0 100% 50%) 51.43%,
+            hsl(-20 100% 50%) 74.29%,
+            magenta 100%
+        );
+    }
+
+    .ego-scale-tick {
+        position: absolute;
+        top: -0.15rem;
+        left: var(--position);
+        height: 1.05rem;
+        border-left: 1px solid black;
+    }
+
+    .ego-scale-label {
+        position: absolute;
+        left: var(--position);
+        top: 0.8rem;
+        width: max-content;
+        color: var(--label-color);
+        font-size: clamp(0.55rem, 2.2vw, 0.7rem);
+        line-height: 1;
+        white-space: nowrap;
+        transform: translateX(-50%) rotate(-35deg);
+        transform-origin: right top;
+    }
+
+    .ego-scale-label:last-child {
+        left: calc(100% - 0.25rem);
+        transform: translateX(-100%) rotate(-35deg);
+    }
+}
+
 .landscape-ego-bruising-scale {
     display: none;
 }
@@ -266,7 +327,6 @@ hr.rounded {
     #performanceLabels,
     #performanceMessage,
     .container > .input-group,
-    #statisticsSpacer,
     #statisticsSection,
     #blunderStoreSection,
     #readMeSection,
