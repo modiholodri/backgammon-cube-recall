@@ -15,6 +15,16 @@ function loadCheckedSetting(elementName, defaultValue) {
     element.checked = checked === 'true';
 }
 
+function setButtonBorders(showBorders) {
+    const show = Boolean(showBorders);
+    const setting = document.getElementById('showButtonBorders');
+    if (setting) {
+        setting.checked = show;
+    }
+    document.body.classList.toggle('hide-button-borders', !show);
+    saveCheckedSetting('showButtonBorders');
+}
+
 function loadValueSetting(elementName, defaultValue) {
     const element = document.getElementById(elementName);
     if (!element) return;
@@ -84,6 +94,8 @@ function loadSettings() {
     enforceChallengeTypeSelection();
     loadCheckedSetting('showStatisticDetails', 'true');
     showStatisticDetails = document.getElementById('showStatisticDetails').checked;
+    loadCheckedSetting('showButtonBorders', 'true');
+    setButtonBorders(document.getElementById('showButtonBorders').checked);
     const boardThemeSelection = localStorage.getItem('boardThemeSelection');
     if (boardThemeSelection === 'felt' || boardThemeSelection === 'classic') {
         localStorage.setItem('boardThemeSelection', 'moss');
@@ -109,6 +121,7 @@ function saveSettings() {
     saveCheckedSetting('challengeMoves');
     saveCheckedSetting('challengeCubes');
     saveCheckedSetting('showStatisticDetails');
+    saveCheckedSetting('showButtonBorders');
     saveValueSetting('boardThemeSelection');
     saveValueSetting('heatMapTypeSelection');
     saveValueSetting('acceptedLostEquity'); 

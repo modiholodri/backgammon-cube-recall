@@ -129,6 +129,14 @@ canvas {
     margin-top: 15px;
 }
 
+body.hide-button-borders .btn,
+body.hide-button-borders .btn-outline-primary,
+body.hide-button-borders .btn-outline-primary:hover,
+body.hide-button-borders .btn-outline-primary:active,
+body.hide-button-borders .btn-outline-primary:focus {
+    border-color: transparent !important;
+}
+
 .input-group {
     display: flex;
     align-items: center;
